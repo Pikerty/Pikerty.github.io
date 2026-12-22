@@ -224,3 +224,120 @@ footer{margin-top:144px;padding:84px 0 72px;line-height:1.85}
   footer{margin-top:96px;padding:64px 0 56px}
   .foot{gap:44px}
 }
+
+/* v5.5 multi-device compatibility + Apple-style monochrome art background
+   + theme poster cover. Original SVG artwork (assets/hero-art.svg,
+   assets/poster-cover.svg); no third-party image is hotlinked or copied.
+   Colour stays black/white/grey in both day and night themes. */
+:root{--art-opacity:.5;--art-filter:none;--glass:rgba(17,17,17,.78);--glass-strong:rgba(20,20,20,.88)}
+html[data-theme="light"]{--art-opacity:.34;--art-filter:invert(1) grayscale(1);--glass:rgba(255,255,255,.72);--glass-strong:rgba(255,255,255,.86)}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{position:relative;isolation:isolate;min-height:100svh}
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(1100px 620px at 82% -8%,rgba(255,255,255,.13),transparent 62%),
+    radial-gradient(900px 560px at 8% 108%,rgba(255,255,255,.08),transparent 60%),
+    url("assets/hero-art.svg") center 18%/cover no-repeat;
+  opacity:var(--art-opacity);filter:var(--art-filter);
+  transition:opacity .6s var(--ease)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(180deg,transparent 0,var(--bg) 92vh);opacity:.72;transition:opacity .6s var(--ease)}
+html[data-theme="light"] body::before{background:
+    radial-gradient(1100px 620px at 82% -8%,rgba(0,0,0,.07),transparent 62%),
+    radial-gradient(900px 560px at 8% 108%,rgba(0,0,0,.05),transparent 60%),
+    url("assets/hero-art.svg") center 18%/cover no-repeat}
+img,svg,video,iframe{max-width:100%}
+.hero{position:relative}
+.hero>*{position:relative;z-index:1}
+/* theme poster cover */
+.poster{margin:64px auto 0;max-width:980px;text-align:center}
+.poster-frame{display:block;border:1px solid var(--border);border-radius:32px;overflow:hidden;
+  box-shadow:var(--shadow);background:#050505;aspect-ratio:1200/630;
+  transition:transform .5s var(--ease),border-color .35s var(--ease)}
+.poster-frame img{display:block;width:100%;height:100%;object-fit:cover;
+  transition:transform .8s var(--ease)}
+.poster figcaption{margin-top:20px;color:var(--faint);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+@media(hover:hover) and (pointer:fine){
+  .poster-frame:hover{transform:translateY(-3px);border-color:var(--hoverborder);opacity:1}
+  .poster-frame:hover img{transform:scale(1.018)}
+}
+.poster-frame:active{transform:scale(.995)}
+/* glass surfaces over the artwork */
+@supports((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .card,.cat,.panel,.detail-card,.tool{background:var(--glass);
+    backdrop-filter:blur(16px) saturate(125%);-webkit-backdrop-filter:blur(16px) saturate(125%)}
+  .card:hover,.cat:hover{background:var(--glass-strong)}
+  .langmenu,.globalsearch form{background:var(--glass-strong);
+    backdrop-filter:blur(20px) saturate(140%);-webkit-backdrop-filter:blur(20px) saturate(140%)}
+}
+/* safe areas: iPhone notch / Android gesture bar / iPad */
+.wrap{padding-inline:max(40px,env(safe-area-inset-left)) max(40px,env(safe-area-inset-right))}
+.top-in{padding-inline:max(40px,env(safe-area-inset-left)) max(40px,env(safe-area-inset-right))}
+footer{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+/* ultrawide desktop */
+@media(min-width:1800px){:root{--wrap:1340px}.hero h1{font-size:96px}.poster{max-width:1080px}}
+/* laptop / iPad landscape */
+@media(max-width:1180px){
+  .wrap{padding-inline:max(32px,env(safe-area-inset-left)) max(32px,env(safe-area-inset-right))}
+  .top-in{padding-inline:max(32px,env(safe-area-inset-left)) max(32px,env(safe-area-inset-right));gap:22px}
+  .top nav{gap:20px}
+  .hero{padding-top:120px}
+}
+/* iPad portrait / small laptop: nav becomes its own scrollable row,
+   brand and actions stay balanced on the first row */
+@media(max-width:900px){
+  .top-in{flex-wrap:wrap;row-gap:6px}
+  .top-actions{margin-inline-start:auto}
+  .top nav{order:3;flex:1 1 100%;justify-content:flex-start;padding:4px 0 8px;
+    -webkit-overflow-scrolling:touch}
+  .globalsearch{top:calc(118px + env(safe-area-inset-top))}
+  .detail-grid{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr 1fr}
+}
+/* phones */
+@media(max-width:640px){
+  .wrap{padding-inline:max(24px,env(safe-area-inset-left)) max(24px,env(safe-area-inset-right))}
+  .top-in{padding-inline:max(24px,env(safe-area-inset-left)) max(24px,env(safe-area-inset-right))}
+  body::before{background-position:center 6%;background-size:auto 72vh}
+  .poster{margin-top:48px}
+  .poster-frame{border-radius:24px}
+  .poster figcaption{margin-top:14px;font-size:11.5px}
+  .foot{grid-template-columns:1fr}
+  .tool input,.tool select,.tool textarea{font-size:16px} /* stops iOS focus zoom */
+  .filterbar{justify-content:flex-start}
+  .filterbar select{flex:1 1 42%;min-height:44px}
+}
+/* small phones */
+@media(max-width:380px){
+  .hero{padding-top:76px}
+  .hero h1{font-size:42px}
+  .quick a{padding:9px 15px;font-size:13.5px}
+  .meta-list>div{grid-template-columns:92px 1fr}
+  .poster-frame{border-radius:20px}
+}
+/* landscape phones: keep the hero from eating the whole screen */
+@media(max-height:500px) and (orientation:landscape){
+  .hero{padding-top:56px;padding-bottom:44px}
+  .hero h1{font-size:clamp(38px,7vh,54px);margin:20px auto 16px}
+  .poster{max-width:720px;margin-top:40px}
+}
+/* touch devices: comfortable targets, no hover-only behaviour */
+@media(pointer:coarse){
+  .iconbtn{width:44px;height:44px}
+  .langbtn{height:44px}
+  .top nav a{padding:12px 4px}
+  .chip,.quick a{min-height:44px;display:inline-flex;align-items:center}
+  .fav{padding:12px}
+  .card:hover,.cat:hover{transform:none}
+}
+/* Windows high-contrast / forced colours */
+@media(forced-colors:active){
+  body::before,body::after{display:none}
+  .card,.cat,.panel,.detail-card,.tool,.poster-frame{border:1px solid CanvasText}
+}
+/* print */
+@media print{
+  .top,footer,.globalsearch,.poster figcaption{display:none!important}
+  body::before,body::after{display:none}
+  body{background:#fff;color:#000}
+}

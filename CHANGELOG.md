@@ -4,6 +4,15 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-22
 
+### v5.5 多端兼容 + 苹果风背景插画 + 主题海报封面
+- 原因：用户要求网站兼容手机、iPad/平板、Windows 电脑等主流设备与系统，页面不能只有纯色背景，要有苹果官网式的深/浅色艺术插画背景，并加主题海报封面。
+- 背景插画：新增原创黑白灰 SVG 插画 `assets/hero-art.svg`（流光丝带、玻璃球体、轨道环、星点与细网格），全站以固定背景层呈现，深色模式低透明度、浅色模式反相灰阶，昼夜切换 0.6s 平滑过渡；不热链、不复制任何第三方图片，配色仍守黑白灰。卡片/面板/详情/工具改为毛玻璃半透明表面（backdrop-filter，不支持时自动回退实色）。
+- 主题海报封面：新增原创 `assets/poster-cover.svg`（1200×630），首页首屏以圆角海报框展示（点击进入全部资源，悬停轻微放大、按压回弹），并写入首页 og:image / twitter:image 分享封面。
+- 多端兼容：全站页面 viewport 增加 `viewport-fit=cover`，容器/顶栏/页脚适配 iPhone 刘海与手势条安全区（env(safe-area-inset-*)）；新增断点——超宽屏 ≥1800px 容器放宽至 1340px、≤1180px 笔记本/iPad 横屏、≤900px iPad 竖屏导航改为独立可滚动第二行且品牌与操作键保持平衡、≤640px 手机、≤380px 小屏手机、横屏矮屏手机收紧首屏；触摸设备按钮/标签最小 44px 且取消 hover 位移；工具输入框手机端 16px 防 iOS 聚焦缩放；支持 Windows 高对比度（forced-colors）与打印样式。
+- 测试：推送前重新下载线上 hub.css/index.html/CHANGELOG.md/README.md 与本地基线（main 89fc852）逐字一致，diff 仅本次改动；CSS 配平、SVG XML 解析、本地多分辨率截图（桌面/iPad/手机）检查。
+- 未验证：真实 iPhone/iPad/Windows 设备视觉待访客刷新确认，不凭代码宣称完美。
+
+
 ### v5.4 Telegram 用户名链接恢复
 - 原因：用户确认 Telegram 用户名为 @Alexwest_Pikerty；t.me 公开页显示名与用户此前提供的显示名一致，核实通过。
 - 改动：页脚社交栏（hub.js）与 README 关注创作者行恢复 Telegram 入口，链接为 https://t.me/Alexwest_Pikerty（用户名形式，不暴露手机号）；其他社交链接不变。

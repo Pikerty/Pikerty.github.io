@@ -18,6 +18,7 @@ PIKERTY 公益数字资源库：面向所有互联网用户开放的公益型数
 - 每项资源有独立详情页（`resource.html?id=...`），含来源、授权、费用、资格与核实日期
 - 站内工具为纯前端实现，输入只在访客浏览器内处理
 - 站内可下载资源：`downloads/pikerty-resource-index.csv`、`downloads/resource-submission-template.md`
+- 原创视觉资产：`assets/hero-art.svg`（全站黑白灰背景插画）、`assets/poster-cover.svg`（主题海报封面，首页展示并作分享封面）
 
 ## 数据与维护
 
@@ -41,3 +42,4 @@ GitHub Pages 静态部署，纯 HTML + CSS + JavaScript，无付费 API、无后
 - v5.2（2026-12-22）：排版宽松化——大标题行高与字距放宽、首屏与区块留白加大、正文行高 1.85、卡片内边距与间距加大，整体更简约安静。
 - v5.3（2026-12-22）：Telegram 手机号形式链接临时下线（页脚与 README），待确认 @用户名后以用户名链接恢复，避免公开暴露号码。
 - v5.4（2026-12-22）：Telegram 以用户名链接恢复（@Alexwest_Pikerty，页脚与 README），不再暴露手机号。
+- v5.5（2026-12-22）：多端兼容（手机/iPad/平板/Windows、刘海安全区、触摸 44px、高对比度与打印）+ 苹果风原创黑白灰背景插画（深/浅色自适应、毛玻璃卡片）+ 主题海报封面（首页展示、og:image 分享图）。
