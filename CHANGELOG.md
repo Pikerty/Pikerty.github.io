@@ -4,6 +4,11 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-22
 
+### v5.3 Telegram 链接隐私处理
+- 原因：页脚与 README 的 Telegram 链接为手机号形式，公开暴露号码，与全站去个人化/隐私清理冲突。用户提供的「Zippery Pikerty」经核查为显示名形式，候选用户名 @Zippery / @ZipperyPikerty / @Zippery_Pikerty 的 t.me 公开页均无资料显示，未能核实为其用户名，故不贸然替换为未核实链接。
+- 改动：临时下线 Telegram 入口（hub.js 页脚社交栏、README 关注创作者行），其他 GitHub / X / Instagram / Facebook 链接保留；待确认正确的 @用户名后以用户名链接恢复。
+- 测试：推送前核对线上 HEAD 与 hub.js/README.md/CHANGELOG.md 一致；JS 语法与残留链接 grep 检查。
+
 ### v5.2 排版宽松化：大标题与全站留白
 - 用户反馈：排版太紧凑、大字标题太挤，要求像最初改版那样宽松简约。本次只改排版间距，不改功能、内容与黑白灰配色。
 - 首屏：上下留白 104/72px → 152/104px；大标题字号上限 76 → 88px、行高 1.10 → 1.20、字距由 -0.03em 放宽到 -0.012em，标题上下间距加大；副标题行高 1.80、行宽收窄到 620px；搜索键与快捷入口间距加大。

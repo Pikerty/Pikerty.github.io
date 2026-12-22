@@ -234,7 +234,6 @@ initReveal(document);
  var links=[
   ['GitHub','https://github.com/Pikerty',icons.github],
   ['X','https://x.com/PikertyLvery',icons.x],
-  ['Telegram','https://t.me/+8619808246285',icons.telegram],
   ['Instagram','https://www.instagram.com/pikertylvery',icons.instagram],
   ['Facebook','https://www.facebook.com/profile.php?id=61595852169522',icons.facebook]
  ];
