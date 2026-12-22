@@ -4,6 +4,11 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-22
 
+### v5.4 Telegram 用户名链接恢复
+- 原因：用户确认 Telegram 用户名为 @Alexwest_Pikerty；t.me 公开页显示名与用户此前提供的显示名一致，核实通过。
+- 改动：页脚社交栏（hub.js）与 README 关注创作者行恢复 Telegram 入口，链接为 https://t.me/Alexwest_Pikerty（用户名形式，不暴露手机号）；其他社交链接不变。
+- 测试：推送前重新下载线上 hub.js/README.md/CHANGELOG.md，blob SHA 与本地基线（main 276ec25）完全一致，diff 仅本次恢复；JS 语法检查。
+
 ### v5.3 Telegram 链接隐私处理
 - 原因：页脚与 README 的 Telegram 链接为手机号形式，公开暴露号码，与全站去个人化/隐私清理冲突。用户提供的「Zippery Pikerty」经核查为显示名形式，候选用户名 @Zippery / @ZipperyPikerty / @Zippery_Pikerty 的 t.me 公开页均无资料显示，未能核实为其用户名，故不贸然替换为未核实链接。
 - 改动：临时下线 Telegram 入口（hub.js 页脚社交栏、README 关注创作者行），其他 GitHub / X / Instagram / Facebook 链接保留；待确认正确的 @用户名后以用户名链接恢复。

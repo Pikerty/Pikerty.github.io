@@ -8,7 +8,7 @@ PIKERTY 公益数字资源库：面向所有互联网用户开放的公益型数
 - Founder & Maintainer: Pikerty
 - Designed and maintained by Pikerty.
 - Copyright © 2026-2027 Pikerty. All rights reserved.
-- 关注创作者：[GitHub](https://github.com/Pikerty) · [X](https://x.com/PikertyLvery) · [Instagram](https://www.instagram.com/pikertylvery) · [Facebook](https://www.facebook.com/profile.php?id=61595852169522)
+- 关注创作者：[GitHub](https://github.com/Pikerty) · [X](https://x.com/PikertyLvery) · [Telegram](https://t.me/Alexwest_Pikerty) · [Instagram](https://www.instagram.com/pikertylvery) · [Facebook](https://www.facebook.com/profile.php?id=61595852169522)
 
 ## 内容体系
 
@@ -40,3 +40,4 @@ GitHub Pages 静态部署，纯 HTML + CSS + JavaScript，无付费 API、无后
 - v5.1（2026-12-22）：页脚创作者社交链接（GitHub / X / Telegram / Instagram / Facebook）。
 - v5.2（2026-12-22）：排版宽松化——大标题行高与字距放宽、首屏与区块留白加大、正文行高 1.85、卡片内边距与间距加大，整体更简约安静。
 - v5.3（2026-12-22）：Telegram 手机号形式链接临时下线（页脚与 README），待确认 @用户名后以用户名链接恢复，避免公开暴露号码。
+- v5.4（2026-12-22）：Telegram 以用户名链接恢复（@Alexwest_Pikerty，页脚与 README），不再暴露手机号。
