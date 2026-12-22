@@ -20,7 +20,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "OpenAI general AI assistant for writing, coding, analysis and multimodal chat.",
+  "name_en": "ChatGPT"
  },
  {
   "id": "claude",
@@ -43,7 +45,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Anthropic AI assistant, strong at long text and code.",
+  "name_en": "Claude"
  },
  {
   "id": "gemini",
@@ -66,7 +70,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Google AI assistant integrated with Search and Workspace.",
+  "name_en": "Gemini"
  },
  {
   "id": "deepseek",
@@ -89,7 +95,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Open large-model and chat service with strong reasoning.",
+  "name_en": "DeepSeek"
  },
  {
   "id": "perplexity",
@@ -112,7 +120,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "AI search with citations, useful for sourced research.",
+  "name_en": "Perplexity"
  },
  {
   "id": "grok",
@@ -134,7 +144,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "xAI assistant connected with information on X.",
+  "name_en": "Grok"
  },
  {
   "id": "notebooklm",
@@ -157,7 +169,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Google research tool that turns documents into summaries and audio.",
+  "name_en": "NotebookLM"
  },
  {
   "id": "cursor",
@@ -179,7 +193,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "AI-native code editor for pair programming.",
+  "name_en": "Cursor"
  },
  {
   "id": "windsurf",
@@ -201,7 +217,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "AI coding IDE with agentic code editing.",
+  "name_en": "Windsurf"
  },
  {
   "id": "hugging-face",
@@ -224,7 +242,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Open models and datasets platform with hosting and demos.",
+  "name_en": "Hugging Face"
  },
  {
   "id": "google-chrome",
@@ -245,7 +265,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Mainstream browser with the richest extension ecosystem.",
+  "name_en": "Google Chrome"
  },
  {
   "id": "microsoft-edge",
@@ -266,7 +288,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Microsoft browser with built-in AI and vertical tabs.",
+  "name_en": "Microsoft Edge"
  },
  {
   "id": "firefox",
@@ -289,7 +313,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Mozilla open-source browser focused on privacy.",
+  "name_en": "Firefox"
  },
  {
   "id": "chrome-web-store",
@@ -311,7 +337,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Official store for Chrome extensions and themes.",
+  "name_en": "Chrome Web Store"
  },
  {
   "id": "ublock-origin",
@@ -333,7 +361,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Efficient ad and tracker blocking extension.",
+  "name_en": "uBlock Origin"
  },
  {
   "id": "bitwarden",
@@ -355,7 +385,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Open-source password manager with cross-platform sync.",
+  "name_en": "Bitwarden"
  },
  {
   "id": "privacy-badger",
@@ -377,7 +409,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "EFF extension that automatically blocks trackers.",
+  "name_en": "Privacy Badger"
  },
  {
   "id": "figma",
@@ -400,7 +434,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Collaborative interface design tool that runs in the browser.",
+  "name_en": "Figma"
  },
  {
   "id": "notion",
@@ -422,7 +458,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Notes, documents and project management in one place.",
+  "name_en": "Notion"
  },
  {
   "id": "obsidian",
@@ -445,7 +483,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Local-first notes with bidirectional links.",
+  "name_en": "Obsidian"
  },
  {
   "id": "vs-code",
@@ -468,7 +508,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Microsoft open-source code editor with a huge plugin ecosystem.",
+  "name_en": "VS Code"
  },
  {
   "id": "github-desktop",
@@ -490,7 +532,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Official GitHub desktop client for graphical Git.",
+  "name_en": "GitHub Desktop"
  },
  {
   "id": "davinci-resolve",
@@ -513,7 +557,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Professional editing and color grading; capable free version.",
+  "name_en": "DaVinci Resolve"
  },
  {
   "id": "audacity",
@@ -535,7 +581,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Open-source audio recording and editing.",
+  "name_en": "Audacity"
  },
  {
   "id": "bbc",
@@ -557,7 +605,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "British Broadcasting Corporation: international news and documentaries.",
+  "name_en": "BBC"
  },
  {
   "id": "reuters",
@@ -579,7 +629,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Reuters: global finance and breaking news.",
+  "name_en": "Reuters"
  },
  {
   "id": "associated-press",
@@ -601,7 +653,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Associated Press: global wire news.",
+  "name_en": "Associated Press"
  },
  {
   "id": "the-guardian",
@@ -623,7 +677,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "The Guardian: open-access British newspaper.",
+  "name_en": "The Guardian"
  },
  {
   "id": "financial-times",
@@ -645,7 +701,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Financial Times: in-depth finance reporting.",
+  "name_en": "Financial Times"
  },
  {
   "id": "the-new-york-times",
@@ -667,7 +725,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "The New York Times: international and in-depth reporting.",
+  "name_en": "The New York Times"
  },
  {
   "id": "bloomberg",
@@ -689,7 +749,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Bloomberg: global financial market news.",
+  "name_en": "Bloomberg"
  },
  {
   "id": "r32",
@@ -711,7 +773,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Official site of Xinhua, China national news agency.",
+  "name_en": "Xinhua"
  },
  {
   "id": "r33",
@@ -733,7 +797,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "News channel of China Media Group.",
+  "name_en": "CCTV News"
  },
  {
   "id": "r34",
@@ -755,7 +821,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Financial news and in-depth investigative reporting.",
+  "name_en": "Caixin"
  },
  {
   "id": "r35",
@@ -777,7 +845,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Current affairs and ideas news media.",
+  "name_en": "The Paper"
  },
  {
   "id": "r36",
@@ -799,7 +869,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Singapore Chinese-language media with an international perspective.",
+  "name_en": "Lianhe Zaobao"
  },
  {
   "id": "google-scholar",
@@ -821,7 +893,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Academic literature search with citation tracking.",
+  "name_en": "Google Scholar"
  },
  {
   "id": "arxiv",
@@ -844,7 +918,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Preprint archive for physics, mathematics and computer science.",
+  "name_en": "arXiv"
  },
  {
   "id": "nature",
@@ -866,7 +942,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Leading multidisciplinary science journal.",
+  "name_en": "Nature"
  },
  {
   "id": "science",
@@ -888,7 +966,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Journal of the American Association for the Advancement of Science.",
+  "name_en": "Science"
  },
  {
   "id": "pubmed",
@@ -911,7 +991,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Biomedical literature database with free search.",
+  "name_en": "PubMed"
  },
  {
   "id": "semantic-scholar",
@@ -934,7 +1016,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "AI-powered academic search and citation graph.",
+  "name_en": "Semantic Scholar"
  },
  {
   "id": "ieee-xplore",
@@ -956,7 +1040,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Electrical, electronics and computer engineering literature.",
+  "name_en": "IEEE Xplore"
  },
  {
   "id": "acm-digital-library",
@@ -978,7 +1064,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Computer science literature library.",
+  "name_en": "ACM Digital Library"
  },
  {
   "id": "springer-nature",
@@ -1000,7 +1088,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Large academic publishing platform.",
+  "name_en": "Springer Nature"
  },
  {
   "id": "sciencedirect",
@@ -1022,7 +1112,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Elsevier journals and books platform.",
+  "name_en": "ScienceDirect"
  },
  {
   "id": "jstor",
@@ -1044,7 +1136,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Humanities and social science journals and book archive.",
+  "name_en": "JSTOR"
  },
  {
   "id": "r48",
@@ -1066,7 +1160,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Chinese academic journals and dissertations database.",
+  "name_en": "CNKI"
  },
  {
   "id": "r49",
@@ -1088,7 +1184,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Chinese academic and dissertation database.",
+  "name_en": "Wanfang Data"
  },
  {
   "id": "github",
@@ -1111,7 +1209,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "World largest code hosting and collaboration platform.",
+  "name_en": "GitHub"
  },
  {
   "id": "gitlab",
@@ -1133,7 +1233,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "DevOps and code hosting platform.",
+  "name_en": "GitLab"
  },
  {
   "id": "stack-overflow",
@@ -1155,7 +1257,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Programmer Q&A community.",
+  "name_en": "Stack Overflow"
  },
  {
   "id": "mdn-web-docs",
@@ -1178,7 +1282,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Mozilla authoritative Web development documentation.",
+  "name_en": "MDN Web Docs"
  },
  {
   "id": "w3schools",
@@ -1200,7 +1306,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Beginner-friendly Web technology tutorials.",
+  "name_en": "W3Schools"
  },
  {
   "id": "vercel",
@@ -1222,7 +1330,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Frontend deployment and hosting platform.",
+  "name_en": "Vercel"
  },
  {
   "id": "cloudflare",
@@ -1245,7 +1355,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "CDN, DNS and edge computing platform.",
+  "name_en": "Cloudflare"
  },
  {
   "id": "docker",
@@ -1267,7 +1379,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Containerized development and deployment.",
+  "name_en": "Docker"
  },
  {
   "id": "npm",
@@ -1289,7 +1403,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "JavaScript package registry.",
+  "name_en": "npm"
  },
  {
   "id": "pypi",
@@ -1311,7 +1427,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Python package index.",
+  "name_en": "PyPI"
  },
  {
   "id": "coursera",
@@ -1333,7 +1451,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Online courses from universities and companies.",
+  "name_en": "Coursera"
  },
  {
   "id": "edx",
@@ -1355,7 +1475,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Online courses from Harvard, MIT and other universities.",
+  "name_en": "edX"
  },
  {
   "id": "mit-opencourseware",
@@ -1377,7 +1499,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "All MIT course materials published free.",
+  "name_en": "MIT OpenCourseWare"
  },
  {
   "id": "khan-academy",
@@ -1399,7 +1523,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Free foundational education and practice.",
+  "name_en": "Khan Academy"
  },
  {
   "id": "freecodecamp",
@@ -1422,7 +1548,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Free programming courses and certifications.",
+  "name_en": "freeCodeCamp"
  },
  {
   "id": "mooc",
@@ -1444,7 +1572,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Chinese university MOOC platform.",
+  "name_en": "China University MOOC"
  },
  {
   "id": "r66",
@@ -1466,7 +1596,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Official education resources platform of China Ministry of Education.",
+  "name_en": "National Smart Education Platform"
  },
  {
   "id": "deepl",
@@ -1487,7 +1619,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "High-quality machine translation.",
+  "name_en": "DeepL"
  },
  {
   "id": "google",
@@ -1508,7 +1642,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Multilingual and image translation.",
+  "name_en": "Google Translate"
  },
  {
   "id": "tinypng",
@@ -1530,7 +1666,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Image compression with high fidelity.",
+  "name_en": "TinyPNG"
  },
  {
   "id": "squoosh",
@@ -1553,7 +1691,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Google local image compression and format conversion.",
+  "name_en": "Squoosh"
  },
  {
   "id": "ilovepdf",
@@ -1575,7 +1715,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "PDF merge, split and conversion toolkit.",
+  "name_en": "iLovePDF"
  },
  {
   "id": "time-is",
@@ -1597,7 +1739,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Precise time and time-zone reference.",
+  "name_en": "time.is"
  },
  {
   "id": "wolframalpha",
@@ -1619,7 +1763,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Computational knowledge engine for math and science.",
+  "name_en": "WolframAlpha"
  },
  {
   "id": "coolors",
@@ -1641,7 +1787,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Color palette generator.",
+  "name_en": "Coolors"
  },
  {
   "id": "harvard-online",
@@ -1663,7 +1811,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Harvard online courses, free and paid; certificate terms vary by course.",
+  "name_en": "Harvard Online"
  },
  {
   "id": "stanford-online",
@@ -1685,7 +1835,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Stanford online learning platform with courses and professional certificates.",
+  "name_en": "Stanford Online"
  },
  {
   "id": "yale-open-courses",
@@ -1708,7 +1860,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Yale open courses with complete free course materials.",
+  "name_en": "Yale Open Courses"
  },
  {
   "id": "openlearn",
@@ -1730,7 +1884,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Open University free learning platform with free courses and statements of participation.",
+  "name_en": "OpenLearn"
  },
  {
   "id": "google-career-certificates",
@@ -1752,7 +1908,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Google career certificates in data, IT, project management and more; fees and aid per official site.",
+  "name_en": "Google Career Certificates"
  },
  {
   "id": "microsoft-learn",
@@ -1774,7 +1932,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Microsoft official learning platform: free paths and paid certification exams.",
+  "name_en": "Microsoft Learn"
  },
  {
   "id": "aws-skill-builder",
@@ -1795,7 +1955,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Amazon cloud training with free digital courses and paid subscriptions.",
+  "name_en": "AWS Skill Builder"
  },
  {
   "id": "cisco-networking-academy",
@@ -1817,7 +1979,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Cisco Networking Academy courses in networking, security and programming.",
+  "name_en": "Cisco Networking Academy"
  },
  {
   "id": "ibm-skillsbuild",
@@ -1839,7 +2003,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "IBM free skills platform covering AI, data and cybersecurity.",
+  "name_en": "IBM SkillsBuild"
  },
  {
   "id": "hubspot-academy",
@@ -1860,7 +2026,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "HubSpot free marketing and sales courses and certificates.",
+  "name_en": "HubSpot Academy"
  },
  {
   "id": "github-student-developer-pack",
@@ -1882,7 +2050,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Student developer benefits bundle; student verification required.",
+  "name_en": "GitHub Student Developer Pack"
  },
  {
   "id": "jetbrains",
@@ -1904,7 +2074,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Free JetBrains IDE licenses for students; verification required.",
+  "name_en": "JetBrains Student Plan"
  },
  {
   "id": "microsoft",
@@ -1926,7 +2098,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Microsoft education products and offers; eligibility and region per official site.",
+  "name_en": "Microsoft Education"
  },
  {
   "id": "autodesk",
@@ -1948,7 +2122,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Autodesk education licenses for eligible students and teachers.",
+  "name_en": "Autodesk Education"
  },
  {
   "id": "model-context-protocol",
@@ -1971,7 +2147,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Official MCP site: open protocol connecting AI apps with tools and data.",
+  "name_en": "Model Context Protocol"
  },
  {
   "id": "ollama",
@@ -1993,7 +2171,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Run open large models locally; official downloads and model library.",
+  "name_en": "Ollama"
  },
  {
   "id": "libreoffice",
@@ -2015,7 +2195,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Free open-source office suite, official download.",
+  "name_en": "LibreOffice"
  },
  {
   "id": "blender",
@@ -2037,7 +2219,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Free open-source 3D creation suite, official download.",
+  "name_en": "Blender"
  },
  {
   "id": "obs-studio",
@@ -2059,7 +2243,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Free open-source streaming and recording software, official download.",
+  "name_en": "OBS Studio"
  },
  {
   "id": "tool-json",
@@ -2081,7 +2267,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Format, minify and validate JSON on this site.",
+  "name_en": "JSON Formatter"
  },
  {
   "id": "tool-markdown",
@@ -2103,7 +2291,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Edit and preview Markdown on this site.",
+  "name_en": "Markdown Preview"
  },
  {
   "id": "tool-html",
@@ -2125,7 +2315,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Preview HTML code on this site.",
+  "name_en": "HTML Preview"
  },
  {
   "id": "tool-gradient",
@@ -2147,7 +2339,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Generate CSS gradient code.",
+  "name_en": "CSS Gradient Generator"
  },
  {
   "id": "tool-image",
@@ -2169,7 +2363,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Compress and convert images locally in your browser; nothing is uploaded.",
+  "name_en": "Image Compressor & Converter"
  },
  {
   "id": "tool-password",
@@ -2191,7 +2387,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Check password strength locally; passwords are never saved.",
+  "name_en": "Password Strength Checker"
  },
  {
   "id": "tool-timestamp",
@@ -2213,7 +2411,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Convert between Unix timestamps and dates.",
+  "name_en": "Timestamp Converter"
  },
  {
   "id": "tool-unit",
@@ -2235,7 +2435,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Convert length, weight and temperature.",
+  "name_en": "Unit Converter"
  },
  {
   "id": "tool-base",
@@ -2257,7 +2459,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Convert binary, octal, decimal and hexadecimal.",
+  "name_en": "Base Converter"
  },
  {
   "id": "tool-diff",
@@ -2279,7 +2483,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Compare two texts line by line.",
+  "name_en": "Text Diff"
  },
  {
   "id": "tool-count",
@@ -2301,7 +2507,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Count words, characters and lines.",
+  "name_en": "Word Counter"
  },
  {
   "id": "tool-regex",
@@ -2323,7 +2531,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Test regular expressions locally.",
+  "name_en": "Regex Tester"
  },
  {
   "id": "tool-base64",
@@ -2345,7 +2555,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Encode and decode Base64.",
+  "name_en": "Base64 Encode/Decode"
  },
  {
   "id": "tool-url",
@@ -2367,7 +2579,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Encode and decode URLs.",
+  "name_en": "URL Encode/Decode"
  },
  {
   "id": "tool-color",
@@ -2389,7 +2603,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Pick colors and convert HEX/RGB.",
+  "name_en": "Color Picker"
  },
  {
   "id": "tool-calc",
@@ -2411,7 +2627,9 @@
   "local_file": "",
   "license": "本站原创工具",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Basic arithmetic calculator.",
+  "name_en": "Online Calculator"
  },
  {
   "id": "resource-index-csv",
@@ -2433,7 +2651,9 @@
   "local_file": "downloads/pikerty-resource-index.csv",
   "license": "CC BY 4.0（仅本站整理的索引元数据）",
   "eligibility": "所有访客",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Downloadable CSV index of this library for offline reference.",
+  "name_en": "PIKERTY 资源索引 CSV"
  },
  {
   "id": "figma-education",
@@ -2455,7 +2675,9 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Figma education plan; education eligibility required.",
+  "name_en": "Figma Education"
  },
  {
   "id": "cloudflare-free",
@@ -2477,6 +2699,8 @@
   "local_file": "",
   "license": "以官方网站条款为准",
   "eligibility": "以官网资格说明为准",
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-22",
+  "description_en": "Cloudflare free CDN, DNS and security tier.",
+  "name_en": "Cloudflare Free Plan"
  }
 ]

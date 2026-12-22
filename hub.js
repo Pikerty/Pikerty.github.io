@@ -1,32 +1,161 @@
 (function(){
+'use strict';
+var I=window.PIKERTY_I18N||{langs:['zh-CN'],ui:{},cat:{},enum:{}};
+var params=new URLSearchParams(location.search);
+var lang=params.get('lang')||'';
+try{if(!lang)lang=localStorage.getItem('pikerty-lang')||''}catch(e){}
+if(I.langs.indexOf(lang)<0){var nav=(navigator.language||'en');lang=I.langs.indexOf(nav)>-1?nav:(nav.indexOf('zh')===0?'zh-CN':(I.langs.indexOf(nav.slice(0,2))>-1?nav.slice(0,2):'en'));}
+function t(k){return (I.ui[lang]&&I.ui[lang][k])||(I.ui.en&&I.ui.en[k])||(I.ui['zh-CN']&&I.ui['zh-CN'][k])||k}
+function isZh(){return lang==='zh-CN'||lang==='zh-TW'}
 function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-function catName(id){var c=(window.PIKERTY_CATEGORIES||[]).find(function(x){return x.id===id});return c?c.title:id}
+function enVal(v){return isZh()?v:(I.enum[v]||v)}
+function rName(r){return isZh()?r.name:(r.name_en||r.name)}
+function rDesc(r){return isZh()?r.description:(r.description_en||r.description)}
+function catTitle(id){var c=I.cat[lang]&&I.cat[lang][id];if(c)return c.title;var f=(window.PIKERTY_CATEGORIES||[]).find(function(x){return x.id===id});return f?f.title:id}
+function catDesc(id){var c=I.cat[lang]&&I.cat[lang][id];return c?c.desc:''}
+function typeName(r){return r.resource_type==='tool'?t('ext_tool'):r.resource_type==='local'?t('local_res'):t('ext_res')}
+function fmtDate(s){if(!s)return '';var d=new Date(s+'T00:00:00');try{return new Intl.DateTimeFormat(lang,{year:'numeric',month:'short',day:'numeric'}).format(d)}catch(e){return s}}
+function withLang(href){if(!href||/^(https?:|mailto:|#|downloads\/)/.test(href))return href;var u=new URL(href,location.href);u.searchParams.set('lang',lang);return u.pathname.split('/').pop()+u.search+u.hash}
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+try{localStorage.setItem('pikerty-lang',lang)}catch(e){}
+/* hreflang + canonical */
+(function(){var base='https://Pikerty.github.io/'+(location.pathname.split('/').pop()||'index.html');I.langs.forEach(function(l){var link=document.createElement('link');link.rel='alternate';link.hreflang=l;link.href=base+'?lang='+l;document.head.appendChild(link)});var x=document.createElement('link');x.rel='alternate';x.hreflang='x-default';x.href=base;document.head.appendChild(x);})();
+/* static i18n */
+document.querySelectorAll('[data-i18n]').forEach(function(el){el.textContent=t(el.dataset.i18n)});
+document.querySelectorAll('[data-i18n-ph]').forEach(function(el){el.placeholder=t(el.dataset.i18nPh)});
+document.querySelectorAll('[data-i18n-aria]').forEach(function(el){el.setAttribute('aria-label',t(el.dataset.i18nAria))});
+var cat=document.body.dataset.category||'';
+var pageTitleKey=document.body.dataset.titleKey||'';
+if(pageTitleKey)document.title=(pageTitleKey.indexOf('cat:')===0?catTitle(pageTitleKey.slice(4)):t(pageTitleKey))+' — PIKERTY';
+var meta=document.querySelector('meta[name="description"]');
+if(meta&&document.body.dataset.descKey){var dk=document.body.dataset.descKey;meta.content=dk.indexOf('cat:')===0?catDesc(dk.slice(4)):t(dk)}
+var h1=document.querySelector('[data-page-h1]');if(h1)h1.textContent=catTitle(cat);
+var sub=document.querySelector('[data-page-sub]');if(sub)sub.textContent=catDesc(cat);
+/* language selector */
+(function(){
+ var host=document.querySelector('.top-actions');if(!host)return;
+ var wrap=document.createElement('div');wrap.className='langwrap';
+ var names={};I.langs.forEach(function(l){names[l]=(I.ui[l]&&I.ui[l].lang_name)||l});
+ wrap.innerHTML='<button class="langbtn" aria-haspopup="menu" aria-expanded="false" aria-label="Language"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg><span>'+esc(names[lang])+'</span></button><div class="langmenu" role="menu" hidden>'+I.langs.map(function(l){return '<button role="menuitemradio" aria-checked="'+(l===lang)+'" data-lang="'+l+'"><span>'+esc(names[l])+'</span><span class="check" aria-hidden="true">✓</span></button>'}).join('')+'</div>';
+ host.insertBefore(wrap,host.firstChild);
+ var btn=wrap.querySelector('.langbtn'),menu=wrap.querySelector('.langmenu');
+ function close(){menu.hidden=true;btn.setAttribute('aria-expanded','false')}
+ btn.onclick=function(e){e.stopPropagation();menu.hidden=!menu.hidden;btn.setAttribute('aria-expanded',String(!menu.hidden))};
+ document.addEventListener('click',function(e){if(!wrap.contains(e.target))close()});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+ menu.querySelectorAll('[data-lang]').forEach(function(b){b.onclick=function(){try{localStorage.setItem('pikerty-lang',b.dataset.lang)}catch(e){}var u=new URL(location.href);u.searchParams.set('lang',b.dataset.lang);location.href=u.toString()}});
+})();
+/* preserve lang on internal links */
+document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(h&&!/^(https?:|mailto:|#)/.test(h)&&h.indexOf('.html')>-1)a.setAttribute('href',withLang(h))});
+document.querySelectorAll('form[action]').forEach(function(f){var inp=document.createElement('input');inp.type='hidden';inp.name='lang';inp.value=lang;f.appendChild(inp)});
+/* favorites */
 var favs=[];try{favs=JSON.parse(localStorage.getItem('pikerty-favs')||'[]')}catch(e){}
-function typeName(r){return r.resource_type==='tool'?'站内工具':r.resource_type==='local'?'站内资源':'外部资源'}
-function card(r){var on=favs.indexOf(r.id)>-1;var main=r.resource_type==='local'?'<a href="'+esc(r.local_file)+'" download data-visit="'+r.id+'">下载资源 ↓</a>':r.resource_type==='tool'?'<a href="'+esc(r.official_url)+'" data-visit="'+r.id+'">站内使用 →</a>':'<a href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer" data-visit="'+r.id+'">访问官网 →</a>';
-return '<article class="card"><div class="row"><div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><button class="fav'+(on?' on':'')+'" data-fav="'+r.id+'" aria-label="收藏 '+esc(r.name)+'">'+(on?'★':'☆')+'</button></div><h3><a href="resource.html?id='+encodeURIComponent(r.id)+'">'+esc(r.name)+'</a></h3><p>'+esc(r.description)+'</p><div class="tags">'+r.tags.map(function(t){return '#'+esc(t)}).join(' ')+'</div><div class="meta">'+esc(catName(r.category))+' · '+typeName(r)+' · '+esc(r.pricing)+' · '+esc(r.language)+'</div><div class="actions">'+main+'<a href="resource.html?id='+encodeURIComponent(r.id)+'">详情</a></div></article>'}
-function bind(root){root.querySelectorAll('[data-fav]').forEach(function(b){b.onclick=function(){var id=b.dataset.fav,i=favs.indexOf(id);i>-1?favs.splice(i,1):favs.push(id);try{localStorage.setItem('pikerty-favs',JSON.stringify(favs))}catch(e){}location.reload();}});root.querySelectorAll('[data-visit]').forEach(function(a){a.onclick=function(){try{var r=JSON.parse(localStorage.getItem('pikerty-recent')||'[]');r=[a.dataset.visit].concat(r.filter(function(x){return x!==a.dataset.visit})).slice(0,12);localStorage.setItem('pikerty-recent',JSON.stringify(r))}catch(e){}}});}
+function saveFavs(){try{localStorage.setItem('pikerty-favs',JSON.stringify(favs))}catch(e){}}
 var R=window.PIKERTY_RESOURCES||[];
-document.querySelectorAll('[data-render]').forEach(function(el){var mode=el.dataset.render,list=[];
- if(mode==='featured')list=R.filter(function(r){return r.featured}).slice(0,8);
- else if(mode==='latest')list=R.slice(-8).reverse();
- else if(mode.indexOf('cat:')===0){var cs=mode.slice(4).split(',');list=R.filter(function(r){return cs.indexOf(r.category)>-1}).slice(0,8);}
- el.innerHTML=list.map(card).join('');bind(el);});
-var cg=document.getElementById('catGrid');if(cg){cg.innerHTML=window.PIKERTY_CATEGORIES.map(function(c){var n=R.filter(function(r){return r.category===c.id}).length;var href=c.id==='tools'?'tools.html':c.id+'.html';return '<a class="cat" href="'+href+'"><strong>'+esc(c.title)+'</strong><p>'+esc(c.desc)+'</p><span class="muted">'+n+' 个资源 →</span></a>'}).join('');}
-var cat=document.body.dataset.category,grid=document.getElementById('grid');
-if(grid){var search=document.getElementById('q'),chips=document.getElementById('chips'),empty=document.getElementById('empty'),count=document.getElementById('count'),activeTag='';
- var params=new URLSearchParams(location.search);if(params.get('q')&&search)search.value=params.get('q');
- function render(){var q=(search?search.value:'').trim().toLowerCase();var list=R.filter(function(r){if(cat==='favorites')return favs.indexOf(r.id)>-1;if(cat!=='all'&&r.category!==cat)return false;if(activeTag&&r.tags.indexOf(activeTag)<0)return false;if(q&&!(r.name+' '+r.description+' '+catName(r.category)+' '+r.tags.join(' ')).toLowerCase().includes(q))return false;return true;});
-  if(count)count.textContent=list.length+' 个资源';if(empty)empty.hidden=list.length>0;grid.innerHTML=list.map(card).join('');bind(grid);}
- if(chips){var tags=[];R.forEach(function(r){if(cat==='all'||cat==='favorites'||r.category===cat)r.tags.forEach(function(t){if(tags.indexOf(t)<0)tags.push(t)})});
-  chips.innerHTML='<button class="chip active" data-tag="">全部标签</button>'+tags.slice(0,18).map(function(t){return '<button class="chip" data-tag="'+esc(t)+'">'+esc(t)+'</button>'}).join('');
-  chips.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){activeTag=b.dataset.tag;chips.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('active',x===b)});render();}});}
- if(search)search.addEventListener('input',render);render();}
+function card(r){
+ var on=favs.indexOf(r.id)>-1;
+ var main=r.resource_type==='local'?'<a href="'+esc(r.local_file)+'" download data-visit="'+r.id+'">'+t('download')+' <span class="arrow">↓</span></a>':r.resource_type==='tool'?'<a href="'+esc(withLang(r.official_url))+'" data-visit="'+r.id+'">'+t('use_tool')+' <span class="arrow">→</span></a>':'<a href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer" data-visit="'+r.id+'">'+t('visit')+' <span class="arrow">↗</span></a>';
+ return '<article class="card reveal"><div class="row"><div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><button class="fav'+(on?' on':'')+'" data-fav="'+r.id+'" aria-pressed="'+on+'" aria-label="'+esc(t('fav')+' '+rName(r))+'">'+(on?'★':'☆')+'</button></div><h3><a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+esc(rName(r))+'</a></h3><p>'+esc(rDesc(r))+'</p><div class="spacer"></div><div class="tags">'+r.tags.slice(0,3).map(function(x){return '#'+esc(enVal(x))}).join(' ')+'</div><div class="meta">'+esc(catTitle(r.category))+' · '+esc(enVal(r.pricing))+'</div><div class="actions">'+main+'<a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+t('details')+'</a></div></article>';
+}
+function bind(root){
+ root.querySelectorAll('[data-fav]').forEach(function(b){b.onclick=function(){
+  var id=b.dataset.fav,i=favs.indexOf(id);
+  if(i>-1)favs.splice(i,1);else favs.push(id);saveFavs();
+  var on=favs.indexOf(id)>-1;
+  document.querySelectorAll('[data-fav="'+id+'"]').forEach(function(x){x.classList.toggle('on',on);x.setAttribute('aria-pressed',String(on));if(x.classList.contains('fav'))x.textContent=on?'★':'☆';else x.textContent=(on?'★ ':'☆ ')+(on?t('faved'):t('fav'))});
+  if(cat==='favorites'&&window.__rerender)window.__rerender();
+ }});
+ root.querySelectorAll('[data-visit]').forEach(function(a){a.onclick=function(){try{var r=JSON.parse(localStorage.getItem('pikerty-recent')||'[]');r=[a.dataset.visit].concat(r.filter(function(x){return x!==a.dataset.visit})).slice(0,12);localStorage.setItem('pikerty-recent',JSON.stringify(r))}catch(e){}}});
+}
+/* home sections: 6 per row-block keeps last row balanced (3+3 / 2+2+2) */
+document.querySelectorAll('[data-render]').forEach(function(el){
+ var mode=el.dataset.render,list=[];
+ if(mode==='featured')list=R.filter(function(r){return r.featured}).slice(0,6);
+ else if(mode==='latest')list=R.slice(-6).reverse();
+ else if(mode.indexOf('cat:')===0){var cs=mode.slice(4).split(',');list=R.filter(function(r){return cs.indexOf(r.category)>-1}).slice(0,6);}
+ el.innerHTML=list.map(card).join('');bind(el);
+});
+var cg=document.getElementById('catGrid');
+if(cg){cg.innerHTML=(window.PIKERTY_CATEGORIES||[]).map(function(c){var n=R.filter(function(r){return r.category===c.id}).length;var href=c.id==='tools'?'tools.html':c.id+'.html';return '<a class="cat reveal" href="'+esc(withLang(href))+'"><strong>'+esc(catTitle(c.id))+'</strong><p>'+esc(catDesc(c.id))+'</p><span class="muted">'+t('count').replace('{n}',n)+' →</span></a>'}).join('');}
+/* listing pages */
+var grid=document.getElementById('grid');
+if(grid){
+ var search=document.getElementById('q'),chips=document.getElementById('chips'),empty=document.getElementById('empty'),count=document.getElementById('count'),activeTag='';
+ if(params.get('q')&&search)search.value=params.get('q');
+ function render(){
+  var q=(search?search.value:'').trim().toLowerCase();
+  var list=R.filter(function(r){
+   if(cat==='favorites'&&favs.indexOf(r.id)<0)return false;
+   if(cat!=='all'&&cat!=='favorites'&&r.category!==cat)return false;
+   if(activeTag&&r.tags.indexOf(activeTag)<0)return false;
+   if(q){var hay=(r.name+' '+(r.name_en||'')+' '+r.description+' '+(r.description_en||'')+' '+catTitle(r.category)+' '+r.tags.join(' ')+' '+r.tags.map(enVal).join(' ')).toLowerCase();if(hay.indexOf(q)<0)return false;}
+   return true;
+  });
+  if(count)count.textContent=t('count').replace('{n}',list.length);
+  if(empty)empty.hidden=list.length>0;
+  grid.innerHTML=list.map(card).join('');bind(grid);initReveal(grid);
+ }
+ window.__rerender=render;
+ if(chips){
+  var tags=[];R.forEach(function(r){if(cat==='all'||cat==='favorites'||r.category===cat)r.tags.forEach(function(x){if(tags.indexOf(x)<0)tags.push(x)})});
+  chips.innerHTML='<button class="chip active" data-tag="">'+t('all_tags')+'</button>'+tags.slice(0,18).map(function(x){return '<button class="chip" data-tag="'+esc(x)+'">'+esc(enVal(x))+'</button>'}).join('');
+  chips.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){activeTag=b.dataset.tag;chips.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('active',x===b)});render()}});
+ }
+ if(search)search.addEventListener('input',render);
+ render();
+}
+/* detail */
 var detail=document.getElementById('detail');
-if(detail){var id=new URLSearchParams(location.search).get('id'),r=R.find(function(x){return x.id===id});
- if(!r){detail.innerHTML='<h1>资源未找到</h1><p class="sub">该资源不存在或已下架。</p><a class="btn" href="resources.html">搜索资源</a>';}
- else{document.title=r.name+' — PIKERTY 公益数字资源库';var on=favs.indexOf(r.id)>-1;
-  var main=r.resource_type==='local'?'<a class="btn" href="'+esc(r.local_file)+'" download>下载资源</a>':r.resource_type==='tool'?'<a class="btn" href="'+esc(r.official_url)+'">站内使用</a>':'<a class="btn" href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer">访问官方网站</a>';
-  detail.innerHTML='<p class="eyebrow">'+esc(catName(r.category))+' · '+typeName(r)+'</p><h1>'+esc(r.name)+'</h1><p class="sub">'+esc(r.description)+'</p><p>'+main+' <button class="btn ghost" data-fav="'+r.id+'">'+(on?'★ 已收藏':'☆ 收藏')+'</button></p><h2>README</h2><table><tr><th>资源 ID</th><td>'+esc(r.id)+'</td></tr><tr><th>分类 / 标签</th><td>'+esc(catName(r.category))+' / '+r.tags.map(esc).join('、')+'</td></tr><tr><th>来源</th><td>'+(r.official_url?esc(r.official_url):'本站托管：'+esc(r.local_file))+'</td></tr><tr><th>授权协议</th><td>'+esc(r.license)+'</td></tr><tr><th>费用</th><td>'+esc(r.pricing)+'</td></tr><tr><th>适用资格</th><td>'+esc(r.eligibility)+'</td></tr><tr><th>语言 / 平台</th><td>'+esc(r.language)+' / '+esc(r.platform)+'</td></tr><tr><th>最近核实 / 更新</th><td>'+esc(r.last_verified)+' / '+esc(r.updated_at)+'</td></tr></table><p class="muted">外部资源的费用、资格与可用性以官方网站最新说明为准。</p>';bind(detail);
-  var rel=document.getElementById('related');var list=R.filter(function(x){return x.category===r.category&&x.id!==r.id}).slice(0,4);rel.innerHTML=list.map(card).join('');bind(rel);}}
+if(detail){
+ var id=params.get('id'),r=R.find(function(x){return x.id===id});
+ if(!r){detail.innerHTML='<div class="detail-hero"><h1>'+t('notfound')+'</h1><p class="sub">'+t('notfound_sub')+'</p><p class="detail-actions"><a class="btn" href="'+esc(withLang('resources.html'))+'">'+t('search_resources')+'</a></p></div>';}
+ else{
+  document.title=rName(r)+' — PIKERTY';
+  if(meta)meta.content=rDesc(r);
+  var on=favs.indexOf(r.id)>-1;
+  var main=r.resource_type==='local'?'<a class="btn" href="'+esc(r.local_file)+'" download>'+t('download')+'</a>':r.resource_type==='tool'?'<a class="btn" href="'+esc(withLang(r.official_url))+'">'+t('use_tool')+'</a>':'<a class="btn" href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer">'+t('visit')+' ↗</a>';
+  var source=r.official_url?'<a href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.official_url)+'</a>':esc(r.local_file);
+  detail.innerHTML=
+  '<div class="detail-hero reveal"><div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><p class="eyebrow">'+esc(catTitle(r.category))+' · '+esc(typeName(r))+'</p><h1>'+esc(rName(r))+'</h1><p class="sub">'+esc(rDesc(r))+'</p><div class="detail-actions">'+main+'<button class="btn ghost" data-fav="'+r.id+'" aria-pressed="'+on+'">'+(on?'★ '+t('faved'):'☆ '+t('fav'))+'</button></div></div>'+
+  '<div class="detail-grid"><div class="detail-card reveal"><h2>'+t('overview')+'</h2><p>'+esc(rDesc(r))+'</p><p>'+esc(enVal(r.eligibility))+'</p><p class="muted">'+t('disclaimer')+'</p></div>'+
+  '<div class="detail-card reveal"><h2>'+t('meta')+'</h2><dl class="meta-list">'+
+  '<div><dt>'+t('pricing')+'</dt><dd>'+esc(enVal(r.pricing))+'</dd></div>'+
+  '<div><dt>'+t('eligibility')+'</dt><dd>'+esc(enVal(r.eligibility))+'</dd></div>'+
+  '<div><dt>'+t('source')+'</dt><dd>'+source+'</dd></div>'+
+  '<div><dt>'+t('license')+'</dt><dd>'+esc(enVal(r.license))+'</dd></div>'+
+  '<div><dt>'+t('lang_platform')+'</dt><dd>'+esc(enVal(r.language))+' / '+esc(r.platform)+'</dd></div>'+
+  '<div><dt>'+t('cat_tags')+'</dt><dd>'+esc(catTitle(r.category))+' · '+r.tags.map(function(x){return esc(enVal(x))}).join(' · ')+'</dd></div>'+
+  '<div><dt>'+t('verified')+'</dt><dd>'+esc(fmtDate(r.last_verified))+'</dd></div>'+
+  '<div><dt>'+t('updated')+'</dt><dd>'+esc(fmtDate(r.updated_at))+'</dd></div>'+
+  '<div><dt>'+t('res_id')+'</dt><dd>'+esc(r.id)+'</dd></div>'+
+  '</dl></div></div>';
+  bind(detail);
+  var rel=document.getElementById('related');
+  if(rel){var list=R.filter(function(x){return x.category===r.category&&x.id!==r.id}).slice(0,3);rel.innerHTML=list.map(card).join('');bind(rel);}
+ }
+}
+/* about list */
+var al=document.querySelector('[data-about-list]');
+if(al)al.innerHTML=t('about_list').split('|').map(function(x){return '<li>'+esc(x)+'</li>'}).join('');
+/* tools headings from resource names */
+document.querySelectorAll('[data-tool-name]').forEach(function(el){var r=R.find(function(x){return x.id===el.dataset.toolName});if(r)el.textContent=rName(r)});
+/* scroll reveal */
+function initReveal(root){
+ var els=(root||document).querySelectorAll('.reveal:not(.in)');
+ if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return}
+ document.documentElement.classList.add('js-reveal');
+ var io=new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+   if(en.isIntersecting){
+    var sibs=en.target.parentElement?Array.prototype.indexOf.call(en.target.parentElement.children,en.target):0;
+    en.target.style.setProperty('--reveal-delay',Math.min(sibs%3,2)*70+'ms');
+    en.target.classList.add('in');io.unobserve(en.target);
+   }
+  });
+ },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+ els.forEach(function(e){io.observe(e)});
+}
+document.querySelectorAll('main section, .panel').forEach(function(s){if(!s.querySelector('.reveal'))s.classList.add('reveal')});
+initReveal(document);
 })();
