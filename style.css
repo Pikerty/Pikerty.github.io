@@ -466,3 +466,20 @@ html[data-theme="dark"] .utility-bar{background:rgba(0,0,0,.78)}
   .main-nav a{flex:none}
   .hero-poster{min-height:220px}
 }
+
+/* ---- Apple / iOS minimal layer (2026-12-22) ---- */
+:root{--radius:28px;--link:#0066cc}
+body{letter-spacing:-.01em}
+.brand{padding:72px 0 48px}
+.brand-name{font-weight:700;letter-spacing:.08em;text-indent:.08em}
+.brand h1{font-size:clamp(28px,4.6vw,40px);line-height:1.18;letter-spacing:-.02em}
+.section-title{font-size:clamp(30px,4vw,40px);letter-spacing:-.02em;margin-top:56px}
+.card,.featured,.about,.archive{border-radius:28px}
+.card{box-shadow:0 2px 20px rgba(0,0,0,.05)}
+.card:hover,.featured:hover{transform:translateY(-4px) scale(1.005)}
+.btn{border-radius:980px;padding:12px 26px;font-weight:600}
+.chip{border-radius:980px}
+.main-nav a{font-size:14px;letter-spacing:.01em}
+.hero-poster{border-radius:28px;overflow:hidden}
+@media(max-width:640px){.brand{padding:44px 0 32px}.card,.featured{border-radius:24px}}
+@media(prefers-reduced-motion:reduce){.card:hover,.featured:hover{transform:none}}

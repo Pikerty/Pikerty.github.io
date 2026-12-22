@@ -1,17 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 <channel>
-<title>Pikerty — 记录生活与学习</title>
+<title>Pikerty — AI、游戏与实用指南</title>
 <link>https://Pikerty.github.io/</link>
-<description>Pikerty 的双语博客：学习、技术、旅行与日常记录。A bilingual blog by Pikerty.</description>
+<description>Pikerty 的个人站：AI 工具、独立游戏、实用指南与前沿科研。</description>
 <language>zh-CN</language>
-<item>
-<title>雅思备考 Day 4：餐厅英语，先从点一顿饭开始</title>
-<link>https://Pikerty.github.io/posts/ielts-day4.html</link>
-<guid>https://Pikerty.github.io/posts/ielts-day4.html</guid>
-<pubDate>Wed, 05 Nov 2026 00:00:00 GMT</pubDate>
-<description>每天 20 分钟，第 4 天练餐厅词汇和预约对话。</description>
-</item>
 <item>
 <title>打工度假签怎么选：澳洲 462 vs 新西兰</title>
 <link>https://Pikerty.github.io/posts/whv.html</link>

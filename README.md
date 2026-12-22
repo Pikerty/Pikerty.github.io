@@ -1,6 +1,6 @@
 # Pikerty 的个人博客
 
-Apple 风格的个人博客 / 日常记录站，托管在 GitHub Pages 上，纯 HTML + CSS + JavaScript 写成，没有用任何外部框架和库。
+Apple / iOS 极简风格的个人站：AI 工具、独立游戏、实用指南与前沿科研，托管在 GitHub Pages 上，纯 HTML + CSS + JavaScript 写成，没有用任何外部框架和库。
 
 - **网站**：https://Pikerty.github.io
 - **仓库**：https://github.com/Pikerty/Pikerty.github.io
@@ -11,19 +11,15 @@ Apple 风格的个人博客 / 日常记录站，托管在 GitHub Pages 上，纯
 ### 首页
 - **今日日期**：Hero 上方显示当前浏览日期，按所选语言格式化，每天自动变。
 - **海报**：深夜山月雪山海报做 Hero 背景，卡片和文章页配有时报广场、深色代码、深夜书桌海报，存在 `assets/`。
-- **最新文章**：4 篇起始文章（雅思 Day 4、WHV 澳洲 vs 新西兰、ai-romance 部署、第一人称美国旅行视频），可按学习 / 技术 / 旅行 / 生活分类筛选。
+- **项目作品**：《霓虹潮汐 Neon Tide》独立游戏（OpenGame / TapTap 试玩）、AI 工具与开源项目、小游戏与互动作品。
+- **最新文章**：WHV 澳洲 vs 新西兰、ai-romance 部署、第一人称美国旅行视频，可按学习 / 技术 / 旅行 / 生活分类筛选。
 - **前沿科研**：19 篇 Nature、Science、arXiv 的真实文章，分 5 个领域（太空天文 / 人工智能 / 生物医学 / 气候环境 / 物理）和 6 个国家或地区（中国 / 美国 / 欧洲 / 日本 / 韩国 / 其他地区），两排筛选可以叠加用；点卡片在新标签页读原文；下面的“浏览更多”按钮跟随当前领域，跳到该领域的 Nature 搜索页；筛到没有文章的组合会显示提示和“显示全部”按钮。
 - **归档**：按月份整理文章。
-- **关于我**：成都文理学院，大数据管理与应用，2026 年毕业，正在找数据分析 / 数据运营工作，备考雅思 5.5。
+- **关于我**：成都文理学院，大数据管理与应用，2027 届；做独立游戏和 AI 工具。
 
 ### 外网指南（`guide.html`）
 - **导航**：X、Reddit、YouTube、Discord、SpaceX、Hacker News、NASA、arXiv、GitHub、Stack Overflow、维基百科、Coursera、MIT OCW、可汗学院、BBC、路透社——每个都写了是干嘛的、新手怎么逛，整张卡片都能点，点开就是对应网站主页。
 - **文化词典**：18 个外网常用词，AMA、TL;DR、ELI5、meme、FOMO、GOAT、IMO、OP、NSFW、IRL、DM、LOL/LMAO、sus、vibe、no cap、touch grass、doomscrolling、based，每个都有中文意思加例句。
-
-### 考试指南（`ielts.html`）
-- **雅思**：什么是雅思（学术类 / 培训类）、考试流程、在哪报名（中国大陆 ielts.neea.cn、海外 ielts.org）、按目标分数分档（4.5 / 5.5 / 6.0–6.5 / 6.5–7.0 / 7.5+）、四项练法、每天 20 分钟一周计划、免费资源。
-- **其他英语考试**：PTE、托福 iBT、多邻国。
-- **其他语言考试**：日语 JLPT、韩语 TOPIK、德语歌德证书 / TestDaF、西班牙语 DELE、法语 DELF / DALF，全部用 CEFR（A1–C2）统一对照。
 
 ### 搜索
 - 首页顶部放大镜打开搜索面板，输关键词实时筛站内文章和前沿科研文章，显示“找到 X 条结果”；键盘按 `/` 就能直接打开搜索。
@@ -53,13 +49,12 @@ YouTube / LinkedIn 还没给真实账号，先没放图标，拿到账号后加�
 ```
 ├── index.html          首页
 ├── guide.html          外网导航与文化词典
-├── ielts.html          语言考试指南
 ├── style.css           全站样式（主题、动画、响应式）
 ├── script.js           全站脚本（语言、主题、搜索、筛选、进度条、日期）
 ├── feed.xml            RSS 订阅文件
 ├── CHANGELOG.md        全部修改记录（每次改动都补一条）
 ├── README.md           本文件
-├── posts/              4 篇文章（雅思 Day 4、WHV、ai-romance、旅行视频）
+├── posts/              3 篇文章（WHV、ai-romance、旅行视频）
 └── assets/             4 张海报图
     ├── hero-mountain.jpg   深夜山月（Hero）
     ├── times-square.jpg    时代广场夜景
