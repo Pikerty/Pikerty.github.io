@@ -33,4 +33,4 @@ GitHub Pages 静态部署，纯 HTML + CSS + JavaScript，无付费 API、无后
 
 见 [`CHANGELOG.md`](CHANGELOG.md)。
 
-当前版本 v4.0：黑白灰深色极简视觉、1240px 居中网格、滚动渐入、12 种语言（含阿拉伯语 RTL）；资源数据含英文名称与说明字段（name_en / description_en），语言选择保存在浏览器本地并可通过 ?lang= 分享。
+当前版本 v4.1：黑白灰极简视觉、昼夜模式（跟随系统外观、选择保存在浏览器本地）、首页居中隐藏搜索点击丝滑展开、1240px 居中网格、滚动渐入、12 种语言（含阿拉伯语 RTL）；资源数据含英文名称与说明字段（name_en / description_en），语言选择保存在浏览器本地并可通过 ?lang= 分享。

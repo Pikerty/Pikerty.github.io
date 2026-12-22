@@ -46,6 +46,59 @@ var sub=document.querySelector('[data-page-sub]');if(sub)sub.textContent=catDesc
  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
  menu.querySelectorAll('[data-lang]').forEach(function(b){b.onclick=function(){try{localStorage.setItem('pikerty-lang',b.dataset.lang)}catch(e){}var u=new URL(location.href);u.searchParams.set('lang',b.dataset.lang);location.href=u.toString()}});
 })();
+
+/* v4.1 theme (day/night) + centered hidden search */
+(function(){
+ var root=document.documentElement;
+ function curTheme(){return root.dataset.theme==='light'?'light':'dark'}
+ function setTheme(th,save){root.dataset.theme=th;var m=document.querySelector('meta[name="theme-color"]');if(!m){m=document.createElement('meta');m.name='theme-color';document.head.appendChild(m)}m.content=th==='light'?'#f5f5f7':'#050505';if(save){try{localStorage.setItem('pikerty-theme',th)}catch(e){}}}
+ if(!root.dataset.theme){var saved='';try{saved=localStorage.getItem('pikerty-theme')||''}catch(e){}setTheme(saved==='light'||saved==='dark'?saved:(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'),false)}else setTheme(curTheme(),false);
+ var host=document.querySelector('.top-actions');
+ var themeNames={'zh-CN':'切换昼夜模式','zh-TW':'切換晝夜模式',en:'Toggle day / night',ja:'昼夜モード切替',ko:'주야 모드 전환',es:'Cambiar día / noche',pt:'Alternar dia / noite',fr:'Basculer jour / nuit',de:'Tag / Nacht umschalten',ru:'День / ночь',ar:'تبديل النهار / الليل',hi:'दिन / रात बदलें'};
+ if(host){
+  var tb=document.createElement('button');tb.type='button';tb.className='iconbtn themebtn';tb.setAttribute('aria-label',themeNames[lang]||themeNames.en);tb.title=tb.getAttribute('aria-label');
+  tb.innerHTML='<svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>';
+  host.appendChild(tb);
+  tb.onclick=function(){setTheme(curTheme()==='light'?'dark':'light',true)};
+ }
+ /* header search icon -> centered expanding panel */
+ var gs=document.createElement('div');gs.className='globalsearch';gs.setAttribute('role','search');
+ gs.innerHTML='<form action="resources.html" method="get"><input name="q" type="search" placeholder="'+esc(t('search_ph'))+'" aria-label="'+esc(t('search'))+'"><input type="hidden" name="lang" value="'+esc(lang)+'"><button type="submit">'+esc(t('search_btn'))+'</button></form>';
+ document.body.appendChild(gs);
+ var gInput=gs.querySelector('input[name="q"]');
+ function closeGlobal(){gs.classList.remove('open')}
+ var headerSearch=host?host.querySelector('a.iconbtn'):null;
+ if(headerSearch){
+  headerSearch.addEventListener('click',function(e){
+   e.preventDefault();
+   var willOpen=!gs.classList.contains('open');
+   gs.classList.toggle('open',willOpen);
+   if(willOpen)setTimeout(function(){gInput.focus({preventScroll:true})},320);
+  });
+ }
+ document.addEventListener('click',function(e){if(gs.classList.contains('open')&&!gs.contains(e.target)&&!(headerSearch&&headerSearch.contains(e.target)))closeGlobal()});
+ /* hero search: hidden behind centered icon, morphs open */
+ var heroForm=document.querySelector('.hero .searchbar');
+ if(heroForm){
+  heroForm.classList.add('search-morph');
+  var input=heroForm.querySelector('input'),go=heroForm.querySelector('button');
+  if(go)go.classList.add('search-go');
+  var toggle=document.createElement('button');toggle.type='button';toggle.className='search-toggle';toggle.setAttribute('aria-label',t('search'));toggle.setAttribute('aria-expanded','false');
+  toggle.innerHTML='<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>';
+  heroForm.insertBefore(toggle,heroForm.firstChild);
+  var closeBtn=document.createElement('button');closeBtn.type='button';closeBtn.className='search-close';closeBtn.setAttribute('aria-label','Close');closeBtn.textContent='×';
+  heroForm.appendChild(closeBtn);
+  function openHero(){if(heroForm.classList.contains('open'))return;heroForm.classList.add('open');toggle.setAttribute('aria-expanded','true');setTimeout(function(){input.focus({preventScroll:true})},380)}
+  function closeHero(){heroForm.classList.remove('open');toggle.setAttribute('aria-expanded','false');input.blur()}
+  toggle.onclick=function(){heroForm.classList.contains('open')?input.focus({preventScroll:true}):openHero()};
+  heroForm.addEventListener('click',function(e){if(!heroForm.classList.contains('open')){e.preventDefault();openHero()}});
+  closeBtn.onclick=function(e){e.stopPropagation();closeHero()};
+  document.addEventListener('click',function(e){if(heroForm.classList.contains('open')&&!heroForm.contains(e.target)&&!input.value)closeHero()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeHero();closeGlobal()}});
+ }else{
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeGlobal()});
+ }
+})();
 /* preserve lang on internal links */
 document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(h&&!/^(https?:|mailto:|#)/.test(h)&&h.indexOf('.html')>-1)a.setAttribute('href',withLang(h))});
 document.querySelectorAll('form[action]').forEach(function(f){var inp=document.createElement('input');inp.type='hidden';inp.name='lang';inp.value=lang;f.appendChild(inp)});
