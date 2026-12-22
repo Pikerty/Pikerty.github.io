@@ -143,3 +143,84 @@ html[data-theme="light"] .themebtn .moon{opacity:0;transform:rotate(-70deg) scal
 .social-row a:hover .arr{transform:translate(1px,-1px);opacity:1}
 .social-row a:active{transform:scale(.97);transition-duration:.1s}
 @media(max-width:640px){.foot-social{flex-direction:column;align-items:flex-start}.social-row a{padding:9px 14px}}
+
+/* v5.2 spacious typography: loose, quiet, Apple-like breathing room.
+   User feedback: layout/text felt too compact, big titles too tight.
+   Only spacing, line-height and type scale change; no feature or colour change. */
+:root{--radius:22px}
+body{line-height:1.85}
+.wrap{padding-inline:40px}
+.top-in{padding:18px 40px;gap:32px}
+.top nav{gap:30px}
+.top nav a{padding:8px 2px}
+.hero{padding:152px 40px 104px}
+.eyebrow{letter-spacing:.34em}
+.hero h1{font-size:clamp(52px,6.8vw,88px);line-height:1.2;letter-spacing:-.012em;font-weight:680;margin:34px auto 30px;max-width:860px}
+.sub{line-height:1.8;max-width:620px}
+.hero .sub{font-size:21px;line-height:1.8}
+.hero .searchbar{margin:52px auto 24px}
+.hero .searchbar.search-morph{margin:52px auto 24px}
+.quick{gap:12px;margin-top:8px}
+.quick a{padding:10px 21px}
+section{padding:84px 0}
+h1{line-height:1.24;letter-spacing:-.012em;font-weight:680;margin:22px 0 26px}
+h2{font-size:34px;line-height:1.36;letter-spacing:-.01em;font-weight:680;margin:0 0 42px}
+h3{line-height:1.55;margin:28px 0 10px}
+p{line-height:1.85}
+.pagehead{padding-top:108px}
+.grid,.catgrid{gap:24px}
+.grid>*,.catgrid>*{flex-basis:calc((100% - 48px)/3)}
+.card,.cat{padding:36px}
+.card p,.cat p{font-size:15.5px;line-height:1.82;margin:0 0 18px}
+.icon{margin-bottom:6px}
+.tags,.meta,.muted{line-height:1.78}
+.actions{gap:26px;margin-top:28px}
+.cat strong{font-size:20px;letter-spacing:0}
+.cat p{margin-top:14px}
+.cat .muted{padding-top:14px}
+.chips{gap:10px;margin:30px 0}
+.chip{padding:9px 18px}
+.filterbar{gap:12px;margin:30px 0}
+.panel{padding:56px}
+.panel p{line-height:1.85;max-width:700px}
+footer{margin-top:144px;padding:84px 0 72px;line-height:1.85}
+.foot{gap:60px}
+.foot a{margin:13px 0}
+.foot-social{margin-top:68px;padding-top:42px}
+.tool{padding:38px;margin:26px 0}
+.tool h2{margin-bottom:22px}
+.tool textarea{line-height:1.8;padding:18px}
+.out{line-height:1.8;padding:20px}
+.detail-hero{padding:40px 0 16px}
+.detail-hero .icon{margin:0 auto 30px}
+.detail-actions{gap:14px;margin:42px 0 12px}
+.detail-grid{gap:24px;margin-top:68px}
+.detail-card{padding:42px}
+.detail-card h2{margin-bottom:20px}
+.detail-card p{line-height:1.85;margin:0 0 16px}
+.detail-card h3{margin:30px 0 8px}
+.meta-list>div{padding:17px 0;gap:24px}
+.related-head{margin-top:100px}
+.about-body h2{margin:68px 0 20px}
+.about-body p,.about-body li{line-height:1.9}
+.about-body li{margin:13px 0}
+@media(max-width:1024px){.grid>*,.catgrid>*{flex-basis:calc((100% - 24px)/2)}}
+@media(max-width:640px){
+  .wrap{padding-inline:24px}
+  .top-in{padding:14px 24px;gap:16px}
+  .hero{padding:100px 24px 68px}
+  .hero h1{margin:28px auto 24px}
+  .hero .sub{font-size:18px;line-height:1.8}
+  .hero .searchbar,.hero .searchbar.search-morph{margin:42px auto 20px}
+  section{padding:58px 0}
+  h2{font-size:28px;margin-bottom:32px}
+  .pagehead{padding-top:72px}
+  .grid,.catgrid{gap:18px}
+  .grid>*,.catgrid>*{flex-basis:100%}
+  .card,.cat{padding:30px 26px}
+  .panel{padding:34px 26px}
+  .detail-card{padding:30px 26px}
+  .detail-grid{margin-top:48px}
+  footer{margin-top:96px;padding:64px 0 56px}
+  .foot{gap:44px}
+}
