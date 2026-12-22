@@ -1,6 +1,4 @@
 (function(){
-try{var t=localStorage.getItem('pikerty-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}
-var tb=document.getElementById('themeBtn');if(tb)tb.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('pikerty-theme',n)}catch(e){}};
 function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function catName(id){var c=(window.PIKERTY_CATEGORIES||[]).find(function(x){return x.id===id});return c?c.title:id}
 var favs=[];try{favs=JSON.parse(localStorage.getItem('pikerty-favs')||'[]')}catch(e){}

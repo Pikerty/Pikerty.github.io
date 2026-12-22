@@ -32,3 +32,5 @@ GitHub Pages 静态部署，纯 HTML + CSS + JavaScript，无付费 API、无后
 ## 更新记录
 
 见 [`CHANGELOG.md`](CHANGELOG.md)。
+
+当前版本 v3.0：黑白灰深色极简视觉，统一网格与克制动效。
