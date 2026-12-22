@@ -4,6 +4,12 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-22
 
+### v5.1 页脚创作者社交链接 + 设计优化
+- 全站页脚新增「关注创作者」社交栏（仿官网页脚）：GitHub / X / Telegram / Instagram / Facebook 图标胶囊按钮，点击新标签直达创作者主页，黑白灰单色图标随深色/浅色模式自动适配。
+- 设计依据：emil-apple-design（按压即时反馈 scale .97、克制悬停）与 frontend-design 技能；44px 触摸目标、aria-label、12 语言标签、移动端自动换行。
+- 账号均为已确认账号；未确认的 YouTube/LinkedIn 不上站。
+- 测试：JS 语法、本地 Chromium 页脚截图（浅色）、DOM 注入核查；真实 iPhone 待确认。
+
 ### v5.0 资源做深：详情、访问入口与筛选
 - 113 项资源新增 audience/highlights/how_to_start/access 字段（中英），详情页增加核心价值、适用人群、如何开始、访问方式（官网/在线使用/官方下载/目录/申请/立即使用）、FAQ 与分享；卡片增加平台与适用人群。
 - 列表页新增费用/平台/类型筛选与推荐/更新/名称排序；首页新增免费资源专区与使用指南；新增站内 SHA-256 哈希工具（本地处理）；补 favicon.svg（此前缺失）。

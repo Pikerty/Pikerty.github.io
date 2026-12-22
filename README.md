@@ -8,6 +8,7 @@ PIKERTY 公益数字资源库：面向所有互联网用户开放的公益型数
 - Founder & Maintainer: Pikerty
 - Designed and maintained by Pikerty.
 - Copyright © 2026-2027 Pikerty. All rights reserved.
+- 关注创作者：[GitHub](https://github.com/Pikerty) · [X](https://x.com/PikertyLvery) · [Telegram](https://t.me/+8619808246285) · [Instagram](https://www.instagram.com/pikertylvery) · [Facebook](https://www.facebook.com/profile.php?id=61595852169522)
 
 ## 内容体系
 

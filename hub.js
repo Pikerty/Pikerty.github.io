@@ -218,3 +218,28 @@ function initReveal(root){
 document.querySelectorAll('main section, .panel').forEach(function(s){if(!s.querySelector('.reveal'))s.classList.add('reveal')});
 initReveal(document);
 })();
+/* v5.1 creator social links in footer (all pages) */
+(function(){
+ var foot=document.querySelector('footer .foot');if(!foot||document.querySelector('.foot-social'))return;
+ var L={'zh-CN':'关注创作者','zh-TW':'關注創作者',en:'Follow the creator',ja:'クリエイターをフォロー',ko:'크리에이터 팔로우',es:'Sigue al creador',pt:'Siga o criador',fr:'Suivre le créateur',de:'Ersteller folgen',ru:'Подписаться на автора',ar:'تابع المنشئ',hi:'निर्माता को फॉलो करें'};
+ var lang=document.documentElement.lang||'zh-CN';
+ var label=L[lang]||L.en;
+ var icons={
+  github:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>',
+  x:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.77 7.74L23.2 22h-6.24l-4.89-6.4L6.47 22H3.34l7.24-8.28L2.8 2h6.4l4.42 5.85L18.9 2Zm-1.1 18.1h1.73L7.28 3.8H5.42L17.8 20.1Z"/></svg>',
+  telegram:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.4 19 19.1c-.22 1-.82 1.24-1.66.77l-4.6-3.39-2.22 2.13c-.25.25-.45.45-.93.45l.34-4.76 8.66-7.82c.38-.34-.08-.52-.58-.19L7.3 13.05 2.68 11.6c-1-.31-1.02-1 .21-1.48l18.06-6.96c.84-.31 1.57.2 1.3 1.24Z"/></svg>',
+  instagram:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85C2.42 3.92 3.94 2.38 7.15 2.27 8.42 2.21 8.8 2.2 12 2.2ZM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84Zm0 10.15A4 4 0 1 1 16 12a4 4 0 0 1-4 3.99Zm7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0Z"/></svg>',
+  facebook:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.45 18.63.07 12.07.07S.14 5.45.14 12.07c0 5.99 4.39 10.95 10.13 11.86v-8.39H7.22v-3.47h3.05V9.43c0-3.01 1.79-4.67 4.53-4.67 1.31 0 2.69.24 2.69.24v2.95h-1.52c-1.49 0-1.95.93-1.95 1.87v2.25h3.33l-.53 3.47h-2.8v8.39C19.61 23.02 24 18.06 24 12.07Z"/></svg>'
+ };
+ var links=[
+  ['GitHub','https://github.com/Pikerty',icons.github],
+  ['X','https://x.com/PikertyLvery',icons.x],
+  ['Telegram','https://t.me/+8619808246285',icons.telegram],
+  ['Instagram','https://www.instagram.com/pikertylvery',icons.instagram],
+  ['Facebook','https://www.facebook.com/profile.php?id=61595852169522',icons.facebook]
+ ];
+ var bar=document.createElement('div');bar.className='wrap foot-social';
+ bar.innerHTML='<p><strong>'+label+'</strong>Pikerty</p><nav class="social-row" aria-label="'+label+'">'+
+  links.map(function(l){return '<a href="'+l[1]+'" target="_blank" rel="noopener noreferrer" aria-label="'+l[0]+' — Pikerty">'+l[2]+'<span>'+l[0]+'</span><span class="arr" aria-hidden="true">↗</span></a>'}).join('')+'</nav>';
+ foot.parentNode.appendChild(bar);
+})();
