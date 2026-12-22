@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pikerty — AI、游戏与实用指南</title>
-<meta name="description" content="Pikerty 的个人站：AI 工具、独立游戏、实用指南与前沿科研。AI tools, indie games, practical guides and research frontiers by Pikerty.">
+<title>PIKERTY — 个人数字资源中心</title>
+<meta name="description" content="PIKERTY 个人数字资源中心：精选全球优质数字工具、AI 服务、资讯与学术资源，让知识与效率触手可及。">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="canonical" href="https://Pikerty.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pikerty">
 <meta property="og:title" content="Pikerty — AI、游戏与实用指南">
-<meta property="og:description" content="Pikerty 的个人站：AI 工具、独立游戏、实用指南与前沿科研。AI tools, indie games, practical guides and research frontiers by Pikerty.">
+<meta property="og:description" content="PIKERTY 个人数字资源中心：精选全球优质数字工具、AI 服务、资讯与学术资源，让知识与效率触手可及。">
 <meta property="og:url" content="https://Pikerty.github.io/">
 <meta property="og:image" content="https://Pikerty.github.io/assets/hero-mountain.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -47,8 +47,8 @@
     <p class="today" id="todayDate"></p>
     <p class="brand-name">PIKERTY</p>
     <p class="eyebrow" data-i18n="hero.eyebrow">AI · 游戏 · 实用指南</p>
-    <h1><span data-i18n="hero.title">把做过的东西，做成对你有用的入口。</span><span class="en" data-i18n="hero.subtitle">AI tools, indie games and guides you can actually use.</span></h1>
-    <p class="brand-desc" data-i18n="hero.desc">这里是 Pikerty 的个人站：AI 工具与技能、独立游戏、实用指南、前沿科研和旅行视频。能玩的直接玩，能用的直接拿。</p>
+    <h1><span data-i18n="hero.title">发现更好的数字世界。</span><span class="en" data-i18n="hero.subtitle">AI tools, indie games and guides you can actually use.</span></h1>
+    <p class="brand-desc" data-i18n="hero.desc">精选全球优质数字工具、AI 服务、资讯与学术资源，让知识与效率触手可及。由 Pikerty 创建、设计与持续维护。</p>
     <div class="brand-tags" aria-label="内容标签"><span>AI Tools</span><span>Indie Games</span><span>Guides</span><span>Research</span></div>
     <div class="cta">
       <a class="btn" href="#latest" data-i18n="hero.cta1">开始阅读</a>
@@ -56,12 +56,9 @@
     </div>
   </div>
   <nav class="main-nav" aria-label="主导航">
-    <a href="#latest" class="active" aria-current="true" data-i18n="nav.latest">最新文章</a>
-    <a href="#archive" data-i18n="nav.archive">归档</a>
-    <a href="#about" data-i18n="nav.about">关于我</a>
-    <a href="guide.html" data-i18n="nav.guide">外网指南</a>
-    <a href="#projects" data-i18n="nav.projects">项目作品</a>
-    <a href="#research" data-i18n="nav.research">前沿科研</a>
+    <a href="index.html" class="active" aria-current="true">首页</a>
+    <a href="ai.html">AI 工具</a><a href="software.html">软件资源</a><a href="news.html">全球资讯</a>
+    <a href="research.html">科研学术</a><a href="developer.html">开发者</a><a href="about.html">关于本站</a>
   </nav>
 </header>
 <div class="search-panel" id="searchPanel" hidden>
@@ -85,6 +82,24 @@
   <section class="hero hero-poster">
     <div class="hero-media"><img src="assets/hero-mountain.jpg" width="1920" height="1080" decoding="async" fetchpriority="high" alt="深夜山月海报：雪山与松林"></div>
     <p class="hero-credit">海报图片：WallpaperCave / Pexels，存于仓库 assets/</p>
+  </section>
+
+  
+  <section id="hub" aria-label="数字资源中心">
+    <h2 class="section-title">精选资源</h2>
+    <form action="resources.html" method="get" role="search" style="margin:16px 0">
+      <input type="search" name="q" placeholder="搜索工具名称、类别、标签…" aria-label="全站搜索资源" style="width:100%;padding:16px 20px;border-radius:999px;border:1px solid rgba(128,128,128,.3);font-size:17px;background:transparent;color:inherit">
+    </form>
+    <div class="grid">
+      <a class="card" href="ai.html"><span class="tag">AI</span><h3>AI 工具</h3><p>ChatGPT、Claude、Gemini、DeepSeek、Cursor 等精选 AI 服务。</p></a>
+      <a class="card" href="software.html"><span class="tag">Software</span><h3>软件资源</h3><p>Figma、Notion、Obsidian、VS Code 与效率工具。</p></a>
+      <a class="card" href="news.html"><span class="tag">News</span><h3>全球资讯</h3><p>BBC、Reuters、新华社、财新等官方媒体入口。</p></a>
+      <a class="card" href="research.html"><span class="tag">Research</span><h3>科研学术</h3><p>Google Scholar、arXiv、Nature、PubMed、知网。</p></a>
+      <a class="card" href="developer.html"><span class="tag">Developer</span><h3>开发者</h3><p>GitHub、MDN、Vercel、Cloudflare 与开源资源。</p></a>
+      <a class="card" href="resources.html"><span class="tag">All</span><h3>全部资源 →</h3><p>74 个精选资源，可搜索、按标签筛选、收藏到本地。</p></a>
+    </div>
+    <h2 class="section-title">最新更新</h2>
+    <p>2026-12-22 · 数字资源中心 v2.0 上线：8 大分类、74 个官方资源、全站搜索、标签筛选、本地收藏与最近访问。</p>
   </section>
 
   <div class="filters" id="filters">

@@ -1,4 +1,15 @@
-# Pikerty 的个人博客
+# PIKERTY 个人数字资源中心
+
+面向全球访客的 Digital Resource Hub：精选 AI 工具、软件、全球资讯、科研学术与开发者资源。8 大分类、74 个官方资源、全站搜索、标签筛选、本地收藏。Creator / Founder & Maintainer: Pikerty。Copyright © 2026-2027 Pikerty.
+
+## 资源中心（v2.0）
+- 分类页：`ai.html` `browser.html` `software.html` `news.html` `research.html` `developer.html` `learning.html` `utilities.html`，全部资源 `resources.html`，收藏 `favorites.html`，关于 `about.html`
+- 数据：`data/resources.json`（统一结构 id/name/description/category/tags/official_url/icon/language/pricing/platform/last_verified），前端读 `data/resources.js`
+- 交互：`hub.css` + `hub.js`（搜索、标签筛选、收藏与最近访问存浏览器本地、深浅色）
+
+---
+
+## 原个人博客内容
 
 Apple / iOS 极简风格的个人站：AI 工具、独立游戏、实用指南与前沿科研，托管在 GitHub Pages 上，纯 HTML + CSS + JavaScript 写成，没有用任何外部框架和库。
 
