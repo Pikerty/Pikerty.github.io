@@ -129,3 +129,5 @@ html[data-theme="light"] .themebtn .moon{opacity:0;transform:rotate(-70deg) scal
 .hero .searchbar.search-morph:not(.open) .search-go{padding-inline:0!important}
 .hero .searchbar .search-toggle{display:grid;place-items:center}
 .hero .searchbar .search-close{display:grid;place-items:center}
+
+.filterbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:18px 0}.filterbar select{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:10px 14px;font:inherit}.detail-card h3{margin:22px 0 6px;font-size:17px}

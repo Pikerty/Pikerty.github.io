@@ -22,7 +22,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "OpenAI general AI assistant for writing, coding, analysis and multimodal chat.",
-  "name_en": "ChatGPT"
+  "name_en": "ChatGPT",
+  "audience": "学生、创作者、开发者",
+  "audience_en": "Students, creators, developers",
+  "how_to_start": "打开官网开始使用；额度与计划以官网为准。",
+  "how_to_start_en": "Start on official site; quotas per official site.",
+  "highlights": [
+   "对话",
+   "写作",
+   "编程"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://chatgpt.com"
+   }
+  ]
  },
  {
   "id": "claude",
@@ -47,7 +62,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Anthropic AI assistant, strong at long text and code.",
-  "name_en": "Claude"
+  "name_en": "Claude",
+  "audience": "学生、创作者、开发者",
+  "audience_en": "Students, creators, developers",
+  "how_to_start": "打开官网开始使用；额度与计划以官网为准。",
+  "how_to_start_en": "Start on official site; quotas per official site.",
+  "highlights": [
+   "对话",
+   "长文本",
+   "编程"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://claude.ai"
+   }
+  ]
  },
  {
   "id": "gemini",
@@ -72,7 +102,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Google AI assistant integrated with Search and Workspace.",
-  "name_en": "Gemini"
+  "name_en": "Gemini",
+  "audience": "学生、创作者、开发者",
+  "audience_en": "Students, creators, developers",
+  "how_to_start": "打开官网开始使用；额度与计划以官网为准。",
+  "how_to_start_en": "Start on official site; quotas per official site.",
+  "highlights": [
+   "对话",
+   "搜索",
+   "多模态"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://gemini.google.com"
+   }
+  ]
  },
  {
   "id": "deepseek",
@@ -97,7 +142,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Open large-model and chat service with strong reasoning.",
-  "name_en": "DeepSeek"
+  "name_en": "DeepSeek",
+  "audience": "学生、创作者、开发者",
+  "audience_en": "Students, creators, developers",
+  "how_to_start": "打开官网开始使用；额度与计划以官网为准。",
+  "how_to_start_en": "Start on official site; quotas per official site.",
+  "highlights": [
+   "对话",
+   "开源",
+   "推理"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.deepseek.com"
+   }
+  ]
  },
  {
   "id": "perplexity",
@@ -122,7 +182,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "AI search with citations, useful for sourced research.",
-  "name_en": "Perplexity"
+  "name_en": "Perplexity",
+  "audience": "学生、创作者、开发者",
+  "audience_en": "Students, creators, developers",
+  "how_to_start": "打开官网开始使用；额度与计划以官网为准。",
+  "how_to_start_en": "Start on official site; quotas per official site.",
+  "highlights": [
+   "搜索",
+   "引用",
+   "研究"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.perplexity.ai"
+   }
+  ]
  },
  {
   "id": "grok",
@@ -146,7 +221,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "xAI assistant connected with information on X.",
-  "name_en": "Grok"
+  "name_en": "Grok",
+  "audience": "学生、创作者、开发者",
+  "audience_en": "Students, creators, developers",
+  "how_to_start": "打开官网开始使用；额度与计划以官网为准。",
+  "how_to_start_en": "Start on official site; quotas per official site.",
+  "highlights": [
+   "对话",
+   "实时"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://grok.com"
+   }
+  ]
  },
  {
   "id": "notebooklm",
@@ -171,7 +260,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Google research tool that turns documents into summaries and audio.",
-  "name_en": "NotebookLM"
+  "name_en": "NotebookLM",
+  "audience": "学生、创作者、开发者",
+  "audience_en": "Students, creators, developers",
+  "how_to_start": "打开官网开始使用；额度与计划以官网为准。",
+  "how_to_start_en": "Start on official site; quotas per official site.",
+  "highlights": [
+   "笔记",
+   "文档",
+   "研究"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://notebooklm.google.com"
+   }
+  ]
  },
  {
   "id": "cursor",
@@ -195,7 +299,25 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "AI-native code editor for pair programming.",
-  "name_en": "Cursor"
+  "name_en": "Cursor",
+  "audience": "学生、创作者、开发者",
+  "audience_en": "Students, creators, developers",
+  "how_to_start": "打开官网开始使用；额度与计划以官网为准。",
+  "how_to_start_en": "Start on official site; quotas per official site.",
+  "highlights": [
+   "编程",
+   "编辑器"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://cursor.com"
+   },
+   {
+    "type": "download",
+    "url": "https://cursor.com/download"
+   }
+  ]
  },
  {
   "id": "windsurf",
@@ -219,7 +341,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "AI coding IDE with agentic code editing.",
-  "name_en": "Windsurf"
+  "name_en": "Windsurf",
+  "audience": "学生、创作者、开发者",
+  "audience_en": "Students, creators, developers",
+  "how_to_start": "打开官网开始使用；额度与计划以官网为准。",
+  "how_to_start_en": "Start on official site; quotas per official site.",
+  "highlights": [
+   "编程",
+   "编辑器"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://windsurf.com"
+   }
+  ]
  },
  {
   "id": "hugging-face",
@@ -244,7 +380,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Open models and datasets platform with hosting and demos.",
-  "name_en": "Hugging Face"
+  "name_en": "Hugging Face",
+  "audience": "学生、创作者、开发者",
+  "audience_en": "Students, creators, developers",
+  "how_to_start": "打开官网开始使用；额度与计划以官网为准。",
+  "how_to_start_en": "Start on official site; quotas per official site.",
+  "highlights": [
+   "开源",
+   "模型",
+   "数据集"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://huggingface.co"
+   }
+  ]
  },
  {
   "id": "google-chrome",
@@ -267,7 +418,20 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Mainstream browser with the richest extension ecosystem.",
-  "name_en": "Google Chrome"
+  "name_en": "Google Chrome",
+  "audience": "所有上网用户",
+  "audience_en": "All web users",
+  "how_to_start": "官方下载/扩展商店安装并检查权限。",
+  "how_to_start_en": "Install officially and review permissions.",
+  "highlights": [
+   "浏览器"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.google.com/chrome/"
+   }
+  ]
  },
  {
   "id": "microsoft-edge",
@@ -290,7 +454,20 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Microsoft browser with built-in AI and vertical tabs.",
-  "name_en": "Microsoft Edge"
+  "name_en": "Microsoft Edge",
+  "audience": "所有上网用户",
+  "audience_en": "All web users",
+  "how_to_start": "官方下载/扩展商店安装并检查权限。",
+  "how_to_start_en": "Install officially and review permissions.",
+  "highlights": [
+   "浏览器"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.microsoft.com/edge"
+   }
+  ]
  },
  {
   "id": "firefox",
@@ -315,7 +492,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Mozilla open-source browser focused on privacy.",
-  "name_en": "Firefox"
+  "name_en": "Firefox",
+  "audience": "所有上网用户",
+  "audience_en": "All web users",
+  "how_to_start": "官方下载/扩展商店安装并检查权限。",
+  "how_to_start_en": "Install officially and review permissions.",
+  "highlights": [
+   "浏览器",
+   "开源",
+   "隐私"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.mozilla.org/firefox/"
+   }
+  ]
  },
  {
   "id": "chrome-web-store",
@@ -339,7 +531,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Official store for Chrome extensions and themes.",
-  "name_en": "Chrome Web Store"
+  "name_en": "Chrome Web Store",
+  "audience": "所有上网用户",
+  "audience_en": "All web users",
+  "how_to_start": "官方下载/扩展商店安装并检查权限。",
+  "how_to_start_en": "Install officially and review permissions.",
+  "highlights": [
+   "扩展",
+   "商店"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://chromewebstore.google.com"
+   }
+  ]
  },
  {
   "id": "ublock-origin",
@@ -363,7 +569,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Efficient ad and tracker blocking extension.",
-  "name_en": "uBlock Origin"
+  "name_en": "uBlock Origin",
+  "audience": "所有上网用户",
+  "audience_en": "All web users",
+  "how_to_start": "官方下载/扩展商店安装并检查权限。",
+  "how_to_start_en": "Install officially and review permissions.",
+  "highlights": [
+   "广告拦截",
+   "隐私"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://github.com/gorhill/uBlock"
+   }
+  ]
  },
  {
   "id": "bitwarden",
@@ -387,7 +607,25 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Open-source password manager with cross-platform sync.",
-  "name_en": "Bitwarden"
+  "name_en": "Bitwarden",
+  "audience": "所有上网用户",
+  "audience_en": "All web users",
+  "how_to_start": "官方下载/扩展商店安装并检查权限。",
+  "how_to_start_en": "Install officially and review permissions.",
+  "highlights": [
+   "密码管理",
+   "开源"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://bitwarden.com"
+   },
+   {
+    "type": "download",
+    "url": "https://bitwarden.com/download/"
+   }
+  ]
  },
  {
   "id": "privacy-badger",
@@ -411,7 +649,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "EFF extension that automatically blocks trackers.",
-  "name_en": "Privacy Badger"
+  "name_en": "Privacy Badger",
+  "audience": "所有上网用户",
+  "audience_en": "All web users",
+  "how_to_start": "官方下载/扩展商店安装并检查权限。",
+  "how_to_start_en": "Install officially and review permissions.",
+  "highlights": [
+   "隐私",
+   "跟踪拦截"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://privacybadger.org"
+   }
+  ]
  },
  {
   "id": "figma",
@@ -436,7 +688,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Collaborative interface design tool that runs in the browser.",
-  "name_en": "Figma"
+  "name_en": "Figma",
+  "audience": "需要安装软件的用户",
+  "audience_en": "Users needing installable software",
+  "how_to_start": "从官方下载入口选系统版本安装。",
+  "how_to_start_en": "Install your OS build from official download.",
+  "highlights": [
+   "设计",
+   "UI",
+   "协作"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.figma.com"
+   }
+  ]
  },
  {
   "id": "notion",
@@ -460,7 +727,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Notes, documents and project management in one place.",
-  "name_en": "Notion"
+  "name_en": "Notion",
+  "audience": "需要安装软件的用户",
+  "audience_en": "Users needing installable software",
+  "how_to_start": "从官方下载入口选系统版本安装。",
+  "how_to_start_en": "Install your OS build from official download.",
+  "highlights": [
+   "笔记",
+   "协作"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.notion.com"
+   }
+  ]
  },
  {
   "id": "obsidian",
@@ -485,7 +766,26 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Local-first notes with bidirectional links.",
-  "name_en": "Obsidian"
+  "name_en": "Obsidian",
+  "audience": "需要安装软件的用户",
+  "audience_en": "Users needing installable software",
+  "how_to_start": "从官方下载入口选系统版本安装。",
+  "how_to_start_en": "Install your OS build from official download.",
+  "highlights": [
+   "笔记",
+   "本地",
+   "知识库"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://obsidian.md"
+   },
+   {
+    "type": "download",
+    "url": "https://obsidian.md/download"
+   }
+  ]
  },
  {
   "id": "vs-code",
@@ -510,7 +810,26 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Microsoft open-source code editor with a huge plugin ecosystem.",
-  "name_en": "VS Code"
+  "name_en": "VS Code",
+  "audience": "需要安装软件的用户",
+  "audience_en": "Users needing installable software",
+  "how_to_start": "从官方下载入口选系统版本安装。",
+  "how_to_start_en": "Install your OS build from official download.",
+  "highlights": [
+   "编程",
+   "编辑器",
+   "开源"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://code.visualstudio.com"
+   },
+   {
+    "type": "download",
+    "url": "https://code.visualstudio.com/download"
+   }
+  ]
  },
  {
   "id": "github-desktop",
@@ -534,7 +853,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Official GitHub desktop client for graphical Git.",
-  "name_en": "GitHub Desktop"
+  "name_en": "GitHub Desktop",
+  "audience": "需要安装软件的用户",
+  "audience_en": "Users needing installable software",
+  "how_to_start": "从官方下载入口选系统版本安装。",
+  "how_to_start_en": "Install your OS build from official download.",
+  "highlights": [
+   "Git",
+   "桌面"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://desktop.github.com"
+   }
+  ]
  },
  {
   "id": "davinci-resolve",
@@ -559,7 +892,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Professional editing and color grading; capable free version.",
-  "name_en": "DaVinci Resolve"
+  "name_en": "DaVinci Resolve",
+  "audience": "需要安装软件的用户",
+  "audience_en": "Users needing installable software",
+  "how_to_start": "从官方下载入口选系统版本安装。",
+  "how_to_start_en": "Install your OS build from official download.",
+  "highlights": [
+   "视频",
+   "剪辑",
+   "调色"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+   }
+  ]
  },
  {
   "id": "audacity",
@@ -583,7 +931,25 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Open-source audio recording and editing.",
-  "name_en": "Audacity"
+  "name_en": "Audacity",
+  "audience": "需要安装软件的用户",
+  "audience_en": "Users needing installable software",
+  "how_to_start": "从官方下载入口选系统版本安装。",
+  "how_to_start_en": "Install your OS build from official download.",
+  "highlights": [
+   "音频",
+   "开源"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.audacityteam.org"
+   },
+   {
+    "type": "download",
+    "url": "https://www.audacityteam.org/download/"
+   }
+  ]
  },
  {
   "id": "bbc",
@@ -607,7 +973,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "British Broadcasting Corporation: international news and documentaries.",
-  "name_en": "BBC"
+  "name_en": "BBC",
+  "audience": "关注全球资讯的访客",
+  "audience_en": "Global news readers",
+  "how_to_start": "媒体官网阅读，部分需订阅。",
+  "how_to_start_en": "Read at publisher; some paywalled.",
+  "highlights": [
+   "国际",
+   "英文"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.bbc.com"
+   }
+  ]
  },
  {
   "id": "reuters",
@@ -631,7 +1011,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Reuters: global finance and breaking news.",
-  "name_en": "Reuters"
+  "name_en": "Reuters",
+  "audience": "关注全球资讯的访客",
+  "audience_en": "Global news readers",
+  "how_to_start": "媒体官网阅读，部分需订阅。",
+  "how_to_start_en": "Read at publisher; some paywalled.",
+  "highlights": [
+   "国际",
+   "财经"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.reuters.com"
+   }
+  ]
  },
  {
   "id": "associated-press",
@@ -655,7 +1049,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Associated Press: global wire news.",
-  "name_en": "Associated Press"
+  "name_en": "Associated Press",
+  "audience": "关注全球资讯的访客",
+  "audience_en": "Global news readers",
+  "how_to_start": "媒体官网阅读，部分需订阅。",
+  "how_to_start_en": "Read at publisher; some paywalled.",
+  "highlights": [
+   "国际",
+   "通讯社"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://apnews.com"
+   }
+  ]
  },
  {
   "id": "the-guardian",
@@ -679,7 +1087,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "The Guardian: open-access British newspaper.",
-  "name_en": "The Guardian"
+  "name_en": "The Guardian",
+  "audience": "关注全球资讯的访客",
+  "audience_en": "Global news readers",
+  "how_to_start": "媒体官网阅读，部分需订阅。",
+  "how_to_start_en": "Read at publisher; some paywalled.",
+  "highlights": [
+   "国际",
+   "英文"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.theguardian.com"
+   }
+  ]
  },
  {
   "id": "financial-times",
@@ -703,7 +1125,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Financial Times: in-depth finance reporting.",
-  "name_en": "Financial Times"
+  "name_en": "Financial Times",
+  "audience": "关注全球资讯的访客",
+  "audience_en": "Global news readers",
+  "how_to_start": "媒体官网阅读，部分需订阅。",
+  "how_to_start_en": "Read at publisher; some paywalled.",
+  "highlights": [
+   "财经",
+   "订阅"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.ft.com"
+   }
+  ]
  },
  {
   "id": "the-new-york-times",
@@ -727,7 +1163,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "The New York Times: international and in-depth reporting.",
-  "name_en": "The New York Times"
+  "name_en": "The New York Times",
+  "audience": "关注全球资讯的访客",
+  "audience_en": "Global news readers",
+  "how_to_start": "媒体官网阅读，部分需订阅。",
+  "how_to_start_en": "Read at publisher; some paywalled.",
+  "highlights": [
+   "国际",
+   "订阅"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.nytimes.com"
+   }
+  ]
  },
  {
   "id": "bloomberg",
@@ -751,7 +1201,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Bloomberg: global financial market news.",
-  "name_en": "Bloomberg"
+  "name_en": "Bloomberg",
+  "audience": "关注全球资讯的访客",
+  "audience_en": "Global news readers",
+  "how_to_start": "媒体官网阅读，部分需订阅。",
+  "how_to_start_en": "Read at publisher; some paywalled.",
+  "highlights": [
+   "财经",
+   "市场"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.bloomberg.com"
+   }
+  ]
  },
  {
   "id": "r32",
@@ -775,7 +1239,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Official site of Xinhua, China national news agency.",
-  "name_en": "Xinhua"
+  "name_en": "Xinhua",
+  "audience": "关注全球资讯的访客",
+  "audience_en": "Global news readers",
+  "how_to_start": "媒体官网阅读，部分需订阅。",
+  "how_to_start_en": "Read at publisher; some paywalled.",
+  "highlights": [
+   "中文",
+   "通讯社"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.news.cn"
+   }
+  ]
  },
  {
   "id": "r33",
@@ -799,7 +1277,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "News channel of China Media Group.",
-  "name_en": "CCTV News"
+  "name_en": "CCTV News",
+  "audience": "关注全球资讯的访客",
+  "audience_en": "Global news readers",
+  "how_to_start": "媒体官网阅读，部分需订阅。",
+  "how_to_start_en": "Read at publisher; some paywalled.",
+  "highlights": [
+   "中文",
+   "视频"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://news.cctv.com"
+   }
+  ]
  },
  {
   "id": "r34",
@@ -823,7 +1315,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Financial news and in-depth investigative reporting.",
-  "name_en": "Caixin"
+  "name_en": "Caixin",
+  "audience": "关注全球资讯的访客",
+  "audience_en": "Global news readers",
+  "how_to_start": "媒体官网阅读，部分需订阅。",
+  "how_to_start_en": "Read at publisher; some paywalled.",
+  "highlights": [
+   "中文",
+   "财经"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.caixin.com"
+   }
+  ]
  },
  {
   "id": "r35",
@@ -847,7 +1353,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Current affairs and ideas news media.",
-  "name_en": "The Paper"
+  "name_en": "The Paper",
+  "audience": "关注全球资讯的访客",
+  "audience_en": "Global news readers",
+  "how_to_start": "媒体官网阅读，部分需订阅。",
+  "how_to_start_en": "Read at publisher; some paywalled.",
+  "highlights": [
+   "中文",
+   "时政"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.thepaper.cn"
+   }
+  ]
  },
  {
   "id": "r36",
@@ -871,7 +1391,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Singapore Chinese-language media with an international perspective.",
-  "name_en": "Lianhe Zaobao"
+  "name_en": "Lianhe Zaobao",
+  "audience": "关注全球资讯的访客",
+  "audience_en": "Global news readers",
+  "how_to_start": "媒体官网阅读，部分需订阅。",
+  "how_to_start_en": "Read at publisher; some paywalled.",
+  "highlights": [
+   "中文",
+   "国际"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.zaobao.com.sg"
+   }
+  ]
  },
  {
   "id": "google-scholar",
@@ -895,7 +1429,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Academic literature search with citation tracking.",
-  "name_en": "Google Scholar"
+  "name_en": "Google Scholar",
+  "audience": "学生、教师与研究者",
+  "audience_en": "Students, teachers, researchers",
+  "how_to_start": "检索优先开放获取，付费库需订阅。",
+  "how_to_start_en": "Prefer open access; some need subscription.",
+  "highlights": [
+   "论文",
+   "检索"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://scholar.google.com"
+   }
+  ]
  },
  {
   "id": "arxiv",
@@ -920,7 +1468,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Preprint archive for physics, mathematics and computer science.",
-  "name_en": "arXiv"
+  "name_en": "arXiv",
+  "audience": "学生、教师与研究者",
+  "audience_en": "Students, teachers, researchers",
+  "how_to_start": "检索优先开放获取，付费库需订阅。",
+  "how_to_start_en": "Prefer open access; some need subscription.",
+  "highlights": [
+   "论文",
+   "开放获取",
+   "预印本"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://arxiv.org"
+   }
+  ]
  },
  {
   "id": "nature",
@@ -944,7 +1507,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Leading multidisciplinary science journal.",
-  "name_en": "Nature"
+  "name_en": "Nature",
+  "audience": "学生、教师与研究者",
+  "audience_en": "Students, teachers, researchers",
+  "how_to_start": "检索优先开放获取，付费库需订阅。",
+  "how_to_start_en": "Prefer open access; some need subscription.",
+  "highlights": [
+   "期刊",
+   "订阅"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.nature.com"
+   }
+  ]
  },
  {
   "id": "science",
@@ -968,7 +1545,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Journal of the American Association for the Advancement of Science.",
-  "name_en": "Science"
+  "name_en": "Science",
+  "audience": "学生、教师与研究者",
+  "audience_en": "Students, teachers, researchers",
+  "how_to_start": "检索优先开放获取，付费库需订阅。",
+  "how_to_start_en": "Prefer open access; some need subscription.",
+  "highlights": [
+   "期刊",
+   "订阅"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.science.org"
+   }
+  ]
  },
  {
   "id": "pubmed",
@@ -993,7 +1584,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Biomedical literature database with free search.",
-  "name_en": "PubMed"
+  "name_en": "PubMed",
+  "audience": "学生、教师与研究者",
+  "audience_en": "Students, teachers, researchers",
+  "how_to_start": "检索优先开放获取，付费库需订阅。",
+  "how_to_start_en": "Prefer open access; some need subscription.",
+  "highlights": [
+   "医学",
+   "论文",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://pubmed.ncbi.nlm.nih.gov"
+   }
+  ]
  },
  {
   "id": "semantic-scholar",
@@ -1018,7 +1624,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "AI-powered academic search and citation graph.",
-  "name_en": "Semantic Scholar"
+  "name_en": "Semantic Scholar",
+  "audience": "学生、教师与研究者",
+  "audience_en": "Students, teachers, researchers",
+  "how_to_start": "检索优先开放获取，付费库需订阅。",
+  "how_to_start_en": "Prefer open access; some need subscription.",
+  "highlights": [
+   "论文",
+   "AI",
+   "检索"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.semanticscholar.org"
+   }
+  ]
  },
  {
   "id": "ieee-xplore",
@@ -1042,7 +1663,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Electrical, electronics and computer engineering literature.",
-  "name_en": "IEEE Xplore"
+  "name_en": "IEEE Xplore",
+  "audience": "学生、教师与研究者",
+  "audience_en": "Students, teachers, researchers",
+  "how_to_start": "检索优先开放获取，付费库需订阅。",
+  "how_to_start_en": "Prefer open access; some need subscription.",
+  "highlights": [
+   "工程",
+   "订阅"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://ieeexplore.ieee.org"
+   }
+  ]
  },
  {
   "id": "acm-digital-library",
@@ -1066,7 +1701,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Computer science literature library.",
-  "name_en": "ACM Digital Library"
+  "name_en": "ACM Digital Library",
+  "audience": "学生、教师与研究者",
+  "audience_en": "Students, teachers, researchers",
+  "how_to_start": "检索优先开放获取，付费库需订阅。",
+  "how_to_start_en": "Prefer open access; some need subscription.",
+  "highlights": [
+   "计算机",
+   "订阅"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://dl.acm.org"
+   }
+  ]
  },
  {
   "id": "springer-nature",
@@ -1090,7 +1739,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Large academic publishing platform.",
-  "name_en": "Springer Nature"
+  "name_en": "Springer Nature",
+  "audience": "学生、教师与研究者",
+  "audience_en": "Students, teachers, researchers",
+  "how_to_start": "检索优先开放获取，付费库需订阅。",
+  "how_to_start_en": "Prefer open access; some need subscription.",
+  "highlights": [
+   "期刊",
+   "图书"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://link.springer.com"
+   }
+  ]
  },
  {
   "id": "sciencedirect",
@@ -1114,7 +1777,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Elsevier journals and books platform.",
-  "name_en": "ScienceDirect"
+  "name_en": "ScienceDirect",
+  "audience": "学生、教师与研究者",
+  "audience_en": "Students, teachers, researchers",
+  "how_to_start": "检索优先开放获取，付费库需订阅。",
+  "how_to_start_en": "Prefer open access; some need subscription.",
+  "highlights": [
+   "期刊",
+   "订阅"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.sciencedirect.com"
+   }
+  ]
  },
  {
   "id": "jstor",
@@ -1138,7 +1815,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Humanities and social science journals and book archive.",
-  "name_en": "JSTOR"
+  "name_en": "JSTOR",
+  "audience": "学生、教师与研究者",
+  "audience_en": "Students, teachers, researchers",
+  "how_to_start": "检索优先开放获取，付费库需订阅。",
+  "how_to_start_en": "Prefer open access; some need subscription.",
+  "highlights": [
+   "人文",
+   "档案"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.jstor.org"
+   }
+  ]
  },
  {
   "id": "r48",
@@ -1162,7 +1853,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Chinese academic journals and dissertations database.",
-  "name_en": "CNKI"
+  "name_en": "CNKI",
+  "audience": "学生、教师与研究者",
+  "audience_en": "Students, teachers, researchers",
+  "how_to_start": "检索优先开放获取，付费库需订阅。",
+  "how_to_start_en": "Prefer open access; some need subscription.",
+  "highlights": [
+   "中文",
+   "论文"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.cnki.net"
+   }
+  ]
  },
  {
   "id": "r49",
@@ -1186,7 +1891,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Chinese academic and dissertation database.",
-  "name_en": "Wanfang Data"
+  "name_en": "Wanfang Data",
+  "audience": "学生、教师与研究者",
+  "audience_en": "Students, teachers, researchers",
+  "how_to_start": "检索优先开放获取，付费库需订阅。",
+  "how_to_start_en": "Prefer open access; some need subscription.",
+  "highlights": [
+   "中文",
+   "论文"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.wanfangdata.com.cn"
+   }
+  ]
  },
  {
   "id": "github",
@@ -1211,7 +1930,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "World largest code hosting and collaboration platform.",
-  "name_en": "GitHub"
+  "name_en": "GitHub",
+  "audience": "开发者与开源社区",
+  "audience_en": "Developers and open source",
+  "how_to_start": "按官方文档安装或接入。",
+  "how_to_start_en": "Follow official docs.",
+  "highlights": [
+   "代码",
+   "开源",
+   "协作"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://github.com"
+   }
+  ]
  },
  {
   "id": "gitlab",
@@ -1235,7 +1969,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "DevOps and code hosting platform.",
-  "name_en": "GitLab"
+  "name_en": "GitLab",
+  "audience": "开发者与开源社区",
+  "audience_en": "Developers and open source",
+  "how_to_start": "按官方文档安装或接入。",
+  "how_to_start_en": "Follow official docs.",
+  "highlights": [
+   "代码",
+   "CI/CD"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://gitlab.com"
+   }
+  ]
  },
  {
   "id": "stack-overflow",
@@ -1259,7 +2007,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Programmer Q&A community.",
-  "name_en": "Stack Overflow"
+  "name_en": "Stack Overflow",
+  "audience": "开发者与开源社区",
+  "audience_en": "Developers and open source",
+  "how_to_start": "按官方文档安装或接入。",
+  "how_to_start_en": "Follow official docs.",
+  "highlights": [
+   "问答",
+   "编程"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://stackoverflow.com"
+   }
+  ]
  },
  {
   "id": "mdn-web-docs",
@@ -1284,7 +2046,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Mozilla authoritative Web development documentation.",
-  "name_en": "MDN Web Docs"
+  "name_en": "MDN Web Docs",
+  "audience": "开发者与开源社区",
+  "audience_en": "Developers and open source",
+  "how_to_start": "按官方文档安装或接入。",
+  "how_to_start_en": "Follow official docs.",
+  "highlights": [
+   "文档",
+   "Web",
+   "前端"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://developer.mozilla.org"
+   }
+  ]
  },
  {
   "id": "w3schools",
@@ -1308,7 +2085,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Beginner-friendly Web technology tutorials.",
-  "name_en": "W3Schools"
+  "name_en": "W3Schools",
+  "audience": "开发者与开源社区",
+  "audience_en": "Developers and open source",
+  "how_to_start": "按官方文档安装或接入。",
+  "how_to_start_en": "Follow official docs.",
+  "highlights": [
+   "教程",
+   "Web"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.w3schools.com"
+   }
+  ]
  },
  {
   "id": "vercel",
@@ -1332,7 +2123,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Frontend deployment and hosting platform.",
-  "name_en": "Vercel"
+  "name_en": "Vercel",
+  "audience": "开发者与开源社区",
+  "audience_en": "Developers and open source",
+  "how_to_start": "按官方文档安装或接入。",
+  "how_to_start_en": "Follow official docs.",
+  "highlights": [
+   "部署",
+   "前端"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://vercel.com"
+   }
+  ]
  },
  {
   "id": "cloudflare",
@@ -1357,7 +2162,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "CDN, DNS and edge computing platform.",
-  "name_en": "Cloudflare"
+  "name_en": "Cloudflare",
+  "audience": "开发者与开源社区",
+  "audience_en": "Developers and open source",
+  "how_to_start": "按官方文档安装或接入。",
+  "how_to_start_en": "Follow official docs.",
+  "highlights": [
+   "CDN",
+   "DNS",
+   "安全"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.cloudflare.com"
+   }
+  ]
  },
  {
   "id": "docker",
@@ -1381,7 +2201,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Containerized development and deployment.",
-  "name_en": "Docker"
+  "name_en": "Docker",
+  "audience": "开发者与开源社区",
+  "audience_en": "Developers and open source",
+  "how_to_start": "按官方文档安装或接入。",
+  "how_to_start_en": "Follow official docs.",
+  "highlights": [
+   "容器",
+   "部署"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.docker.com"
+   }
+  ]
  },
  {
   "id": "npm",
@@ -1405,7 +2239,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "JavaScript package registry.",
-  "name_en": "npm"
+  "name_en": "npm",
+  "audience": "开发者与开源社区",
+  "audience_en": "Developers and open source",
+  "how_to_start": "按官方文档安装或接入。",
+  "how_to_start_en": "Follow official docs.",
+  "highlights": [
+   "包管理",
+   "JS"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.npmjs.com"
+   }
+  ]
  },
  {
   "id": "pypi",
@@ -1429,7 +2277,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Python package index.",
-  "name_en": "PyPI"
+  "name_en": "PyPI",
+  "audience": "开发者与开源社区",
+  "audience_en": "Developers and open source",
+  "how_to_start": "按官方文档安装或接入。",
+  "how_to_start_en": "Follow official docs.",
+  "highlights": [
+   "包管理",
+   "Python"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://pypi.org"
+   }
+  ]
  },
  {
   "id": "coursera",
@@ -1453,7 +2315,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Online courses from universities and companies.",
-  "name_en": "Coursera"
+  "name_en": "Coursera",
+  "audience": "自学者与学生",
+  "audience_en": "Self-learners and students",
+  "how_to_start": "看目录，确认免费旁听与证书收费后再报名。",
+  "how_to_start_en": "Check audit vs certificate cost, then enroll.",
+  "highlights": [
+   "课程",
+   "证书"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://www.coursera.org"
+   }
+  ]
  },
  {
   "id": "edx",
@@ -1477,7 +2353,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Online courses from Harvard, MIT and other universities.",
-  "name_en": "edX"
+  "name_en": "edX",
+  "audience": "自学者与学生",
+  "audience_en": "Self-learners and students",
+  "how_to_start": "看目录，确认免费旁听与证书收费后再报名。",
+  "how_to_start_en": "Check audit vs certificate cost, then enroll.",
+  "highlights": [
+   "课程",
+   "高校"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://www.edx.org"
+   }
+  ]
  },
  {
   "id": "mit-opencourseware",
@@ -1501,7 +2391,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "All MIT course materials published free.",
-  "name_en": "MIT OpenCourseWare"
+  "name_en": "MIT OpenCourseWare",
+  "audience": "自学者与学生",
+  "audience_en": "Self-learners and students",
+  "how_to_start": "看目录，确认免费旁听与证书收费后再报名。",
+  "how_to_start_en": "Check audit vs certificate cost, then enroll.",
+  "highlights": [
+   "公开课",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://ocw.mit.edu"
+   }
+  ]
  },
  {
   "id": "khan-academy",
@@ -1525,7 +2429,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Free foundational education and practice.",
-  "name_en": "Khan Academy"
+  "name_en": "Khan Academy",
+  "audience": "自学者与学生",
+  "audience_en": "Self-learners and students",
+  "how_to_start": "看目录，确认免费旁听与证书收费后再报名。",
+  "how_to_start_en": "Check audit vs certificate cost, then enroll.",
+  "highlights": [
+   "基础教育",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://www.khanacademy.org"
+   }
+  ]
  },
  {
   "id": "freecodecamp",
@@ -1550,7 +2468,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Free programming courses and certifications.",
-  "name_en": "freeCodeCamp"
+  "name_en": "freeCodeCamp",
+  "audience": "自学者与学生",
+  "audience_en": "Self-learners and students",
+  "how_to_start": "看目录，确认免费旁听与证书收费后再报名。",
+  "how_to_start_en": "Check audit vs certificate cost, then enroll.",
+  "highlights": [
+   "编程",
+   "免费",
+   "证书"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://www.freecodecamp.org"
+   }
+  ]
  },
  {
   "id": "mooc",
@@ -1574,7 +2507,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Chinese university MOOC platform.",
-  "name_en": "China University MOOC"
+  "name_en": "China University MOOC",
+  "audience": "自学者与学生",
+  "audience_en": "Self-learners and students",
+  "how_to_start": "看目录，确认免费旁听与证书收费后再报名。",
+  "how_to_start_en": "Check audit vs certificate cost, then enroll.",
+  "highlights": [
+   "中文",
+   "慕课"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://www.icourse163.org"
+   }
+  ]
  },
  {
   "id": "r66",
@@ -1598,7 +2545,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Official education resources platform of China Ministry of Education.",
-  "name_en": "National Smart Education Platform"
+  "name_en": "National Smart Education Platform",
+  "audience": "自学者与学生",
+  "audience_en": "Self-learners and students",
+  "how_to_start": "看目录，确认免费旁听与证书收费后再报名。",
+  "how_to_start_en": "Check audit vs certificate cost, then enroll.",
+  "highlights": [
+   "中文",
+   "官方"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://www.smartedu.cn"
+   }
+  ]
  },
  {
   "id": "deepl",
@@ -1621,7 +2582,20 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "High-quality machine translation.",
-  "name_en": "DeepL"
+  "name_en": "DeepL",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "官网直接使用，注意额度与隐私。",
+  "how_to_start_en": "Use official site; mind quotas/privacy.",
+  "highlights": [
+   "翻译"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.deepl.com/translator"
+   }
+  ]
  },
  {
   "id": "google",
@@ -1644,7 +2618,20 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Multilingual and image translation.",
-  "name_en": "Google Translate"
+  "name_en": "Google Translate",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "官网直接使用，注意额度与隐私。",
+  "how_to_start_en": "Use official site; mind quotas/privacy.",
+  "highlights": [
+   "翻译"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://translate.google.com"
+   }
+  ]
  },
  {
   "id": "tinypng",
@@ -1668,7 +2655,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Image compression with high fidelity.",
-  "name_en": "TinyPNG"
+  "name_en": "TinyPNG",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "官网直接使用，注意额度与隐私。",
+  "how_to_start_en": "Use official site; mind quotas/privacy.",
+  "highlights": [
+   "图片",
+   "压缩"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://tinypng.com"
+   }
+  ]
  },
  {
   "id": "squoosh",
@@ -1693,7 +2694,22 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Google local image compression and format conversion.",
-  "name_en": "Squoosh"
+  "name_en": "Squoosh",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "官网直接使用，注意额度与隐私。",
+  "how_to_start_en": "Use official site; mind quotas/privacy.",
+  "highlights": [
+   "图片",
+   "转换",
+   "开源"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://squoosh.app"
+   }
+  ]
  },
  {
   "id": "ilovepdf",
@@ -1717,7 +2733,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "PDF merge, split and conversion toolkit.",
-  "name_en": "iLovePDF"
+  "name_en": "iLovePDF",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "官网直接使用，注意额度与隐私。",
+  "how_to_start_en": "Use official site; mind quotas/privacy.",
+  "highlights": [
+   "PDF",
+   "转换"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.ilovepdf.com"
+   }
+  ]
  },
  {
   "id": "time-is",
@@ -1741,7 +2771,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Precise time and time-zone reference.",
-  "name_en": "time.is"
+  "name_en": "time.is",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "官网直接使用，注意额度与隐私。",
+  "how_to_start_en": "Use official site; mind quotas/privacy.",
+  "highlights": [
+   "时间",
+   "时区"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://time.is"
+   }
+  ]
  },
  {
   "id": "wolframalpha",
@@ -1765,7 +2809,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Computational knowledge engine for math and science.",
-  "name_en": "WolframAlpha"
+  "name_en": "WolframAlpha",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "官网直接使用，注意额度与隐私。",
+  "how_to_start_en": "Use official site; mind quotas/privacy.",
+  "highlights": [
+   "计算",
+   "数学"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.wolframalpha.com"
+   }
+  ]
  },
  {
   "id": "coolors",
@@ -1789,7 +2847,21 @@
   "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
   "updated_at": "2026-12-22",
   "description_en": "Color palette generator.",
-  "name_en": "Coolors"
+  "name_en": "Coolors",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "官网直接使用，注意额度与隐私。",
+  "how_to_start_en": "Use official site; mind quotas/privacy.",
+  "highlights": [
+   "颜色",
+   "设计"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://coolors.co"
+   }
+  ]
  },
  {
   "id": "harvard-online",
@@ -1813,7 +2885,21 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Harvard online courses, free and paid; certificate terms vary by course.",
-  "name_en": "Harvard Online"
+  "name_en": "Harvard Online",
+  "audience": "自学者与学生",
+  "audience_en": "Self-learners and students",
+  "how_to_start": "看目录，确认免费旁听与证书收费后再报名。",
+  "how_to_start_en": "Check audit vs certificate cost, then enroll.",
+  "highlights": [
+   "大学",
+   "公开课"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://online-learning.harvard.edu"
+   }
+  ]
  },
  {
   "id": "stanford-online",
@@ -1837,7 +2923,21 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Stanford online learning platform with courses and professional certificates.",
-  "name_en": "Stanford Online"
+  "name_en": "Stanford Online",
+  "audience": "自学者与学生",
+  "audience_en": "Self-learners and students",
+  "how_to_start": "看目录，确认免费旁听与证书收费后再报名。",
+  "how_to_start_en": "Check audit vs certificate cost, then enroll.",
+  "highlights": [
+   "大学",
+   "公开课"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://online.stanford.edu"
+   }
+  ]
  },
  {
   "id": "yale-open-courses",
@@ -1862,7 +2962,22 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Yale open courses with complete free course materials.",
-  "name_en": "Yale Open Courses"
+  "name_en": "Yale Open Courses",
+  "audience": "自学者与学生",
+  "audience_en": "Self-learners and students",
+  "how_to_start": "看目录，确认免费旁听与证书收费后再报名。",
+  "how_to_start_en": "Check audit vs certificate cost, then enroll.",
+  "highlights": [
+   "大学",
+   "公开课",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://oyc.yale.edu"
+   }
+  ]
  },
  {
   "id": "openlearn",
@@ -1886,7 +3001,21 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Open University free learning platform with free courses and statements of participation.",
-  "name_en": "OpenLearn"
+  "name_en": "OpenLearn",
+  "audience": "自学者与学生",
+  "audience_en": "Self-learners and students",
+  "how_to_start": "看目录，确认免费旁听与证书收费后再报名。",
+  "how_to_start_en": "Check audit vs certificate cost, then enroll.",
+  "highlights": [
+   "大学",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://www.open.edu/openlearn"
+   }
+  ]
  },
  {
   "id": "google-career-certificates",
@@ -1910,7 +3039,21 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Google career certificates in data, IT, project management and more; fees and aid per official site.",
-  "name_en": "Google Career Certificates"
+  "name_en": "Google Career Certificates",
+  "audience": "求职者与技能提升人群",
+  "audience_en": "Job seekers and upskillers",
+  "how_to_start": "看目录与考试/费用，区分免费学习与免费证书。",
+  "how_to_start_en": "Check cost/exam; free learning may differ from free certificate.",
+  "highlights": [
+   "职业证书",
+   "数据"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://grow.google/certificates"
+   }
+  ]
  },
  {
   "id": "microsoft-learn",
@@ -1934,7 +3077,21 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Microsoft official learning platform: free paths and paid certification exams.",
-  "name_en": "Microsoft Learn"
+  "name_en": "Microsoft Learn",
+  "audience": "求职者与技能提升人群",
+  "audience_en": "Job seekers and upskillers",
+  "how_to_start": "看目录与考试/费用，区分免费学习与免费证书。",
+  "how_to_start_en": "Check cost/exam; free learning may differ from free certificate.",
+  "highlights": [
+   "云计算",
+   "AI"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://learn.microsoft.com/training"
+   }
+  ]
  },
  {
   "id": "aws-skill-builder",
@@ -1957,7 +3114,20 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Amazon cloud training with free digital courses and paid subscriptions.",
-  "name_en": "AWS Skill Builder"
+  "name_en": "AWS Skill Builder",
+  "audience": "求职者与技能提升人群",
+  "audience_en": "Job seekers and upskillers",
+  "how_to_start": "看目录与考试/费用，区分免费学习与免费证书。",
+  "how_to_start_en": "Check cost/exam; free learning may differ from free certificate.",
+  "highlights": [
+   "云计算"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://skillbuilder.aws"
+   }
+  ]
  },
  {
   "id": "cisco-networking-academy",
@@ -1981,7 +3151,21 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Cisco Networking Academy courses in networking, security and programming.",
-  "name_en": "Cisco Networking Academy"
+  "name_en": "Cisco Networking Academy",
+  "audience": "求职者与技能提升人群",
+  "audience_en": "Job seekers and upskillers",
+  "how_to_start": "看目录与考试/费用，区分免费学习与免费证书。",
+  "how_to_start_en": "Check cost/exam; free learning may differ from free certificate.",
+  "highlights": [
+   "网络安全",
+   "网络"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://www.netacad.com"
+   }
+  ]
  },
  {
   "id": "ibm-skillsbuild",
@@ -2005,7 +3189,21 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "IBM free skills platform covering AI, data and cybersecurity.",
-  "name_en": "IBM SkillsBuild"
+  "name_en": "IBM SkillsBuild",
+  "audience": "求职者与技能提升人群",
+  "audience_en": "Job seekers and upskillers",
+  "how_to_start": "看目录与考试/费用，区分免费学习与免费证书。",
+  "how_to_start_en": "Check cost/exam; free learning may differ from free certificate.",
+  "highlights": [
+   "AI",
+   "数据"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://skillsbuild.org"
+   }
+  ]
  },
  {
   "id": "hubspot-academy",
@@ -2028,7 +3226,20 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "HubSpot free marketing and sales courses and certificates.",
-  "name_en": "HubSpot Academy"
+  "name_en": "HubSpot Academy",
+  "audience": "求职者与技能提升人群",
+  "audience_en": "Job seekers and upskillers",
+  "how_to_start": "看目录与考试/费用，区分免费学习与免费证书。",
+  "how_to_start_en": "Check cost/exam; free learning may differ from free certificate.",
+  "highlights": [
+   "数字营销"
+  ],
+  "access": [
+   {
+    "type": "catalog",
+    "url": "https://academy.hubspot.com"
+   }
+  ]
  },
  {
   "id": "github-student-developer-pack",
@@ -2052,7 +3263,21 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Student developer benefits bundle; student verification required.",
-  "name_en": "GitHub Student Developer Pack"
+  "name_en": "GitHub Student Developer Pack",
+  "audience": "学生与开发者（以资格为准）",
+  "audience_en": "Students/developers, eligibility applies",
+  "how_to_start": "先核资格，再从官方入口申请。",
+  "how_to_start_en": "Verify eligibility, apply officially.",
+  "highlights": [
+   "学生",
+   "开发"
+  ],
+  "access": [
+   {
+    "type": "apply",
+    "url": "https://education.github.com/pack"
+   }
+  ]
  },
  {
   "id": "jetbrains",
@@ -2076,7 +3301,21 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Free JetBrains IDE licenses for students; verification required.",
-  "name_en": "JetBrains Student Plan"
+  "name_en": "JetBrains Student Plan",
+  "audience": "学生与开发者（以资格为准）",
+  "audience_en": "Students/developers, eligibility applies",
+  "how_to_start": "先核资格，再从官方入口申请。",
+  "how_to_start_en": "Verify eligibility, apply officially.",
+  "highlights": [
+   "学生",
+   "IDE"
+  ],
+  "access": [
+   {
+    "type": "apply",
+    "url": "https://www.jetbrains.com/community/education"
+   }
+  ]
  },
  {
   "id": "microsoft",
@@ -2100,7 +3339,21 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Microsoft education products and offers; eligibility and region per official site.",
-  "name_en": "Microsoft Education"
+  "name_en": "Microsoft Education",
+  "audience": "学生与开发者（以资格为准）",
+  "audience_en": "Students/developers, eligibility applies",
+  "how_to_start": "先核资格，再从官方入口申请。",
+  "how_to_start_en": "Verify eligibility, apply officially.",
+  "highlights": [
+   "学生",
+   "办公"
+  ],
+  "access": [
+   {
+    "type": "apply",
+    "url": "https://www.microsoft.com/education"
+   }
+  ]
  },
  {
   "id": "autodesk",
@@ -2124,7 +3377,21 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Autodesk education licenses for eligible students and teachers.",
-  "name_en": "Autodesk Education"
+  "name_en": "Autodesk Education",
+  "audience": "学生与开发者（以资格为准）",
+  "audience_en": "Students/developers, eligibility applies",
+  "how_to_start": "先核资格，再从官方入口申请。",
+  "how_to_start_en": "Verify eligibility, apply officially.",
+  "highlights": [
+   "学生",
+   "设计"
+  ],
+  "access": [
+   {
+    "type": "apply",
+    "url": "https://www.autodesk.com/education"
+   }
+  ]
  },
  {
   "id": "model-context-protocol",
@@ -2149,7 +3416,22 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Official MCP site: open protocol connecting AI apps with tools and data.",
-  "name_en": "Model Context Protocol"
+  "name_en": "Model Context Protocol",
+  "audience": "学生、创作者、开发者",
+  "audience_en": "Students, creators, developers",
+  "how_to_start": "打开官网开始使用；额度与计划以官网为准。",
+  "how_to_start_en": "Start on official site; quotas per official site.",
+  "highlights": [
+   "MCP",
+   "Agent",
+   "开源"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://modelcontextprotocol.io"
+   }
+  ]
  },
  {
   "id": "ollama",
@@ -2173,7 +3455,25 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Run open large models locally; official downloads and model library.",
-  "name_en": "Ollama"
+  "name_en": "Ollama",
+  "audience": "学生、创作者、开发者",
+  "audience_en": "Students, creators, developers",
+  "how_to_start": "打开官网开始使用；额度与计划以官网为准。",
+  "how_to_start_en": "Start on official site; quotas per official site.",
+  "highlights": [
+   "开源模型",
+   "本地"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://ollama.com"
+   },
+   {
+    "type": "download",
+    "url": "https://ollama.com/download"
+   }
+  ]
  },
  {
   "id": "libreoffice",
@@ -2197,7 +3497,21 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Free open-source office suite, official download.",
-  "name_en": "LibreOffice"
+  "name_en": "LibreOffice",
+  "audience": "需要安装软件的用户",
+  "audience_en": "Users needing installable software",
+  "how_to_start": "从官方下载入口选系统版本安装。",
+  "how_to_start_en": "Install your OS build from official download.",
+  "highlights": [
+   "办公",
+   "开源"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.libreoffice.org"
+   }
+  ]
  },
  {
   "id": "blender",
@@ -2221,7 +3535,25 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Free open-source 3D creation suite, official download.",
-  "name_en": "Blender"
+  "name_en": "Blender",
+  "audience": "需要安装软件的用户",
+  "audience_en": "Users needing installable software",
+  "how_to_start": "从官方下载入口选系统版本安装。",
+  "how_to_start_en": "Install your OS build from official download.",
+  "highlights": [
+   "3D",
+   "开源"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://www.blender.org"
+   },
+   {
+    "type": "download",
+    "url": "https://www.blender.org/download/"
+   }
+  ]
  },
  {
   "id": "obs-studio",
@@ -2245,7 +3577,25 @@
   "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
   "updated_at": "2026-12-22",
   "description_en": "Free open-source streaming and recording software, official download.",
-  "name_en": "OBS Studio"
+  "name_en": "OBS Studio",
+  "audience": "需要安装软件的用户",
+  "audience_en": "Users needing installable software",
+  "how_to_start": "从官方下载入口选系统版本安装。",
+  "how_to_start_en": "Install your OS build from official download.",
+  "highlights": [
+   "视频",
+   "开源"
+  ],
+  "access": [
+   {
+    "type": "website",
+    "url": "https://obsproject.com"
+   },
+   {
+    "type": "download",
+    "url": "https://obsproject.com/download"
+   }
+  ]
  },
  {
   "id": "tool-json",
@@ -2269,7 +3619,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Format, minify and validate JSON on this site.",
-  "name_en": "JSON Formatter"
+  "name_en": "JSON Formatter",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#json"
+   }
+  ]
  },
  {
   "id": "tool-markdown",
@@ -2293,7 +3657,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Edit and preview Markdown on this site.",
-  "name_en": "Markdown Preview"
+  "name_en": "Markdown Preview",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#markdown"
+   }
+  ]
  },
  {
   "id": "tool-html",
@@ -2317,7 +3695,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Preview HTML code on this site.",
-  "name_en": "HTML Preview"
+  "name_en": "HTML Preview",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#html"
+   }
+  ]
  },
  {
   "id": "tool-gradient",
@@ -2341,7 +3733,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Generate CSS gradient code.",
-  "name_en": "CSS Gradient Generator"
+  "name_en": "CSS Gradient Generator",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#gradient"
+   }
+  ]
  },
  {
   "id": "tool-image",
@@ -2365,7 +3771,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Compress and convert images locally in your browser; nothing is uploaded.",
-  "name_en": "Image Compressor & Converter"
+  "name_en": "Image Compressor & Converter",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#image"
+   }
+  ]
  },
  {
   "id": "tool-password",
@@ -2389,7 +3809,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Check password strength locally; passwords are never saved.",
-  "name_en": "Password Strength Checker"
+  "name_en": "Password Strength Checker",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#password"
+   }
+  ]
  },
  {
   "id": "tool-timestamp",
@@ -2413,7 +3847,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Convert between Unix timestamps and dates.",
-  "name_en": "Timestamp Converter"
+  "name_en": "Timestamp Converter",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#timestamp"
+   }
+  ]
  },
  {
   "id": "tool-unit",
@@ -2437,7 +3885,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Convert length, weight and temperature.",
-  "name_en": "Unit Converter"
+  "name_en": "Unit Converter",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#unit"
+   }
+  ]
  },
  {
   "id": "tool-base",
@@ -2461,7 +3923,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Convert binary, octal, decimal and hexadecimal.",
-  "name_en": "Base Converter"
+  "name_en": "Base Converter",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#base"
+   }
+  ]
  },
  {
   "id": "tool-diff",
@@ -2485,7 +3961,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Compare two texts line by line.",
-  "name_en": "Text Diff"
+  "name_en": "Text Diff",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#diff"
+   }
+  ]
  },
  {
   "id": "tool-count",
@@ -2509,7 +3999,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Count words, characters and lines.",
-  "name_en": "Word Counter"
+  "name_en": "Word Counter",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#count"
+   }
+  ]
  },
  {
   "id": "tool-regex",
@@ -2533,7 +4037,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Test regular expressions locally.",
-  "name_en": "Regex Tester"
+  "name_en": "Regex Tester",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#regex"
+   }
+  ]
  },
  {
   "id": "tool-base64",
@@ -2557,7 +4075,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Encode and decode Base64.",
-  "name_en": "Base64 Encode/Decode"
+  "name_en": "Base64 Encode/Decode",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#base64"
+   }
+  ]
  },
  {
   "id": "tool-url",
@@ -2581,7 +4113,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Encode and decode URLs.",
-  "name_en": "URL Encode/Decode"
+  "name_en": "URL Encode/Decode",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#url"
+   }
+  ]
  },
  {
   "id": "tool-color",
@@ -2605,7 +4151,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Pick colors and convert HEX/RGB.",
-  "name_en": "Color Picker"
+  "name_en": "Color Picker",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#color"
+   }
+  ]
  },
  {
   "id": "tool-calc",
@@ -2629,7 +4189,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Basic arithmetic calculator.",
-  "name_en": "Online Calculator"
+  "name_en": "Online Calculator",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "站内工具",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#calc"
+   }
+  ]
  },
  {
   "id": "resource-index-csv",
@@ -2653,7 +4227,21 @@
   "eligibility": "所有访客",
   "updated_at": "2026-12-22",
   "description_en": "Downloadable CSV index of this library for offline reference.",
-  "name_en": "PIKERTY 资源索引 CSV"
+  "name_en": "PIKERTY 资源索引 CSV",
+  "audience": "开发者与开源社区",
+  "audience_en": "Developers and open source",
+  "how_to_start": "按官方文档安装或接入。",
+  "how_to_start_en": "Follow official docs.",
+  "highlights": [
+   "下载",
+   "开放数据"
+  ],
+  "access": [
+   {
+    "type": "download",
+    "url": "downloads/pikerty-resource-index.csv"
+   }
+  ]
  },
  {
   "id": "figma-education",
@@ -2677,7 +4265,21 @@
   "eligibility": "以官网资格说明为准",
   "updated_at": "2026-12-22",
   "description_en": "Figma education plan; education eligibility required.",
-  "name_en": "Figma Education"
+  "name_en": "Figma Education",
+  "audience": "学生与开发者（以资格为准）",
+  "audience_en": "Students/developers, eligibility applies",
+  "how_to_start": "先核资格，再从官方入口申请。",
+  "how_to_start_en": "Verify eligibility, apply officially.",
+  "highlights": [
+   "学生",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "apply",
+    "url": "https://www.figma.com/education"
+   }
+  ]
  },
  {
   "id": "cloudflare-free",
@@ -2701,6 +4303,58 @@
   "eligibility": "以官网资格说明为准",
   "updated_at": "2026-12-22",
   "description_en": "Cloudflare free CDN, DNS and security tier.",
-  "name_en": "Cloudflare Free Plan"
+  "name_en": "Cloudflare Free Plan",
+  "audience": "学生与开发者（以资格为准）",
+  "audience_en": "Students/developers, eligibility applies",
+  "how_to_start": "先核资格，再从官方入口申请。",
+  "how_to_start_en": "Verify eligibility, apply officially.",
+  "highlights": [
+   "开发者",
+   "免费"
+  ],
+  "access": [
+   {
+    "type": "apply",
+    "url": "https://www.cloudflare.com/plans/free"
+   }
+  ]
+ },
+ {
+  "id": "tool-hash",
+  "name": "文本哈希 SHA-256",
+  "description": "本地计算文本 SHA-256，不上传。",
+  "category": "tools",
+  "tags": [
+   "哈希",
+   "SHA-256"
+  ],
+  "official_url": "tools.html#hash",
+  "icon": "#",
+  "language": "多语言",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22",
+  "description_en": "SHA-256 locally, no upload.",
+  "name_en": "SHA-256 Hash",
+  "audience": "所有访客，本地处理",
+  "audience_en": "Everyone, local processing",
+  "how_to_start": "本站直接使用，本地处理不上传。",
+  "how_to_start_en": "Use here, locally, no upload.",
+  "highlights": [
+   "哈希",
+   "SHA-256"
+  ],
+  "access": [
+   {
+    "type": "local",
+    "url": "tools.html#hash"
+   }
+  ]
  }
 ]

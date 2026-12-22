@@ -125,7 +125,7 @@ function bind(root){
 document.querySelectorAll('[data-render]').forEach(function(el){
  var mode=el.dataset.render,list=[];
  if(mode==='featured')list=R.filter(function(r){return r.featured}).slice(0,6);
- else if(mode==='latest')list=R.slice(-6).reverse();
+ else if(mode==='free')list=R.filter(function(r){return /免费/.test(r.pricing)}).slice(0,6);else if(mode==='latest')list=R.slice(-6).reverse();
  else if(mode.indexOf('cat:')===0){var cs=mode.slice(4).split(',');list=R.filter(function(r){return cs.indexOf(r.category)>-1}).slice(0,6);}
  el.innerHTML=list.map(card).join('');bind(el);
 });
@@ -136,15 +136,21 @@ var grid=document.getElementById('grid');
 if(grid){
  var search=document.getElementById('q'),chips=document.getElementById('chips'),empty=document.getElementById('empty'),count=document.getElementById('count'),activeTag='';
  if(params.get('q')&&search)search.value=params.get('q');
+ var fbar=document.createElement('div');fbar.className='filterbar';
+ function opts(vals,all){return '<option value="">'+all+'</option>'+vals.map(function(v){return '<option>'+esc(v)+'</option>'}).join('')}
+ var prices=[],plats=[];R.forEach(function(r){if(prices.indexOf(r.pricing)<0)prices.push(r.pricing);if(plats.indexOf(r.platform)<0)plats.push(r.platform)});
+ fbar.innerHTML='<select id="fPrice" aria-label="Pricing">'+opts(prices,isZh()?'全部费用':'All pricing')+'</select><select id="fPlat" aria-label="Platform">'+opts(plats,isZh()?'全部平台':'All platforms')+'</select><select id="fType" aria-label="Type"><option value="">'+(isZh()?'全部类型':'All types')+'</option><option value="external">'+(isZh()?'外部资源':'External')+'</option><option value="tool">'+(isZh()?'站内工具':'Local tool')+'</option><option value="local">'+(isZh()?'站内下载':'Download')+'</option></select><select id="fSort" aria-label="Sort"><option value="rec">'+(isZh()?'推荐':'Recommended')+'</option><option value="new">'+(isZh()?'最近更新':'Recently updated')+'</option><option value="name">'+(isZh()?'名称':'Name')+'</option></select>';
+ if(chips)chips.parentNode.insertBefore(fbar,chips);
  function render(){
   var q=(search?search.value:'').trim().toLowerCase();
   var list=R.filter(function(r){
    if(cat==='favorites'&&favs.indexOf(r.id)<0)return false;
    if(cat!=='all'&&cat!=='favorites'&&r.category!==cat)return false;
-   if(activeTag&&r.tags.indexOf(activeTag)<0)return false;
+   if(activeTag&&r.tags.indexOf(activeTag)<0)return false;var fp=document.getElementById('fPrice'),fl=document.getElementById('fPlat'),ft=document.getElementById('fType');if(fp&&fp.value&&r.pricing!==fp.value)return false;if(fl&&fl.value&&r.platform!==fl.value)return false;if(ft&&ft.value&&r.resource_type!==ft.value)return false;
    if(q){var hay=(r.name+' '+(r.name_en||'')+' '+r.description+' '+(r.description_en||'')+' '+catTitle(r.category)+' '+r.tags.join(' ')+' '+r.tags.map(enVal).join(' ')).toLowerCase();if(hay.indexOf(q)<0)return false;}
    return true;
   });
+  var fs=document.getElementById('fSort');if(fs){if(fs.value==='new')list.sort(function(a,b){return b.updated_at.localeCompare(a.updated_at)});else if(fs.value==='name')list.sort(function(a,b){return rName(a).localeCompare(rName(b))});else list.sort(function(a,b){return (b.featured?1:0)-(a.featured?1:0)})}
   if(count)count.textContent=t('count').replace('{n}',list.length);
   if(empty)empty.hidden=list.length>0;
   grid.innerHTML=list.map(card).join('');bind(grid);initReveal(grid);
@@ -155,7 +161,7 @@ if(grid){
   chips.innerHTML='<button class="chip active" data-tag="">'+t('all_tags')+'</button>'+tags.slice(0,18).map(function(x){return '<button class="chip" data-tag="'+esc(x)+'">'+esc(enVal(x))+'</button>'}).join('');
   chips.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){activeTag=b.dataset.tag;chips.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('active',x===b)});render()}});
  }
- if(search)search.addEventListener('input',render);
+ if(search)search.addEventListener('input',render);fbar.querySelectorAll('select').forEach(function(x){x.onchange=render});
  render();
 }
 /* detail */
@@ -171,7 +177,7 @@ if(detail){
   var source=r.official_url?'<a href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.official_url)+'</a>':esc(r.local_file);
   detail.innerHTML=
   '<div class="detail-hero reveal"><div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><p class="eyebrow">'+esc(catTitle(r.category))+' · '+esc(typeName(r))+'</p><h1>'+esc(rName(r))+'</h1><p class="sub">'+esc(rDesc(r))+'</p><div class="detail-actions">'+main+'<button class="btn ghost" data-fav="'+r.id+'" aria-pressed="'+on+'">'+(on?'★ '+t('faved'):'☆ '+t('fav'))+'</button></div></div>'+
-  '<div class="detail-grid"><div class="detail-card reveal"><h2>'+t('overview')+'</h2><p>'+esc(rDesc(r))+'</p><p>'+esc(enVal(r.eligibility))+'</p><p class="muted">'+t('disclaimer')+'</p></div>'+
+  '<div class="detail-grid"><div class="detail-card reveal"><h2>'+t('overview')+'</h2><p>'+esc(rDesc(r))+'</p><h3>'+(isZh()?'核心价值':'Highlights')+'</h3><p>'+(r.highlights||r.tags).map(function(x){return esc(enVal(x))}).join(' · ')+'</p><h3>'+(isZh()?'适用人群':'Who it is for')+'</h3><p>'+esc(isZh()?r.audience:r.audience_en)+'</p><h3>'+(isZh()?'如何开始':'How to start')+'</h3><p>'+esc(isZh()?r.how_to_start:r.how_to_start_en)+'</p><h3>'+(isZh()?'访问方式':'Access')+'</h3><p class="detail-actions">'+(r.access||[]).map(function(a){var lab={website:isZh()?'官方网站':'Official site',webapp:isZh()?'在线使用':'Use online',download:isZh()?'官方下载':'Official download',docs:isZh()?'官方文档':'Docs',apply:isZh()?'官方申请':'Apply',catalog:isZh()?'课程/产品目录':'Catalog',local:isZh()?'立即使用':'Use now'}[a.type]||a.type;var ext=/^https?:/.test(a.url);return '<a class="btn ghost" href="'+esc(ext?a.url:withLang(a.url))+'"'+(ext?' target="_blank" rel="noopener noreferrer"':'')+'>'+lab+'</a>'}).join('')+'<button class="btn ghost" id="shareBtn">'+(isZh()?'分享':'Share')+'</button></p><h3>FAQ</h3><p><strong>'+(isZh()?'免费吗？':'Is it free?')+'</strong> '+esc(enVal(r.pricing))+' — '+t('disclaimer')+'</p><p><strong>'+(isZh()?'谁能用？':'Who can use it?')+'</strong> '+esc(enVal(r.eligibility))+'</p></div>'+
   '<div class="detail-card reveal"><h2>'+t('meta')+'</h2><dl class="meta-list">'+
   '<div><dt>'+t('pricing')+'</dt><dd>'+esc(enVal(r.pricing))+'</dd></div>'+
   '<div><dt>'+t('eligibility')+'</dt><dd>'+esc(enVal(r.eligibility))+'</dd></div>'+
@@ -183,7 +189,7 @@ if(detail){
   '<div><dt>'+t('updated')+'</dt><dd>'+esc(fmtDate(r.updated_at))+'</dd></div>'+
   '<div><dt>'+t('res_id')+'</dt><dd>'+esc(r.id)+'</dd></div>'+
   '</dl></div></div>';
-  bind(detail);
+  bind(detail);var sb=document.getElementById('shareBtn');if(sb)sb.onclick=function(){var u=location.href;if(navigator.share)navigator.share({title:rName(r),url:u});else if(navigator.clipboard){navigator.clipboard.writeText(u);sb.textContent=isZh()?'已复制链接':'Link copied'}};
   var rel=document.getElementById('related');
   if(rel){var list=R.filter(function(x){return x.category===r.category&&x.id!==r.id}).slice(0,3);rel.innerHTML=list.map(card).join('');bind(rel);}
  }

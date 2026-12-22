@@ -24,3 +24,5 @@ function urlc(enc){try{$('urlOut').textContent=enc?encodeURIComponent($('urlIn')
 function color(){var v=$('colorIn').value;$('colorOut').textContent=v.toUpperCase()+' · rgb('+parseInt(v.slice(1,3),16)+','+parseInt(v.slice(3,5),16)+','+parseInt(v.slice(5,7),16)+')';$('colorOut').style.background=v}
 $('colorIn').oninput=color;color();
 $('calcIn').oninput=function(){var v=this.value;if(!/^[0-9+\-*/().\s%]*$/.test(v)){$('calcOut').textContent='只支持数字与 + - * / ( ) %';return}try{$('calcOut').textContent=v?String(Function('return ('+v+')')()):''}catch(e){$('calcOut').textContent='表达式无效'}};
+
+$('hashIn').oninput=async function(){var v=this.value;if(!v){$('hashOut').textContent='';return}var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));$('hashOut').textContent=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')};
