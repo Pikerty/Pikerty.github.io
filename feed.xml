@@ -1,30 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-<channel>
-<title>Pikerty — AI、游戏与实用指南</title>
+<rss version="2.0"><channel>
+<title>PIKERTY 公益数字资源库</title>
 <link>https://Pikerty.github.io/</link>
-<description>Pikerty 的个人站：AI 工具、独立游戏、实用指南与前沿科研。</description>
+<description>AI 工具、大学公开课、证书、学生福利、在线工具与科研资源更新。</description>
 <language>zh-CN</language>
-<item>
-<title>打工度假签怎么选：澳洲 462 vs 新西兰</title>
-<link>https://Pikerty.github.io/posts/whv.html</link>
-<guid>https://Pikerty.github.io/posts/whv.html</guid>
-<pubDate>Wed, 05 Nov 2026 00:00:00 GMT</pubDate>
-<description>语言、存款、报名方式完全不一样。澳洲是抽签，新西兰是抢号。</description>
-</item>
-<item>
-<title>第一人称美国旅行视频：从办美签开始</title>
-<link>https://Pikerty.github.io/posts/travel-video.html</link>
-<guid>https://Pikerty.github.io/posts/travel-video.html</guid>
-<pubDate>Tue, 04 Nov 2026 00:00:00 GMT</pubDate>
-<description>已做了三个场景：办美签、纽约时代广场、洛杉矶机场。</description>
-</item>
-<item>
-<title>把 AI 恋爱伴侣部署到 Render：免费路线走通了，也卡住了</title>
-<link>https://Pikerty.github.io/posts/ai-romance.html</link>
-<guid>https://Pikerty.github.io/posts/ai-romance.html</guid>
-<pubDate>Mon, 03 Nov 2026 00:00:00 GMT</pubDate>
-<description>从 Railway 到 Render，从 Gemini 到 Groq + OpenRouter。</description>
-</item>
-</channel>
-</rss>
+<item><title>v3.0 公益数字资源库重构</title><link>https://Pikerty.github.io/</link><guid>https://Pikerty.github.io/#v3</guid><pubDate>Tue, 22 Dec 2026 06:20:00 GMT</pubDate><description>新增公开课程、证书、福利中心、站内工具与资源详情页。</description></item>
+</channel></rss>

@@ -1,6 +1,6 @@
 [
  {
-  "id": "r1",
+  "id": "chatgpt",
   "name": "ChatGPT",
   "description": "OpenAI 的通用 AI 助手，写作、编程、分析与多模态对话。",
   "category": "ai",
@@ -15,10 +15,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": true
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r2",
+  "id": "claude",
   "name": "Claude",
   "description": "Anthropic 的 AI 助手，长文本与代码能力强。",
   "category": "ai",
@@ -33,10 +38,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": true
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r3",
+  "id": "gemini",
   "name": "Gemini",
   "description": "Google 的 AI 助手，与搜索和 Workspace 结合。",
   "category": "ai",
@@ -51,10 +61,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r4",
+  "id": "deepseek",
   "name": "DeepSeek",
   "description": "国产开源大模型与对话服务，推理能力突出。",
   "category": "ai",
@@ -69,10 +84,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r5",
+  "id": "perplexity",
   "name": "Perplexity",
   "description": "带引用的 AI 搜索，适合查资料溯源。",
   "category": "ai",
@@ -87,10 +107,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": true
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r6",
+  "id": "grok",
   "name": "Grok",
   "description": "xAI 的 AI 助手，与 X 平台信息结合。",
   "category": "ai",
@@ -104,10 +129,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r7",
+  "id": "notebooklm",
   "name": "NotebookLM",
   "description": "Google 的资料研读工具，上传文档生成摘要与播客。",
   "category": "ai",
@@ -122,10 +152,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": true
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r8",
+  "id": "cursor",
   "name": "Cursor",
   "description": "AI 原生代码编辑器，结对编程。",
   "category": "ai",
@@ -139,10 +174,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r9",
+  "id": "windsurf",
   "name": "Windsurf",
   "description": "AI 编程 IDE，智能体式改代码。",
   "category": "ai",
@@ -156,10 +196,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r10",
+  "id": "hugging-face",
   "name": "Hugging Face",
   "description": "开源模型与数据集平台，模型试玩与托管。",
   "category": "ai",
@@ -174,10 +219,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r11",
+  "id": "google-chrome",
   "name": "Google Chrome",
   "description": "主流浏览器，扩展生态最丰富。",
   "category": "browser",
@@ -190,10 +240,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r12",
+  "id": "microsoft-edge",
   "name": "Microsoft Edge",
   "description": "微软浏览器，内置 AI 与垂直标签页。",
   "category": "browser",
@@ -206,10 +261,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r13",
+  "id": "firefox",
   "name": "Firefox",
   "description": "Mozilla 开源浏览器，重视隐私。",
   "category": "browser",
@@ -224,10 +284,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r14",
+  "id": "chrome-web-store",
   "name": "Chrome Web Store",
   "description": "Chrome 扩展与主题官方商店。",
   "category": "browser",
@@ -241,10 +306,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r15",
+  "id": "ublock-origin",
   "name": "uBlock Origin",
   "description": "高效广告与跟踪拦截扩展。",
   "category": "browser",
@@ -258,10 +328,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r16",
+  "id": "bitwarden",
   "name": "Bitwarden",
   "description": "开源密码管理器，跨平台同步。",
   "category": "browser",
@@ -275,10 +350,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r17",
+  "id": "privacy-badger",
   "name": "Privacy Badger",
   "description": "EFF 的自动跟踪拦截扩展。",
   "category": "browser",
@@ -292,10 +372,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r18",
+  "id": "figma",
   "name": "Figma",
   "description": "协作式界面设计工具，浏览器即可用。",
   "category": "software",
@@ -310,10 +395,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r19",
+  "id": "notion",
   "name": "Notion",
   "description": "笔记、文档与项目管理一体。",
   "category": "software",
@@ -327,10 +417,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r20",
+  "id": "obsidian",
   "name": "Obsidian",
   "description": "本地优先的双向链接笔记。",
   "category": "software",
@@ -345,10 +440,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r21",
+  "id": "vs-code",
   "name": "VS Code",
   "description": "微软开源代码编辑器，插件生态庞大。",
   "category": "software",
@@ -363,10 +463,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r22",
+  "id": "github-desktop",
   "name": "GitHub Desktop",
   "description": "GitHub 官方桌面客户端，图形化 Git。",
   "category": "software",
@@ -380,10 +485,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r23",
+  "id": "davinci-resolve",
   "name": "DaVinci Resolve",
   "description": "专业剪辑与调色，免费版功能完整。",
   "category": "software",
@@ -398,10 +508,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r24",
+  "id": "audacity",
   "name": "Audacity",
   "description": "开源音频录制与编辑。",
   "category": "software",
@@ -415,10 +530,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r25",
+  "id": "bbc",
   "name": "BBC",
   "description": "英国广播公司，国际新闻与纪录片。",
   "category": "news",
@@ -432,10 +552,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r26",
+  "id": "reuters",
   "name": "Reuters",
   "description": "路透社，全球财经与突发新闻。",
   "category": "news",
@@ -449,10 +574,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r27",
+  "id": "associated-press",
   "name": "Associated Press",
   "description": "美联社，全球通讯社新闻。",
   "category": "news",
@@ -466,10 +596,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r28",
+  "id": "the-guardian",
   "name": "The Guardian",
   "description": "英国《卫报》，开放阅读。",
   "category": "news",
@@ -483,10 +618,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r29",
+  "id": "financial-times",
   "name": "Financial Times",
   "description": "英国《金融时报》，财经深度报道。",
   "category": "news",
@@ -500,10 +640,15 @@
   "pricing": "付费订阅",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r30",
+  "id": "the-new-york-times",
   "name": "The New York Times",
   "description": "《纽约时报》，国际与深度报道。",
   "category": "news",
@@ -517,10 +662,15 @@
   "pricing": "付费订阅",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r31",
+  "id": "bloomberg",
   "name": "Bloomberg",
   "description": "彭博，全球财经市场资讯。",
   "category": "news",
@@ -534,7 +684,12 @@
   "pricing": "付费订阅",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
   "id": "r32",
@@ -551,7 +706,12 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
   "id": "r33",
@@ -568,7 +728,12 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
   "id": "r34",
@@ -585,7 +750,12 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
   "id": "r35",
@@ -602,7 +772,12 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
   "id": "r36",
@@ -619,10 +794,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r37",
+  "id": "google-scholar",
   "name": "Google Scholar",
   "description": "学术文献检索，引用追踪。",
   "category": "research",
@@ -636,10 +816,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r38",
+  "id": "arxiv",
   "name": "arXiv",
   "description": "预印本论文库，物理、数学、计算机。",
   "category": "research",
@@ -654,10 +839,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": true
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r39",
+  "id": "nature",
   "name": "Nature",
   "description": "顶级综合科学期刊。",
   "category": "research",
@@ -671,10 +861,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r40",
+  "id": "science",
   "name": "Science",
   "description": "美国科学促进会期刊。",
   "category": "research",
@@ -688,10 +883,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r41",
+  "id": "pubmed",
   "name": "PubMed",
   "description": "生物医学文献数据库，免费检索。",
   "category": "research",
@@ -706,10 +906,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r42",
+  "id": "semantic-scholar",
   "name": "Semantic Scholar",
   "description": "AI 驱动的学术搜索与引用图谱。",
   "category": "research",
@@ -724,10 +929,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r43",
+  "id": "ieee-xplore",
   "name": "IEEE Xplore",
   "description": "电气电子与计算机工程文献库。",
   "category": "research",
@@ -741,10 +951,15 @@
   "pricing": "付费/机构订阅",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r44",
+  "id": "acm-digital-library",
   "name": "ACM Digital Library",
   "description": "计算机科学文献库。",
   "category": "research",
@@ -758,10 +973,15 @@
   "pricing": "付费/机构订阅",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r45",
+  "id": "springer-nature",
   "name": "Springer Nature",
   "description": "大型学术出版平台。",
   "category": "research",
@@ -775,10 +995,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r46",
+  "id": "sciencedirect",
   "name": "ScienceDirect",
   "description": "Elsevier 期刊与图书平台。",
   "category": "research",
@@ -792,10 +1017,15 @@
   "pricing": "付费/机构订阅",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r47",
+  "id": "jstor",
   "name": "JSTOR",
   "description": "人文社科期刊与图书档案。",
   "category": "research",
@@ -809,7 +1039,12 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
   "id": "r48",
@@ -826,7 +1061,12 @@
   "pricing": "付费/机构订阅",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
   "id": "r49",
@@ -843,10 +1083,15 @@
   "pricing": "付费/机构订阅",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r50",
+  "id": "github",
   "name": "GitHub",
   "description": "全球最大的代码托管与协作平台。",
   "category": "developer",
@@ -861,10 +1106,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r51",
+  "id": "gitlab",
   "name": "GitLab",
   "description": "DevOps 与代码托管平台。",
   "category": "developer",
@@ -878,10 +1128,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": true
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r52",
+  "id": "stack-overflow",
   "name": "Stack Overflow",
   "description": "程序员问答社区。",
   "category": "developer",
@@ -895,10 +1150,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r53",
+  "id": "mdn-web-docs",
   "name": "MDN Web Docs",
   "description": "Mozilla 的 Web 开发权威文档。",
   "category": "developer",
@@ -913,10 +1173,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r54",
+  "id": "w3schools",
   "name": "W3Schools",
   "description": "入门友好的 Web 技术教程。",
   "category": "developer",
@@ -930,10 +1195,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r55",
+  "id": "vercel",
   "name": "Vercel",
   "description": "前端部署与托管平台。",
   "category": "developer",
@@ -947,10 +1217,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r56",
+  "id": "cloudflare",
   "name": "Cloudflare",
   "description": "CDN、DNS 与边缘计算平台。",
   "category": "developer",
@@ -965,10 +1240,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r57",
+  "id": "docker",
   "name": "Docker",
   "description": "容器化开发与部署工具。",
   "category": "developer",
@@ -982,10 +1262,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r58",
+  "id": "npm",
   "name": "npm",
   "description": "JavaScript 包注册表。",
   "category": "developer",
@@ -999,10 +1284,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r59",
+  "id": "pypi",
   "name": "PyPI",
   "description": "Python 包索引。",
   "category": "developer",
@@ -1016,13 +1306,18 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r60",
+  "id": "coursera",
   "name": "Coursera",
   "description": "大学与企业在线课程平台。",
-  "category": "learning",
+  "category": "courses",
   "tags": [
    "课程",
    "证书"
@@ -1033,13 +1328,18 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r61",
+  "id": "edx",
   "name": "edX",
   "description": "哈佛、MIT 等高校在线课程。",
-  "category": "learning",
+  "category": "courses",
   "tags": [
    "课程",
    "高校"
@@ -1050,13 +1350,18 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r62",
+  "id": "mit-opencourseware",
   "name": "MIT OpenCourseWare",
   "description": "MIT 全部课程资料免费公开。",
-  "category": "learning",
+  "category": "courses",
   "tags": [
    "公开课",
    "免费"
@@ -1067,13 +1372,18 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r63",
+  "id": "khan-academy",
   "name": "Khan Academy",
   "description": "免费基础教育与练习。",
-  "category": "learning",
+  "category": "courses",
   "tags": [
    "基础教育",
    "免费"
@@ -1084,13 +1394,18 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r64",
+  "id": "freecodecamp",
   "name": "freeCodeCamp",
   "description": "免费编程课程与认证。",
-  "category": "learning",
+  "category": "courses",
   "tags": [
    "编程",
    "免费",
@@ -1102,13 +1417,18 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r65",
+  "id": "mooc",
   "name": "中国大学 MOOC",
   "description": "国内高校慕课平台。",
-  "category": "learning",
+  "category": "courses",
   "tags": [
    "中文",
    "慕课"
@@ -1119,13 +1439,18 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
   "id": "r66",
   "name": "国家智慧教育公共服务平台",
   "description": "教育部官方教育资源平台。",
-  "category": "learning",
+  "category": "courses",
   "tags": [
    "中文",
    "官方"
@@ -1136,10 +1461,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r67",
+  "id": "deepl",
   "name": "DeepL",
   "description": "高质量机器翻译。",
   "category": "utilities",
@@ -1152,10 +1482,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r68",
+  "id": "google",
   "name": "Google 翻译",
   "description": "多语言翻译与图片翻译。",
   "category": "utilities",
@@ -1168,10 +1503,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r69",
+  "id": "tinypng",
   "name": "TinyPNG",
   "description": "图片压缩，保真度高。",
   "category": "utilities",
@@ -1185,10 +1525,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r70",
+  "id": "squoosh",
   "name": "Squoosh",
   "description": "Google 的本地图片压缩与格式转换。",
   "category": "utilities",
@@ -1203,10 +1548,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r71",
+  "id": "ilovepdf",
   "name": "iLovePDF",
   "description": "PDF 合并、拆分、转换工具集。",
   "category": "utilities",
@@ -1220,10 +1570,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r72",
+  "id": "time-is",
   "name": "time.is",
   "description": "精确时间与时区对照。",
   "category": "utilities",
@@ -1237,10 +1592,15 @@
   "pricing": "免费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r73",
+  "id": "wolframalpha",
   "name": "WolframAlpha",
   "description": "计算知识引擎，数学与科学。",
   "category": "utilities",
@@ -1254,10 +1614,15 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
  },
  {
-  "id": "r74",
+  "id": "coolors",
   "name": "Coolors",
   "description": "配色方案生成器。",
   "category": "utilities",
@@ -1271,6 +1636,847 @@
   "pricing": "免费+付费",
   "platform": "Web",
   "last_verified": "2026-12-22",
-  "featured": false
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；部分服务有地区或账号限制，以官网为准",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "harvard-online",
+  "name": "Harvard Online",
+  "description": "哈佛大学在线课程入口，含免费与付费课程，证书条件以课程页为准。",
+  "category": "courses",
+  "tags": [
+   "大学",
+   "公开课"
+  ],
+  "official_url": "https://online-learning.harvard.edu",
+  "icon": "H",
+  "language": "英文",
+  "pricing": "免费旁听/付费证书",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "stanford-online",
+  "name": "Stanford Online",
+  "description": "斯坦福大学在线学习平台，课程与专业证书项目。",
+  "category": "courses",
+  "tags": [
+   "大学",
+   "公开课"
+  ],
+  "official_url": "https://online.stanford.edu",
+  "icon": "S",
+  "language": "英文",
+  "pricing": "免费/付费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "yale-open-courses",
+  "name": "Yale Open Courses",
+  "description": "耶鲁大学开放课程，免费观看完整课程材料。",
+  "category": "courses",
+  "tags": [
+   "大学",
+   "公开课",
+   "免费"
+  ],
+  "official_url": "https://oyc.yale.edu",
+  "icon": "Y",
+  "language": "英文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "openlearn",
+  "name": "OpenLearn",
+  "description": "英国开放大学免费学习平台，含免费课程与结业声明。",
+  "category": "courses",
+  "tags": [
+   "大学",
+   "免费"
+  ],
+  "official_url": "https://www.open.edu/openlearn",
+  "icon": "O",
+  "language": "英文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "google-career-certificates",
+  "name": "Google Career Certificates",
+  "description": "Google 职业证书项目，面向数据、IT、项目管理等方向，费用与助学金以官网为准。",
+  "category": "certificates",
+  "tags": [
+   "职业证书",
+   "数据"
+  ],
+  "official_url": "https://grow.google/certificates",
+  "icon": "G",
+  "language": "多语言",
+  "pricing": "付费/助学金",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "microsoft-learn",
+  "name": "Microsoft Learn",
+  "description": "微软官方学习平台，免费学习路径与付费认证考试。",
+  "category": "certificates",
+  "tags": [
+   "云计算",
+   "AI"
+  ],
+  "official_url": "https://learn.microsoft.com/training",
+  "icon": "M",
+  "language": "多语言",
+  "pricing": "免费学习/付费考试",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "aws-skill-builder",
+  "name": "AWS Skill Builder",
+  "description": "亚马逊云官方培训，含免费数字课程与付费订阅。",
+  "category": "certificates",
+  "tags": [
+   "云计算"
+  ],
+  "official_url": "https://skillbuilder.aws",
+  "icon": "A",
+  "language": "多语言",
+  "pricing": "免费/付费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "cisco-networking-academy",
+  "name": "Cisco Networking Academy",
+  "description": "思科网络学院，网络、网络安全与编程课程。",
+  "category": "certificates",
+  "tags": [
+   "网络安全",
+   "网络"
+  ],
+  "official_url": "https://www.netacad.com",
+  "icon": "C",
+  "language": "多语言",
+  "pricing": "免费/机构课程",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "ibm-skillsbuild",
+  "name": "IBM SkillsBuild",
+  "description": "IBM 免费技能学习平台，含 AI、数据与网络安全课程。",
+  "category": "certificates",
+  "tags": [
+   "AI",
+   "数据"
+  ],
+  "official_url": "https://skillsbuild.org",
+  "icon": "I",
+  "language": "多语言",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "hubspot-academy",
+  "name": "HubSpot Academy",
+  "description": "HubSpot 免费营销与销售课程及证书。",
+  "category": "certificates",
+  "tags": [
+   "数字营销"
+  ],
+  "official_url": "https://academy.hubspot.com",
+  "icon": "H",
+  "language": "多语言",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "github-student-developer-pack",
+  "name": "GitHub Student Developer Pack",
+  "description": "学生开发者福利包，含多家开发工具权益，需学生身份认证。",
+  "category": "benefits",
+  "tags": [
+   "学生",
+   "开发"
+  ],
+  "official_url": "https://education.github.com/pack",
+  "icon": "G",
+  "language": "英文",
+  "pricing": "学生免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "jetbrains",
+  "name": "JetBrains 学生计划",
+  "description": "JetBrains IDE 学生免费授权，需学生身份或学校邮箱认证。",
+  "category": "benefits",
+  "tags": [
+   "学生",
+   "IDE"
+  ],
+  "official_url": "https://www.jetbrains.com/community/education",
+  "icon": "J",
+  "language": "多语言",
+  "pricing": "学生免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "microsoft",
+  "name": "Microsoft 教育优惠",
+  "description": "微软教育产品与优惠入口，资格与地区以官网为准。",
+  "category": "benefits",
+  "tags": [
+   "学生",
+   "办公"
+  ],
+  "official_url": "https://www.microsoft.com/education",
+  "icon": "M",
+  "language": "多语言",
+  "pricing": "教育优惠",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "autodesk",
+  "name": "Autodesk 教育计划",
+  "description": "Autodesk 软件教育授权，面向符合条件的学生与教师。",
+  "category": "benefits",
+  "tags": [
+   "学生",
+   "设计"
+  ],
+  "official_url": "https://www.autodesk.com/education",
+  "icon": "A",
+  "language": "多语言",
+  "pricing": "教育免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "model-context-protocol",
+  "name": "Model Context Protocol",
+  "description": "MCP 开放协议官方站，连接 AI 应用与外部工具和数据。",
+  "category": "ai",
+  "tags": [
+   "MCP",
+   "Agent",
+   "开源"
+  ],
+  "official_url": "https://modelcontextprotocol.io",
+  "icon": "M",
+  "language": "英文",
+  "pricing": "开源",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "ollama",
+  "name": "Ollama",
+  "description": "本地运行开源大模型的工具，官方下载与模型库。",
+  "category": "ai",
+  "tags": [
+   "开源模型",
+   "本地"
+  ],
+  "official_url": "https://ollama.com",
+  "icon": "O",
+  "language": "英文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "libreoffice",
+  "name": "LibreOffice",
+  "description": "免费开源办公套件，官方下载。",
+  "category": "software",
+  "tags": [
+   "办公",
+   "开源"
+  ],
+  "official_url": "https://www.libreoffice.org",
+  "icon": "L",
+  "language": "多语言",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "blender",
+  "name": "Blender",
+  "description": "免费开源 3D 创作套件，官方下载。",
+  "category": "software",
+  "tags": [
+   "3D",
+   "开源"
+  ],
+  "official_url": "https://www.blender.org",
+  "icon": "B",
+  "language": "多语言",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "obs-studio",
+  "name": "OBS Studio",
+  "description": "免费开源直播与录屏软件，官方下载。",
+  "category": "software",
+  "tags": [
+   "视频",
+   "开源"
+  ],
+  "official_url": "https://obsproject.com",
+  "icon": "O",
+  "language": "多语言",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准；学生福利通常需身份认证",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-json",
+  "name": "JSON 格式化",
+  "description": "站内格式化、压缩与校验 JSON。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#json",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-markdown",
+  "name": "Markdown 预览",
+  "description": "站内编辑并预览 Markdown。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#markdown",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-html",
+  "name": "HTML 预览",
+  "description": "站内预览 HTML 代码效果。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#html",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-gradient",
+  "name": "CSS 渐变生成器",
+  "description": "生成 CSS 渐变代码。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#gradient",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-image",
+  "name": "图片压缩与转换",
+  "description": "浏览器本地压缩并转换图片格式，不上传服务器。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#image",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-password",
+  "name": "密码强度检测",
+  "description": "本地检测密码强度，不保存密码。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#password",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-timestamp",
+  "name": "时间戳转换",
+  "description": "Unix 时间戳与日期互转。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#timestamp",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-unit",
+  "name": "单位换算",
+  "description": "长度、重量与温度换算。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#unit",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-base",
+  "name": "进制转换",
+  "description": "二进制、八进制、十进制、十六进制互转。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#base",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-diff",
+  "name": "文本比较",
+  "description": "逐行比较两段文本差异。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#diff",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-count",
+  "name": "字数统计",
+  "description": "统计字数、字符与行数。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#count",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-regex",
+  "name": "正则表达式测试",
+  "description": "本地测试正则匹配。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#regex",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-base64",
+  "name": "Base64 编解码",
+  "description": "Base64 编码与解码。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#base64",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-url",
+  "name": "URL 编解码",
+  "description": "URL 编码与解码。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#url",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-color",
+  "name": "颜色选择器",
+  "description": "取色并转换 HEX/RGB。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#color",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "tool-calc",
+  "name": "在线计算器",
+  "description": "基础四则运算计算器。",
+  "category": "tools",
+  "tags": [
+   "站内工具",
+   "免费"
+  ],
+  "official_url": "tools.html#calc",
+  "icon": "⚙",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "tool",
+  "local_file": "",
+  "license": "本站原创工具",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "resource-index-csv",
+  "name": "PIKERTY 资源索引 CSV",
+  "description": "本站资源目录的可下载 CSV 索引，便于离线查阅与二次整理。",
+  "category": "developer",
+  "tags": [
+   "下载",
+   "开放数据"
+  ],
+  "official_url": "",
+  "icon": "↓",
+  "language": "中文",
+  "pricing": "免费",
+  "platform": "CSV",
+  "last_verified": "2026-12-22",
+  "featured": false,
+  "resource_type": "local",
+  "local_file": "downloads/pikerty-resource-index.csv",
+  "license": "CC BY 4.0（仅本站整理的索引元数据）",
+  "eligibility": "所有访客",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "figma-education",
+  "name": "Figma 教育计划",
+  "description": "Figma 教育版计划，需符合教育资格。",
+  "category": "benefits",
+  "tags": [
+   "学生",
+   "免费"
+  ],
+  "official_url": "https://www.figma.com/education",
+  "icon": "F",
+  "language": "多语言",
+  "pricing": "教育免费",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准",
+  "updated_at": "2026-12-22"
+ },
+ {
+  "id": "cloudflare-free",
+  "name": "Cloudflare 免费计划",
+  "description": "Cloudflare 免费 CDN、DNS 与安全服务层。",
+  "category": "benefits",
+  "tags": [
+   "开发者",
+   "免费"
+  ],
+  "official_url": "https://www.cloudflare.com/plans/free",
+  "icon": "C",
+  "language": "多语言",
+  "pricing": "免费层",
+  "platform": "Web",
+  "last_verified": "2026-12-22",
+  "featured": true,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "以官网资格说明为准",
+  "updated_at": "2026-12-22"
  }
 ]
