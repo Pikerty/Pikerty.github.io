@@ -940,3 +940,17 @@ footer{font-size:15px;line-height:1.92;margin-top:152px;padding:92px 0 80px}
  .moremenu{position:fixed;left:16px;right:16px;top:auto;max-height:62vh;overflow:auto}
  .moremenu a{padding:12px}
 }
+
+/* v16.0 stage4: expiry badges, empty recommendations, toast */
+.xbadge{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;line-height:1.6;border:1px solid var(--border);white-space:nowrap}
+.x-expired{color:#b3261e;border-color:#b3261e}
+html[data-theme="dark"] .x-expired{color:#f2b8b5;border-color:#f2b8b5}
+.x-soon{color:#8a6100;border-color:#8a6100}
+html[data-theme="dark"] .x-soon{color:#ffd97a;border-color:#ffd97a}
+.card-expired{opacity:.62}
+.card-expired:hover{opacity:.85}
+#empty{max-width:none}
+.empty-grid{margin-top:20px;text-align:left}
+.toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));transform:translate(-50%,16px);z-index:200;background:var(--text);color:var(--bg);padding:11px 20px;border-radius:999px;font-size:15px;line-height:1.4;box-shadow:0 8px 28px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s cubic-bezier(.2,.8,.2,1);max-width:min(92vw,480px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){.toast{transition:opacity .01s;transform:translate(-50%,0)}}
