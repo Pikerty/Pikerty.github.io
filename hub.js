@@ -15,6 +15,8 @@ function catTitle(id){var c=I.cat[lang]&&I.cat[lang][id];if(c)return c.title;var
 function catDesc(id){var c=I.cat[lang]&&I.cat[lang][id];return c?c.desc:''}
 function typeName(r){return r.resource_type==='tool'?t('ext_tool'):r.resource_type==='local'?t('local_res'):t('ext_res')}
 function fmtDate(s){if(!s)return '';var d=new Date(s+'T00:00:00');try{return new Intl.DateTimeFormat(lang,{year:'numeric',month:'short',day:'numeric'}).format(d)}catch(e){return s}}
+function L2(z,e){return isZh()?z:e}
+function isExpired(r){return !!(r.expires_at&&r.expires_at<new Date().toISOString().slice(0,10))}
 function withLang(href){if(!href||/^(https?:|mailto:|#|downloads\/)/.test(href))return href;var u=new URL(href,location.href);u.searchParams.set('lang',lang);return u.pathname.split('/').pop()+u.search+u.hash}
 document.documentElement.lang=lang;
 document.documentElement.dir=lang==='ar'?'rtl':'ltr';
@@ -159,10 +161,11 @@ if(grid){
    if(cat==='favorites'&&favs.indexOf(r.id)<0)return false;
    if(cat!=='all'&&cat!=='favorites'&&r.category!==cat)return false;
    if(activeTag&&r.tags.indexOf(activeTag)<0)return false;var fp=document.getElementById('fPrice'),fl=document.getElementById('fPlat'),ft=document.getElementById('fType');if(fp&&fp.value&&r.pricing!==fp.value)return false;if(fl&&fl.value&&r.platform!==fl.value)return false;if(ft&&ft.value&&r.resource_type!==ft.value)return false;var fg=document.getElementById('fGroup');if(fg&&fg.value){var pp=r.pricing||'',grp=/学生|教育/.test(pp)?'student':(pp==='完全免费'||pp==='开源')?'free':/免费/.test(pp)?'freemium':'paid';if(grp!==fg.value)return false}
-   if(q){var hay=(r.name+' '+(r.name_en||'')+' '+r.description+' '+(r.description_en||'')+' '+catTitle(r.category)+' '+r.category+' '+r.tags.join(' ')+' '+r.tags.map(enVal).join(' ')+' '+(r.audience||'')+' '+r.pricing).toLowerCase();if(!q.split(/\s+/).every(function(tok){return hay.indexOf(tok)>-1}))return false;}
+   if(q){var hay=(r.name+' '+(r.name_en||'')+' '+r.description+' '+(r.description_en||'')+' '+catTitle(r.category)+' '+r.category+' '+(r.subcategory||'')+' '+(r.region||'')+' '+r.tags.join(' ')+' '+r.tags.map(enVal).join(' ')+' '+(r.audience||'')+' '+r.pricing).toLowerCase();if(!q.split(/\s+/).every(function(tok){return hay.indexOf(tok)>-1}))return false;}
    return true;
   });
   var fs=document.getElementById('fSort');if(fs){if(fs.value==='new')list.sort(function(a,b){return b.updated_at.localeCompare(a.updated_at)});else if(fs.value==='name'||fs.value==='az')list.sort(function(a,b){return rName(a).localeCompare(rName(b))});else if(fs.value==='freefirst')list.sort(function(a,b){var fa=/^完全免费$|开源/.test(a.pricing)?0:/免费/.test(a.pricing)?1:2,fb=/^完全免费$|开源/.test(b.pricing)?0:/免费/.test(b.pricing)?1:2;return fa-fb||(b.featured?1:0)-(a.featured?1:0)});else list.sort(function(a,b){return (b.featured?1:0)-(a.featured?1:0)})}
+  list.sort(function(a,b){return (isExpired(a)?1:0)-(isExpired(b)?1:0)});
   try{var u=new URL(location.href);[['q',q],['tag',activeTag]].forEach(function(kv){if(kv[1])u.searchParams.set(kv[0],kv[1]);else u.searchParams.delete(kv[0])});['fPrice','fPlat','fType','fGroup','fSort'].forEach(function(id){var el=document.getElementById(id);if(el&&el.value&&el.value!=='rec')u.searchParams.set(id,el.value);else u.searchParams.delete(id)});history.replaceState(null,'',u.toString())}catch(e){}
   if(count)count.textContent=t('count').replace('{n}',list.length);
   if(empty)empty.hidden=list.length>0;
@@ -198,6 +201,8 @@ if(detail){
   '<div><dt>'+t('license')+'</dt><dd>'+esc(enVal(r.license))+'</dd></div>'+
   '<div><dt>'+t('lang_platform')+'</dt><dd>'+esc(enVal(r.language))+' / '+esc(r.platform)+'</dd></div>'+
   '<div><dt>'+t('cat_tags')+'</dt><dd>'+esc(catTitle(r.category))+' · '+r.tags.map(function(x){return esc(enVal(x))}).join(' · ')+'</dd></div>'+
+  '<div><dt>'+L2('子类 / 地区','Subcategory / Region')+'</dt><dd>'+esc(r.subcategory||'—')+' · '+esc(r.region||'—')+'</dd></div>'+
+  '<div><dt>'+L2('有效期 / 学生身份','Validity / Student')+'</dt><dd>'+(r.expires_at?esc(fmtDate(r.expires_at))+(isExpired(r)?' · '+L2('已过期','Expired'):''):L2('长期有效，以官网为准','Ongoing, per official site'))+' · '+(r.student_required?L2('需要学生/教育身份','Student/education status required'):L2('不要求学生身份','No student status required'))+'</dd></div>'+
   '<div><dt>'+t('verified')+'</dt><dd>'+esc(fmtDate(r.last_verified))+'</dd></div>'+
   '<div><dt>'+t('updated')+'</dt><dd>'+esc(fmtDate(r.updated_at))+'</dd></div>'+
   '<div><dt>'+t('res_id')+'</dt><dd>'+esc(r.id)+'</dd></div>'+

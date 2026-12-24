@@ -37,7 +37,11 @@
     "type": "webapp",
     "url": "https://chatgpt.com"
    }
-  ]
+  ],
+  "subcategory": "编程",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "claude",
@@ -77,7 +81,11 @@
     "type": "webapp",
     "url": "https://claude.ai"
    }
-  ]
+  ],
+  "subcategory": "编程",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "gemini",
@@ -117,7 +125,11 @@
     "type": "webapp",
     "url": "https://gemini.google.com"
    }
-  ]
+  ],
+  "subcategory": "搜索",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "deepseek",
@@ -157,7 +169,11 @@
     "type": "webapp",
     "url": "https://www.deepseek.com"
    }
-  ]
+  ],
+  "subcategory": "开源模型",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "perplexity",
@@ -197,7 +213,11 @@
     "type": "webapp",
     "url": "https://www.perplexity.ai"
    }
-  ]
+  ],
+  "subcategory": "搜索",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "grok",
@@ -235,7 +255,11 @@
     "type": "webapp",
     "url": "https://grok.com"
    }
-  ]
+  ],
+  "subcategory": "对话",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "notebooklm",
@@ -275,7 +299,11 @@
     "type": "webapp",
     "url": "https://notebooklm.google.com"
    }
-  ]
+  ],
+  "subcategory": "对话",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "cursor",
@@ -317,7 +345,11 @@
     "type": "download",
     "url": "https://cursor.com/download"
    }
-  ]
+  ],
+  "subcategory": "编程",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "windsurf",
@@ -355,7 +387,11 @@
     "type": "webapp",
     "url": "https://windsurf.com"
    }
-  ]
+  ],
+  "subcategory": "编程",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "hugging-face",
@@ -395,7 +431,11 @@
     "type": "webapp",
     "url": "https://huggingface.co"
    }
-  ]
+  ],
+  "subcategory": "开源模型",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "google-chrome",
@@ -431,7 +471,11 @@
     "type": "website",
     "url": "https://www.google.com/chrome/"
    }
-  ]
+  ],
+  "subcategory": "浏览器与扩展",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "microsoft-edge",
@@ -467,7 +511,11 @@
     "type": "website",
     "url": "https://www.microsoft.com/edge"
    }
-  ]
+  ],
+  "subcategory": "浏览器与扩展",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "firefox",
@@ -507,7 +555,11 @@
     "type": "website",
     "url": "https://www.mozilla.org/firefox/"
    }
-  ]
+  ],
+  "subcategory": "浏览器与扩展",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "chrome-web-store",
@@ -545,7 +597,11 @@
     "type": "website",
     "url": "https://chromewebstore.google.com"
    }
-  ]
+  ],
+  "subcategory": "浏览器与扩展",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "ublock-origin",
@@ -583,7 +639,11 @@
     "type": "website",
     "url": "https://github.com/gorhill/uBlock"
    }
-  ]
+  ],
+  "subcategory": "浏览器与扩展",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "bitwarden",
@@ -625,7 +685,11 @@
     "type": "download",
     "url": "https://bitwarden.com/download/"
    }
-  ]
+  ],
+  "subcategory": "浏览器与扩展",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "privacy-badger",
@@ -663,7 +727,11 @@
     "type": "website",
     "url": "https://privacybadger.org"
    }
-  ]
+  ],
+  "subcategory": "浏览器与扩展",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "figma",
@@ -703,7 +771,11 @@
     "type": "website",
     "url": "https://www.figma.com"
    }
-  ]
+  ],
+  "subcategory": "官方软件下载",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "notion",
@@ -741,7 +813,11 @@
     "type": "website",
     "url": "https://www.notion.com"
    }
-  ]
+  ],
+  "subcategory": "官方软件下载",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "obsidian",
@@ -785,7 +861,11 @@
     "type": "download",
     "url": "https://obsidian.md/download"
    }
-  ]
+  ],
+  "subcategory": "官方软件下载",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "vs-code",
@@ -829,7 +909,11 @@
     "type": "download",
     "url": "https://code.visualstudio.com/download"
    }
-  ]
+  ],
+  "subcategory": "官方软件下载",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "github-desktop",
@@ -867,7 +951,11 @@
     "type": "website",
     "url": "https://desktop.github.com"
    }
-  ]
+  ],
+  "subcategory": "官方软件下载",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "davinci-resolve",
@@ -907,7 +995,11 @@
     "type": "website",
     "url": "https://www.blackmagicdesign.com/products/davinciresolve"
    }
-  ]
+  ],
+  "subcategory": "官方软件下载",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "audacity",
@@ -949,7 +1041,11 @@
     "type": "download",
     "url": "https://www.audacityteam.org/download/"
    }
-  ]
+  ],
+  "subcategory": "官方软件下载",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "bbc",
@@ -987,7 +1083,11 @@
     "type": "website",
     "url": "https://www.bbc.com"
    }
-  ]
+  ],
+  "subcategory": "新闻媒体",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "reuters",
@@ -1025,7 +1125,11 @@
     "type": "website",
     "url": "https://www.reuters.com"
    }
-  ]
+  ],
+  "subcategory": "新闻媒体",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "associated-press",
@@ -1063,7 +1167,11 @@
     "type": "website",
     "url": "https://apnews.com"
    }
-  ]
+  ],
+  "subcategory": "新闻媒体",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "the-guardian",
@@ -1101,7 +1209,11 @@
     "type": "website",
     "url": "https://www.theguardian.com"
    }
-  ]
+  ],
+  "subcategory": "新闻媒体",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "financial-times",
@@ -1139,7 +1251,11 @@
     "type": "website",
     "url": "https://www.ft.com"
    }
-  ]
+  ],
+  "subcategory": "新闻媒体",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "the-new-york-times",
@@ -1177,7 +1293,11 @@
     "type": "website",
     "url": "https://www.nytimes.com"
    }
-  ]
+  ],
+  "subcategory": "新闻媒体",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "bloomberg",
@@ -1215,7 +1335,11 @@
     "type": "website",
     "url": "https://www.bloomberg.com"
    }
-  ]
+  ],
+  "subcategory": "新闻媒体",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "r32",
@@ -1253,7 +1377,11 @@
     "type": "website",
     "url": "https://www.news.cn"
    }
-  ]
+  ],
+  "subcategory": "新闻媒体",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "r33",
@@ -1291,7 +1419,11 @@
     "type": "website",
     "url": "https://news.cctv.com"
    }
-  ]
+  ],
+  "subcategory": "新闻媒体",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "r34",
@@ -1329,7 +1461,11 @@
     "type": "website",
     "url": "https://www.caixin.com"
    }
-  ]
+  ],
+  "subcategory": "新闻媒体",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "r35",
@@ -1367,7 +1503,11 @@
     "type": "website",
     "url": "https://www.thepaper.cn"
    }
-  ]
+  ],
+  "subcategory": "新闻媒体",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "r36",
@@ -1405,7 +1545,11 @@
     "type": "website",
     "url": "https://www.zaobao.com.sg"
    }
-  ]
+  ],
+  "subcategory": "新闻媒体",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "google-scholar",
@@ -1443,7 +1587,11 @@
     "type": "website",
     "url": "https://scholar.google.com"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "arxiv",
@@ -1483,7 +1631,11 @@
     "type": "website",
     "url": "https://arxiv.org"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "nature",
@@ -1521,7 +1673,11 @@
     "type": "website",
     "url": "https://www.nature.com"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "science",
@@ -1559,7 +1715,11 @@
     "type": "website",
     "url": "https://www.science.org"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "pubmed",
@@ -1599,7 +1759,11 @@
     "type": "website",
     "url": "https://pubmed.ncbi.nlm.nih.gov"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "semantic-scholar",
@@ -1639,7 +1803,11 @@
     "type": "website",
     "url": "https://www.semanticscholar.org"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "ieee-xplore",
@@ -1677,7 +1845,11 @@
     "type": "website",
     "url": "https://ieeexplore.ieee.org"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "acm-digital-library",
@@ -1715,7 +1887,11 @@
     "type": "website",
     "url": "https://dl.acm.org"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "springer-nature",
@@ -1753,7 +1929,11 @@
     "type": "website",
     "url": "https://link.springer.com"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "sciencedirect",
@@ -1791,7 +1971,11 @@
     "type": "website",
     "url": "https://www.sciencedirect.com"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "jstor",
@@ -1829,7 +2013,11 @@
     "type": "website",
     "url": "https://www.jstor.org"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "r48",
@@ -1867,7 +2055,11 @@
     "type": "website",
     "url": "https://www.cnki.net"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "r49",
@@ -1905,7 +2097,11 @@
     "type": "website",
     "url": "https://www.wanfangdata.com.cn"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "github",
@@ -1945,7 +2141,11 @@
     "type": "website",
     "url": "https://github.com"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "gitlab",
@@ -1983,7 +2183,11 @@
     "type": "website",
     "url": "https://gitlab.com"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "stack-overflow",
@@ -2021,7 +2225,11 @@
     "type": "website",
     "url": "https://stackoverflow.com"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "mdn-web-docs",
@@ -2061,7 +2269,11 @@
     "type": "website",
     "url": "https://developer.mozilla.org"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "w3schools",
@@ -2099,7 +2311,11 @@
     "type": "website",
     "url": "https://www.w3schools.com"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "vercel",
@@ -2137,7 +2353,11 @@
     "type": "website",
     "url": "https://vercel.com"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "cloudflare",
@@ -2177,7 +2397,11 @@
     "type": "website",
     "url": "https://www.cloudflare.com"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "docker",
@@ -2215,7 +2439,11 @@
     "type": "website",
     "url": "https://www.docker.com"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "npm",
@@ -2253,7 +2481,11 @@
     "type": "website",
     "url": "https://www.npmjs.com"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "pypi",
@@ -2291,7 +2523,11 @@
     "type": "website",
     "url": "https://pypi.org"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "coursera",
@@ -2329,7 +2565,11 @@
     "type": "catalog",
     "url": "https://www.coursera.org"
    }
-  ]
+  ],
+  "subcategory": "公开课",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "edx",
@@ -2367,7 +2607,11 @@
     "type": "catalog",
     "url": "https://www.edx.org"
    }
-  ]
+  ],
+  "subcategory": "公开课",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "mit-opencourseware",
@@ -2405,7 +2649,11 @@
     "type": "catalog",
     "url": "https://ocw.mit.edu"
    }
-  ]
+  ],
+  "subcategory": "公开课",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "khan-academy",
@@ -2443,7 +2691,11 @@
     "type": "catalog",
     "url": "https://www.khanacademy.org"
    }
-  ]
+  ],
+  "subcategory": "公开课",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "freecodecamp",
@@ -2483,7 +2735,11 @@
     "type": "catalog",
     "url": "https://www.freecodecamp.org"
    }
-  ]
+  ],
+  "subcategory": "编程课程",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "mooc",
@@ -2521,7 +2777,11 @@
     "type": "catalog",
     "url": "https://www.icourse163.org"
    }
-  ]
+  ],
+  "subcategory": "公开课",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "r66",
@@ -2559,7 +2819,11 @@
     "type": "catalog",
     "url": "https://www.smartedu.cn"
    }
-  ]
+  ],
+  "subcategory": "公开课",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "deepl",
@@ -2595,7 +2859,11 @@
     "type": "webapp",
     "url": "https://www.deepl.com/translator"
    }
-  ]
+  ],
+  "subcategory": "在线服务",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "google",
@@ -2631,7 +2899,11 @@
     "type": "webapp",
     "url": "https://translate.google.com"
    }
-  ]
+  ],
+  "subcategory": "在线服务",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tinypng",
@@ -2669,7 +2941,11 @@
     "type": "webapp",
     "url": "https://tinypng.com"
    }
-  ]
+  ],
+  "subcategory": "在线服务",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "squoosh",
@@ -2709,7 +2985,11 @@
     "type": "webapp",
     "url": "https://squoosh.app"
    }
-  ]
+  ],
+  "subcategory": "在线服务",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "ilovepdf",
@@ -2747,7 +3027,11 @@
     "type": "webapp",
     "url": "https://www.ilovepdf.com"
    }
-  ]
+  ],
+  "subcategory": "在线服务",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "time-is",
@@ -2785,7 +3069,11 @@
     "type": "webapp",
     "url": "https://time.is"
    }
-  ]
+  ],
+  "subcategory": "在线服务",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "wolframalpha",
@@ -2823,7 +3111,11 @@
     "type": "webapp",
     "url": "https://www.wolframalpha.com"
    }
-  ]
+  ],
+  "subcategory": "在线服务",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "coolors",
@@ -2861,7 +3153,11 @@
     "type": "webapp",
     "url": "https://coolors.co"
    }
-  ]
+  ],
+  "subcategory": "在线服务",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "harvard-online",
@@ -2899,7 +3195,11 @@
     "type": "catalog",
     "url": "https://online-learning.harvard.edu"
    }
-  ]
+  ],
+  "subcategory": "公开课",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "stanford-online",
@@ -2937,7 +3237,11 @@
     "type": "catalog",
     "url": "https://online.stanford.edu"
    }
-  ]
+  ],
+  "subcategory": "公开课",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "yale-open-courses",
@@ -2977,7 +3281,11 @@
     "type": "catalog",
     "url": "https://oyc.yale.edu"
    }
-  ]
+  ],
+  "subcategory": "公开课",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "openlearn",
@@ -3015,7 +3323,11 @@
     "type": "catalog",
     "url": "https://www.open.edu/openlearn"
    }
-  ]
+  ],
+  "subcategory": "公开课",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "google-career-certificates",
@@ -3053,7 +3365,11 @@
     "type": "catalog",
     "url": "https://grow.google/certificates"
    }
-  ]
+  ],
+  "subcategory": "证书项目",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "microsoft-learn",
@@ -3091,7 +3407,11 @@
     "type": "catalog",
     "url": "https://learn.microsoft.com/training"
    }
-  ]
+  ],
+  "subcategory": "证书项目",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "aws-skill-builder",
@@ -3127,7 +3447,11 @@
     "type": "catalog",
     "url": "https://skillbuilder.aws"
    }
-  ]
+  ],
+  "subcategory": "证书项目",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "cisco-networking-academy",
@@ -3165,7 +3489,11 @@
     "type": "catalog",
     "url": "https://www.netacad.com"
    }
-  ]
+  ],
+  "subcategory": "证书项目",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "ibm-skillsbuild",
@@ -3203,7 +3531,11 @@
     "type": "catalog",
     "url": "https://skillsbuild.org"
    }
-  ]
+  ],
+  "subcategory": "证书项目",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "hubspot-academy",
@@ -3239,7 +3571,11 @@
     "type": "catalog",
     "url": "https://academy.hubspot.com"
    }
-  ]
+  ],
+  "subcategory": "证书项目",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "github-student-developer-pack",
@@ -3277,7 +3613,11 @@
     "type": "apply",
     "url": "https://education.github.com/pack"
    }
-  ]
+  ],
+  "subcategory": "学生福利",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": true
  },
  {
   "id": "jetbrains",
@@ -3315,7 +3655,11 @@
     "type": "apply",
     "url": "https://www.jetbrains.com/community/education"
    }
-  ]
+  ],
+  "subcategory": "学生福利",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": true
  },
  {
   "id": "microsoft",
@@ -3353,7 +3697,11 @@
     "type": "apply",
     "url": "https://www.microsoft.com/education"
    }
-  ]
+  ],
+  "subcategory": "学生福利",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": true
  },
  {
   "id": "autodesk",
@@ -3391,7 +3739,11 @@
     "type": "apply",
     "url": "https://www.autodesk.com/education"
    }
-  ]
+  ],
+  "subcategory": "学生福利",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": true
  },
  {
   "id": "model-context-protocol",
@@ -3431,7 +3783,11 @@
     "type": "webapp",
     "url": "https://modelcontextprotocol.io"
    }
-  ]
+  ],
+  "subcategory": "开源模型",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "ollama",
@@ -3473,7 +3829,11 @@
     "type": "download",
     "url": "https://ollama.com/download"
    }
-  ]
+  ],
+  "subcategory": "开源模型",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "libreoffice",
@@ -3511,7 +3871,11 @@
     "type": "website",
     "url": "https://www.libreoffice.org"
    }
-  ]
+  ],
+  "subcategory": "官方软件下载",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "blender",
@@ -3553,7 +3917,11 @@
     "type": "download",
     "url": "https://www.blender.org/download/"
    }
-  ]
+  ],
+  "subcategory": "官方软件下载",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "obs-studio",
@@ -3595,7 +3963,11 @@
     "type": "download",
     "url": "https://obsproject.com/download"
    }
-  ]
+  ],
+  "subcategory": "官方软件下载",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-json",
@@ -3633,7 +4005,11 @@
     "type": "local",
     "url": "tools.html#json"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-markdown",
@@ -3671,7 +4047,11 @@
     "type": "local",
     "url": "tools.html#markdown"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-html",
@@ -3709,7 +4089,11 @@
     "type": "local",
     "url": "tools.html#html"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-gradient",
@@ -3747,7 +4131,11 @@
     "type": "local",
     "url": "tools.html#gradient"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-image",
@@ -3785,7 +4173,11 @@
     "type": "local",
     "url": "tools.html#image"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-password",
@@ -3823,7 +4215,11 @@
     "type": "local",
     "url": "tools.html#password"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-timestamp",
@@ -3861,7 +4257,11 @@
     "type": "local",
     "url": "tools.html#timestamp"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-unit",
@@ -3899,7 +4299,11 @@
     "type": "local",
     "url": "tools.html#unit"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-base",
@@ -3937,7 +4341,11 @@
     "type": "local",
     "url": "tools.html#base"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-diff",
@@ -3975,7 +4383,11 @@
     "type": "local",
     "url": "tools.html#diff"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-count",
@@ -4013,7 +4425,11 @@
     "type": "local",
     "url": "tools.html#count"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-regex",
@@ -4051,7 +4467,11 @@
     "type": "local",
     "url": "tools.html#regex"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-base64",
@@ -4089,7 +4509,11 @@
     "type": "local",
     "url": "tools.html#base64"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-url",
@@ -4127,7 +4551,11 @@
     "type": "local",
     "url": "tools.html#url"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-color",
@@ -4165,7 +4593,11 @@
     "type": "local",
     "url": "tools.html#color"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-calc",
@@ -4203,7 +4635,11 @@
     "type": "local",
     "url": "tools.html#calc"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "resource-index-csv",
@@ -4241,7 +4677,11 @@
     "type": "download",
     "url": "downloads/pikerty-resource-index.csv"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "figma-education",
@@ -4279,7 +4719,11 @@
     "type": "apply",
     "url": "https://www.figma.com/education"
    }
-  ]
+  ],
+  "subcategory": "学生福利",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": true
  },
  {
   "id": "cloudflare-free",
@@ -4317,7 +4761,11 @@
     "type": "apply",
     "url": "https://www.cloudflare.com/plans/free"
    }
-  ]
+  ],
+  "subcategory": "学生福利",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-hash",
@@ -4355,7 +4803,11 @@
     "type": "local",
     "url": "tools.html#hash"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "elevenlabs",
@@ -4395,7 +4847,11 @@
     "type": "webapp",
     "url": "https://elevenlabs.io"
    }
-  ]
+  ],
+  "subcategory": "语音",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "runway",
@@ -4435,7 +4891,11 @@
     "type": "webapp",
     "url": "https://runwayml.com"
    }
-  ]
+  ],
+  "subcategory": "视频",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "suno",
@@ -4473,7 +4933,11 @@
     "type": "webapp",
     "url": "https://suno.com"
    }
-  ]
+  ],
+  "subcategory": "语音",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "leonardo",
@@ -4513,7 +4977,11 @@
     "type": "webapp",
     "url": "https://leonardo.ai"
    }
-  ]
+  ],
+  "subcategory": "图像",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "mistral",
@@ -4551,7 +5019,11 @@
     "type": "webapp",
     "url": "https://mistral.ai"
    }
-  ]
+  ],
+  "subcategory": "开源模型",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "kimi",
@@ -4589,7 +5061,11 @@
     "type": "webapp",
     "url": "https://www.kimi.com"
    }
-  ]
+  ],
+  "subcategory": "对话",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "cs50",
@@ -4629,7 +5105,11 @@
     "type": "webapp",
     "url": "https://cs50.harvard.edu"
    }
-  ]
+  ],
+  "subcategory": "编程课程",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "duolingo",
@@ -4667,7 +5147,11 @@
     "type": "webapp",
     "url": "https://www.duolingo.com"
    }
-  ]
+  ],
+  "subcategory": "语言",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "openstax",
@@ -4705,7 +5189,11 @@
     "type": "webapp",
     "url": "https://openstax.org"
    }
-  ]
+  ],
+  "subcategory": "免费教材",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "gutenberg",
@@ -4743,7 +5231,11 @@
     "type": "webapp",
     "url": "https://www.gutenberg.org"
    }
-  ]
+  ],
+  "subcategory": "免费教材",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "3blue1brown",
@@ -4781,7 +5273,11 @@
     "type": "webapp",
     "url": "https://www.3blue1brown.com"
    }
-  ]
+  ],
+  "subcategory": "公开课",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "databricks-academy",
@@ -4821,7 +5317,11 @@
     "type": "webapp",
     "url": "https://www.databricks.com/learn/training"
    }
-  ]
+  ],
+  "subcategory": "证书项目",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "trailhead",
@@ -4859,7 +5359,11 @@
     "type": "webapp",
     "url": "https://trailhead.salesforce.com"
    }
-  ]
+  ],
+  "subcategory": "证书项目",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "oracle-university",
@@ -4899,7 +5403,11 @@
     "type": "webapp",
     "url": "https://education.oracle.com"
    }
-  ]
+  ],
+  "subcategory": "证书项目",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "google-digital-garage",
@@ -4937,7 +5445,11 @@
     "type": "webapp",
     "url": "https://grow.google/"
    }
-  ]
+  ],
+  "subcategory": "证书项目",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "notion-education",
@@ -4975,7 +5487,11 @@
     "type": "webapp",
     "url": "https://www.notion.com/product/notion-for-education"
    }
-  ]
+  ],
+  "subcategory": "学生福利",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": true
  },
  {
   "id": "canva-education",
@@ -5013,7 +5529,11 @@
     "type": "webapp",
     "url": "https://www.canva.com/education/"
    }
-  ]
+  ],
+  "subcategory": "学生福利",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": true
  },
  {
   "id": "azure-students",
@@ -5051,7 +5571,11 @@
     "type": "webapp",
     "url": "https://azure.microsoft.com/free/students"
    }
-  ]
+  ],
+  "subcategory": "学生福利",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": true
  },
  {
   "id": "adobe-students",
@@ -5089,7 +5613,11 @@
     "type": "webapp",
     "url": "https://www.adobe.com/creativecloud/buy/students.html"
    }
-  ]
+  ],
+  "subcategory": "学生福利",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": true
  },
  {
   "id": "codepen",
@@ -5127,7 +5655,11 @@
     "type": "webapp",
     "url": "https://codepen.io"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "replit",
@@ -5165,7 +5697,11 @@
     "type": "webapp",
     "url": "https://replit.com"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "supabase",
@@ -5205,7 +5741,11 @@
     "type": "webapp",
     "url": "https://supabase.com"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "shadcn",
@@ -5245,7 +5785,11 @@
     "type": "webapp",
     "url": "https://ui.shadcn.com"
    }
-  ]
+  ],
+  "subcategory": "开发者工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "zotero",
@@ -5283,7 +5827,11 @@
     "type": "webapp",
     "url": "https://www.zotero.org"
    }
-  ]
+  ],
+  "subcategory": "文献管理",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "kaggle-datasets",
@@ -5321,7 +5869,11 @@
     "type": "webapp",
     "url": "https://www.kaggle.com/datasets"
    }
-  ]
+  ],
+  "subcategory": "数据集",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "core",
@@ -5359,7 +5911,11 @@
     "type": "webapp",
     "url": "https://core.ac.uk"
    }
-  ]
+  ],
+  "subcategory": "论文",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "photopea",
@@ -5397,7 +5953,11 @@
     "type": "webapp",
     "url": "https://www.photopea.com"
    }
-  ]
+  ],
+  "subcategory": "在线服务",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "excalidraw",
@@ -5437,7 +5997,11 @@
     "type": "webapp",
     "url": "https://excalidraw.com"
    }
-  ]
+  ],
+  "subcategory": "在线服务",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-qr",
@@ -5475,7 +6039,11 @@
     "type": "local",
     "url": "tools.html#qr"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-pwgen",
@@ -5513,7 +6081,11 @@
     "type": "local",
     "url": "tools.html#pwgen"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  },
  {
   "id": "tool-case",
@@ -5551,6 +6123,1274 @@
     "type": "local",
     "url": "tools.html#case"
    }
-  ]
+  ],
+  "subcategory": "在线工具",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "12306",
+  "name": "中国铁路 12306",
+  "description": "官方火车票预订、改签与退票入口，无服务费。",
+  "category": "life",
+  "tags": [
+   "火车票",
+   "出行",
+   "官方"
+  ],
+  "official_url": "https://www.12306.cn",
+  "icon": "中",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Official train ticket booking, change and refund.",
+  "name_en": "China Railway 12306",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "火车票",
+   "出行",
+   "官方"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.12306.cn"
+   }
+  ],
+  "subcategory": "出行",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "gjzwfw",
+  "name": "国家政务服务平台",
+  "description": "国务院官方政务服务总入口，社保、公积金、证件等一网通办。",
+  "category": "life",
+  "tags": [
+   "政务",
+   "社保",
+   "公积金"
+  ],
+  "official_url": "https://gjzwfw.www.gov.cn",
+  "icon": "国",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Official national government services portal.",
+  "name_en": "National Government Service Platform",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "政务",
+   "社保",
+   "公积金"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://gjzwfw.www.gov.cn"
+   }
+  ],
+  "subcategory": "优惠活动",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "nhsa",
+  "name": "国家医保服务平台",
+  "description": "医保参保、异地就医备案、医保码等官方服务。",
+  "category": "life",
+  "tags": [
+   "医保",
+   "官方"
+  ],
+  "official_url": "https://fuwu.nhsa.gov.cn",
+  "icon": "国",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Official medical insurance services.",
+  "name_en": "National Healthcare Security Platform",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "医保",
+   "官方"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://fuwu.nhsa.gov.cn"
+   }
+  ],
+  "subcategory": "优惠活动",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "12315",
+  "name": "全国 12315 平台",
+  "description": "市场监管总局官方消费投诉举报入口，网购维权先走这里。",
+  "category": "life",
+  "tags": [
+   "消费维权",
+   "投诉",
+   "官方"
+  ],
+  "official_url": "https://www.12315.cn",
+  "icon": "全",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Official consumer complaint platform.",
+  "name_en": "National 12315 Platform",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "消费维权",
+   "投诉",
+   "官方"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.12315.cn"
+   }
+  ],
+  "subcategory": "购物",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "weather-cn",
+  "name": "中国天气网",
+  "description": "中国气象局官方天气预报与预警信息。",
+  "category": "life",
+  "tags": [
+   "天气",
+   "预警"
+  ],
+  "official_url": "https://www.weather.com.cn",
+  "icon": "中",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Official weather forecasts and warnings.",
+  "name_en": "China Weather",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "天气",
+   "预警"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.weather.com.cn"
+   }
+  ],
+  "subcategory": "出行",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "nlc",
+  "name": "国家图书馆",
+  "description": "馆藏检索、数字资源与古籍在线阅读官方入口。",
+  "category": "humanities",
+  "tags": [
+   "图书馆",
+   "古籍",
+   "数字资源"
+  ],
+  "official_url": "https://www.nlc.cn",
+  "icon": "国",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Catalog search, digital resources and rare books online.",
+  "name_en": "National Library of China",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "图书馆",
+   "古籍",
+   "数字资源"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.nlc.cn"
+   }
+  ],
+  "subcategory": "图书馆",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "dpm",
+  "name": "故宫博物院",
+  "description": "故宫官方门票预约、数字文物库与展览信息。",
+  "category": "humanities",
+  "tags": [
+   "博物馆",
+   "文物",
+   "预约"
+  ],
+  "official_url": "https://www.dpm.org.cn",
+  "icon": "故",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Tickets, digital collection and exhibitions.",
+  "name_en": "The Palace Museum",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "博物馆",
+   "文物",
+   "预约"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.dpm.org.cn"
+   }
+  ],
+  "subcategory": "博物馆",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "chnmuseum",
+  "name": "中国国家博物馆",
+  "description": "国博官方预约、展览与馆藏信息。",
+  "category": "humanities",
+  "tags": [
+   "博物馆",
+   "展览",
+   "预约"
+  ],
+  "official_url": "https://www.chnmuseum.cn",
+  "icon": "中",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Reservations, exhibitions and collection.",
+  "name_en": "National Museum of China",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "博物馆",
+   "展览",
+   "预约"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.chnmuseum.cn"
+   }
+  ],
+  "subcategory": "博物馆",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "british-museum",
+  "name": "大英博物馆",
+  "description": "大英博物馆官方馆藏在线检索与参观信息，免费参观。",
+  "category": "humanities",
+  "tags": [
+   "博物馆",
+   "馆藏"
+  ],
+  "official_url": "https://www.britishmuseum.org",
+  "icon": "大",
+  "language": "英文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Collection online and visit info; free entry.",
+  "name_en": "The British Museum",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "博物馆",
+   "馆藏"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.britishmuseum.org"
+   }
+  ],
+  "subcategory": "博物馆",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "metmuseum",
+  "name": "大都会艺术博物馆",
+  "description": "大都会艺术博物馆官方开放获取馆藏图片与参观信息。",
+  "category": "humanities",
+  "tags": [
+   "艺术",
+   "馆藏",
+   "开放获取"
+  ],
+  "official_url": "https://www.metmuseum.org",
+  "icon": "大",
+  "language": "英文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Open Access collection images and visit info.",
+  "name_en": "The Met",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "艺术",
+   "馆藏",
+   "开放获取"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.metmuseum.org"
+   }
+  ],
+  "subcategory": "艺术",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "louvre",
+  "name": "卢浮宫博物馆",
+  "description": "卢浮宫官方门票、馆藏与参观信息。",
+  "category": "humanities",
+  "tags": [
+   "博物馆",
+   "艺术"
+  ],
+  "official_url": "https://www.louvre.fr",
+  "icon": "卢",
+  "language": "多语言",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Tickets, collection and visit info.",
+  "name_en": "Louvre Museum",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "博物馆",
+   "艺术"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.louvre.fr"
+   }
+  ],
+  "subcategory": "博物馆",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "archive-org",
+  "name": "Internet Archive",
+  "description": "非营利数字图书馆，免费借阅电子书、音视频与网页存档。",
+  "category": "humanities",
+  "tags": [
+   "图书馆",
+   "电子书",
+   "存档"
+  ],
+  "official_url": "https://archive.org",
+  "icon": "I",
+  "language": "多语言",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Nonprofit digital library of free books, media and web archives.",
+  "name_en": "Internet Archive",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "图书馆",
+   "电子书",
+   "存档"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://archive.org"
+   }
+  ],
+  "subcategory": "图书馆",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "wikisource",
+  "name": "维基文库",
+  "description": "自由的公共领域文献图书馆，古籍与经典原文免费阅读。",
+  "category": "humanities",
+  "tags": [
+   "文学",
+   "古籍",
+   "原文"
+  ],
+  "official_url": "https://zh.wikisource.org",
+  "icon": "维",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Free library of public-domain texts.",
+  "name_en": "Wikisource",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "文学",
+   "古籍",
+   "原文"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://zh.wikisource.org"
+   }
+  ],
+  "subcategory": "文学",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "pbc",
+  "name": "中国人民银行",
+  "description": "央行官方货币政策、利率与金融统计数据。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。",
+  "category": "finance",
+  "tags": [
+   "央行",
+   "利率",
+   "统计"
+  ],
+  "official_url": "https://www.pbc.gov.cn",
+  "icon": "中",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Central bank policy, rates and statistics. Not investment advice.",
+  "name_en": "People’s Bank of China",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "央行",
+   "利率",
+   "统计"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.pbc.gov.cn"
+   }
+  ],
+  "subcategory": "官方数据",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "stats-gov",
+  "name": "国家统计局",
+  "description": "GDP、CPI、就业等官方统计数据与发布。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。",
+  "category": "finance",
+  "tags": [
+   "统计",
+   "GDP",
+   "CPI"
+  ],
+  "official_url": "https://www.stats.gov.cn",
+  "icon": "国",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Official statistics: GDP, CPI, employment. Not investment advice.",
+  "name_en": "National Bureau of Statistics",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "统计",
+   "GDP",
+   "CPI"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.stats.gov.cn"
+   }
+  ],
+  "subcategory": "官方数据",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "csrc",
+  "name": "中国证监会",
+  "description": "证券期货监管官方信息与投资者保护。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。",
+  "category": "finance",
+  "tags": [
+   "监管",
+   "投保"
+  ],
+  "official_url": "https://www.csrc.gov.cn",
+  "icon": "中",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Securities regulation and investor protection. Not investment advice.",
+  "name_en": "China Securities Regulatory Commission",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "监管",
+   "投保"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.csrc.gov.cn"
+   }
+  ],
+  "subcategory": "理财知识",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "nfra",
+  "name": "国家金融监督管理总局",
+  "description": "银行保险监管官方信息与消费者权益保护。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。",
+  "category": "finance",
+  "tags": [
+   "银行",
+   "保险",
+   "监管"
+  ],
+  "official_url": "https://www.nfra.gov.cn",
+  "icon": "国",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Banking and insurance regulation. Not investment advice.",
+  "name_en": "National Financial Regulatory Administration",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "银行",
+   "保险",
+   "监管"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.nfra.gov.cn"
+   }
+  ],
+  "subcategory": "理财知识",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "sse",
+  "name": "上海证券交易所",
+  "description": "上交所官方行情、公告与投资者教育。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。",
+  "category": "finance",
+  "tags": [
+   "交易所",
+   "公告",
+   "投教"
+  ],
+  "official_url": "https://www.sse.com.cn",
+  "icon": "上",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Market data, announcements and investor education. Not investment advice.",
+  "name_en": "Shanghai Stock Exchange",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "交易所",
+   "公告",
+   "投教"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.sse.com.cn"
+   }
+  ],
+  "subcategory": "官方数据",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "szse",
+  "name": "深圳证券交易所",
+  "description": "深交所官方行情、公告与投资者教育。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。",
+  "category": "finance",
+  "tags": [
+   "交易所",
+   "公告",
+   "投教"
+  ],
+  "official_url": "https://www.szse.cn",
+  "icon": "深",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Market data, announcements and investor education. Not investment advice.",
+  "name_en": "Shenzhen Stock Exchange",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "交易所",
+   "公告",
+   "投教"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.szse.cn"
+   }
+  ],
+  "subcategory": "官方数据",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "investor-org",
+  "name": "中国投资者网",
+  "description": "证监会投资者保护官方投教平台，防诈骗与维权指引。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。",
+  "category": "finance",
+  "tags": [
+   "投教",
+   "防诈骗",
+   "维权"
+  ],
+  "official_url": "https://www.investor.org.cn",
+  "icon": "中",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Official investor education and anti-fraud guidance. Not investment advice.",
+  "name_en": "China Investor Network",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "投教",
+   "防诈骗",
+   "维权"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.investor.org.cn"
+   }
+  ],
+  "subcategory": "理财知识",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "fred",
+  "name": "FRED 经济数据",
+  "description": "圣路易斯联储免费经济数据库，全球宏观指标。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。",
+  "category": "finance",
+  "tags": [
+   "经济数据",
+   "宏观"
+  ],
+  "official_url": "https://fred.stlouisfed.org",
+  "icon": "F",
+  "language": "英文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Free economic database from the St. Louis Fed. Not investment advice.",
+  "name_en": "FRED Economic Data",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "经济数据",
+   "宏观"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://fred.stlouisfed.org"
+   }
+  ],
+  "subcategory": "官方数据",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "cs-mfa",
+  "name": "中国领事服务网",
+  "description": "外交部官方领事保护、护照签证与海外安全提醒。",
+  "category": "abroad",
+  "tags": [
+   "领事",
+   "护照",
+   "安全提醒"
+  ],
+  "official_url": "https://cs.mfa.gov.cn",
+  "icon": "中",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Consular protection, passport and travel safety.",
+  "name_en": "Chinese Consular Service",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "领事",
+   "护照",
+   "安全提醒"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://cs.mfa.gov.cn"
+   }
+  ],
+  "subcategory": "领事服务",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "nia",
+  "name": "国家移民管理局",
+  "description": "护照、往来港澳台证件与出入境官方办理入口。",
+  "category": "abroad",
+  "tags": [
+   "护照",
+   "出入境",
+   "官方"
+  ],
+  "official_url": "https://www.nia.gov.cn",
+  "icon": "国",
+  "language": "中文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Passports and entry-exit documents.",
+  "name_en": "National Immigration Administration",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "护照",
+   "出入境",
+   "官方"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.nia.gov.cn"
+   }
+  ],
+  "subcategory": "出入境证件",
+  "region": "中国",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "us-visa",
+  "name": "美国签证官方信息",
+  "description": "美国国务院官方签证类型、申请流程与费用说明。",
+  "category": "abroad",
+  "tags": [
+   "美国",
+   "签证",
+   "官方"
+  ],
+  "official_url": "https://travel.state.gov",
+  "icon": "美",
+  "language": "英文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Official U.S. visa types, process and fees.",
+  "name_en": "U.S. Visas (State Dept.)",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "美国",
+   "签证",
+   "官方"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://travel.state.gov"
+   }
+  ],
+  "subcategory": "签证",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "uk-visa",
+  "name": "英国签证与移民",
+  "description": "英国政府官方签证、移民与入籍入口。",
+  "category": "abroad",
+  "tags": [
+   "英国",
+   "签证",
+   "官方"
+  ],
+  "official_url": "https://www.gov.uk/browse/visas-immigration",
+  "icon": "英",
+  "language": "英文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Official UK visas and immigration.",
+  "name_en": "UK Visas and Immigration",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "英国",
+   "签证",
+   "官方"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.gov.uk/browse/visas-immigration"
+   }
+  ],
+  "subcategory": "签证",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "canada-ircc",
+  "name": "加拿大移民与签证",
+  "description": "加拿大政府官方移民、签证与公民服务入口。",
+  "category": "abroad",
+  "tags": [
+   "加拿大",
+   "移民",
+   "签证"
+  ],
+  "official_url": "https://www.canada.ca/en/immigration-refugees-citizenship.html",
+  "icon": "加",
+  "language": "英文/法文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Official Canada immigration and visas.",
+  "name_en": "Canada Immigration (IRCC)",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "加拿大",
+   "移民",
+   "签证"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship.html"
+   }
+  ],
+  "subcategory": "签证",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "au-immi",
+  "name": "澳大利亚签证与移民",
+  "description": "澳大利亚内政部官方签证与移民入口。",
+  "category": "abroad",
+  "tags": [
+   "澳大利亚",
+   "签证",
+   "移民"
+  ],
+  "official_url": "https://immi.homeaffairs.gov.au",
+  "icon": "澳",
+  "language": "英文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Official Australia visas and immigration.",
+  "name_en": "Australia Immigration",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "澳大利亚",
+   "签证",
+   "移民"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://immi.homeaffairs.gov.au"
+   }
+  ],
+  "subcategory": "签证",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "jp-visa",
+  "name": "日本签证官方信息",
+  "description": "日本外务省官方签证类型与申请说明。",
+  "category": "abroad",
+  "tags": [
+   "日本",
+   "签证",
+   "官方"
+  ],
+  "official_url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+  "icon": "日",
+  "language": "英文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Official Japan visa information.",
+  "name_en": "Japan Visas (MOFA)",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "日本",
+   "签证",
+   "官方"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.mofa.go.jp/j_info/visit/visa/index.html"
+   }
+  ],
+  "subcategory": "签证",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
+ },
+ {
+  "id": "sg-ica",
+  "name": "新加坡移民与关卡局",
+  "description": "新加坡官方签证、入境与证件服务入口。",
+  "category": "abroad",
+  "tags": [
+   "新加坡",
+   "签证",
+   "入境"
+  ],
+  "official_url": "https://www.ica.gov.sg",
+  "icon": "新",
+  "language": "英文",
+  "pricing": "完全免费",
+  "platform": "Web",
+  "last_verified": "2026-12-25",
+  "featured": false,
+  "resource_type": "external",
+  "local_file": "",
+  "license": "以官方网站条款为准",
+  "eligibility": "所有访客；以官网为准",
+  "updated_at": "2026-12-25",
+  "description_en": "Official Singapore visas and entry services.",
+  "name_en": "Singapore ICA",
+  "audience": "所有访客",
+  "audience_en": "Everyone",
+  "how_to_start": "打开官网按指引办理；条件与费用以官网为准。",
+  "how_to_start_en": "Open the official site; conditions and fees per official site.",
+  "highlights": [
+   "新加坡",
+   "签证",
+   "入境"
+  ],
+  "access": [
+   {
+    "type": "webapp",
+    "url": "https://www.ica.gov.sg"
+   }
+  ],
+  "subcategory": "签证",
+  "region": "全球",
+  "expires_at": null,
+  "student_required": false
  }
 ]

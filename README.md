@@ -13,6 +13,7 @@ PIKERTY 公益数字资源库：面向所有互联网用户开放的公益型数
 ## 内容体系
 
 - AI 与人工智能、全球大学与公开课程、证书与职业技能、福利中心
+- 生活（出行/政务/医保/消费维权）、人文（图书馆/博物馆/文学/艺术）、金融（官方数据与投教，不荐股）、出国（各国签证与领事官方入口）
 - 软件与数字工具、浏览器与扩展、在线实用工具、外部实用服务
 - 科研与学术、全球新闻与媒体、开发者与开源资源
 - 每项资源有独立详情页（`resource.html?id=...`），含来源、授权、费用、资格与核实日期
@@ -23,7 +24,7 @@ PIKERTY 公益数字资源库：面向所有互联网用户开放的公益型数
 
 ## 数据与维护
 
-- 资源数据：`data/resources.json`（前端读取 `data/resources.js`），字段含 id、name、description、category、tags、resource_type、official_url、local_file、license、pricing、eligibility、language、last_verified、updated_at
+- 资源数据：`data/resources.json`（前端读取 `data/resources.js`），字段含 id、name、description、category、subcategory、region、expires_at、student_required、tags、resource_type、official_url、local_file、license、pricing、eligibility、language、last_verified、updated_at
 - 只收录真实可验证的官方入口；不虚构免费额度、证书或福利；资格与地区限制以官网为准
 - 不托管未经授权的软件、论文或受版权保护内容；外部资源只提供官方链接
 - 资源建议请通过 GitHub Issues 提交，可先下载提交模板
@@ -53,3 +54,4 @@ GitHub Pages 静态部署，纯 HTML + CSS + JavaScript，无付费 API、无后
 - v11.0（2026-12-24）：设计变量体系、正文行高 1.7、统一按压反馈、WCAG AA 对比度、触感反馈（震动+pulse 视觉替代）、safe-area；分支 PR #2 合并上线。
 - v12.0（2026-12-24）：字体排版清晰化——正文 17px/行高 1.9、Hero 与区块/卡片间距整体放宽、辅助文字对比度提高。
 - v13.0 阶段1（2026-12-25）：pricing 写法 15 种统一为 7 种（细节保留在资格说明）、123 条外链全量检测并修复 1 条真死链、PNG 分享封面已备好待手动上传（推送工具不支持二进制）、Lighthouse 本地基线性能 89/无障碍 100/SEO 100。
+- v14.0 阶段2（2026-12-25）：173 项资源补齐子类/地区/有效期/学生身份字段，新建生活/人文/金融/出国四大类与页面（首批 29 项官方资源，金融附风险提示），修复首页分类表未定义 bug，详情页展示新字段、过期自动沉底。
