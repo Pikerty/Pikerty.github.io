@@ -139,18 +139,21 @@ if(grid){
  var fbar=document.createElement('div');fbar.className='filterbar';
  function opts(vals,all){return '<option value="">'+all+'</option>'+vals.map(function(v){return '<option>'+esc(v)+'</option>'}).join('')}
  var prices=[],plats=[];R.forEach(function(r){if(prices.indexOf(r.pricing)<0)prices.push(r.pricing);if(plats.indexOf(r.platform)<0)plats.push(r.platform)});
- fbar.innerHTML='<select id="fPrice" aria-label="Pricing">'+opts(prices,isZh()?'全部费用':'All pricing')+'</select><select id="fPlat" aria-label="Platform">'+opts(plats,isZh()?'全部平台':'All platforms')+'</select><select id="fType" aria-label="Type"><option value="">'+(isZh()?'全部类型':'All types')+'</option><option value="external">'+(isZh()?'外部资源':'External')+'</option><option value="tool">'+(isZh()?'站内工具':'Local tool')+'</option><option value="local">'+(isZh()?'站内下载':'Download')+'</option></select><select id="fSort" aria-label="Sort"><option value="rec">'+(isZh()?'推荐':'Recommended')+'</option><option value="new">'+(isZh()?'最近更新':'Recently updated')+'</option><option value="name">'+(isZh()?'名称':'Name')+'</option></select>';
+ fbar.innerHTML='<select id="fPrice" aria-label="Pricing">'+opts(prices,isZh()?'全部费用':'All pricing')+'</select><select id="fPlat" aria-label="Platform">'+opts(plats,isZh()?'全部平台':'All platforms')+'</select><select id="fType" aria-label="Type"><option value="">'+(isZh()?'全部类型':'All types')+'</option><option value="external">'+(isZh()?'外部资源':'External')+'</option><option value="tool">'+(isZh()?'站内工具':'Local tool')+'</option><option value="local">'+(isZh()?'站内下载':'Download')+'</option></select><select id="fGroup" aria-label="Price group"><option value="">'+(isZh()?'全部价格类型':'All price types')+'</option><option value="free">'+(isZh()?'完全免费/开源':'Fully free')+'</option><option value="freemium">'+(isZh()?'免费额度/试用':'Free tier/trial')+'</option><option value="student">'+(isZh()?'学生/教育优惠':'Student/education')+'</option><option value="paid">'+(isZh()?'付费':'Paid')+'</option></select><select id="fSort" aria-label="Sort"><option value="rec">'+(isZh()?'推荐':'Recommended')+'</option><option value="new">'+(isZh()?'最近更新':'Recently updated')+'</option><option value="name">'+(isZh()?'名称':'Name')+'</option><option value="freefirst">'+(isZh()?'免费优先':'Free first')+'</option><option value="az">A-Z</option></select><button class="mini" id="fClear" type="button">'+(isZh()?'清空筛选':'Clear filters')+'</button>';
  if(chips)chips.parentNode.insertBefore(fbar,chips);
+ ['fPrice','fPlat','fType','fGroup','fSort'].forEach(function(id){var el=document.getElementById(id),v=params.get(id);if(el&&v)el.value=v});
+ if(params.get('tag'))activeTag=params.get('tag');
  function render(){
   var q=(search?search.value:'').trim().toLowerCase();
   var list=R.filter(function(r){
    if(cat==='favorites'&&favs.indexOf(r.id)<0)return false;
    if(cat!=='all'&&cat!=='favorites'&&r.category!==cat)return false;
-   if(activeTag&&r.tags.indexOf(activeTag)<0)return false;var fp=document.getElementById('fPrice'),fl=document.getElementById('fPlat'),ft=document.getElementById('fType');if(fp&&fp.value&&r.pricing!==fp.value)return false;if(fl&&fl.value&&r.platform!==fl.value)return false;if(ft&&ft.value&&r.resource_type!==ft.value)return false;
-   if(q){var hay=(r.name+' '+(r.name_en||'')+' '+r.description+' '+(r.description_en||'')+' '+catTitle(r.category)+' '+r.tags.join(' ')+' '+r.tags.map(enVal).join(' ')).toLowerCase();if(hay.indexOf(q)<0)return false;}
+   if(activeTag&&r.tags.indexOf(activeTag)<0)return false;var fp=document.getElementById('fPrice'),fl=document.getElementById('fPlat'),ft=document.getElementById('fType');if(fp&&fp.value&&r.pricing!==fp.value)return false;if(fl&&fl.value&&r.platform!==fl.value)return false;if(ft&&ft.value&&r.resource_type!==ft.value)return false;var fg=document.getElementById('fGroup');if(fg&&fg.value){var pp=r.pricing||'',grp=/学生|教育/.test(pp)?'student':(pp==='免费'||pp==='开源')?'free':/免费/.test(pp)?'freemium':'paid';if(grp!==fg.value)return false}
+   if(q){var hay=(r.name+' '+(r.name_en||'')+' '+r.description+' '+(r.description_en||'')+' '+catTitle(r.category)+' '+r.category+' '+r.tags.join(' ')+' '+r.tags.map(enVal).join(' ')+' '+(r.audience||'')+' '+r.pricing).toLowerCase();if(!q.split(/\s+/).every(function(tok){return hay.indexOf(tok)>-1}))return false;}
    return true;
   });
-  var fs=document.getElementById('fSort');if(fs){if(fs.value==='new')list.sort(function(a,b){return b.updated_at.localeCompare(a.updated_at)});else if(fs.value==='name')list.sort(function(a,b){return rName(a).localeCompare(rName(b))});else list.sort(function(a,b){return (b.featured?1:0)-(a.featured?1:0)})}
+  var fs=document.getElementById('fSort');if(fs){if(fs.value==='new')list.sort(function(a,b){return b.updated_at.localeCompare(a.updated_at)});else if(fs.value==='name'||fs.value==='az')list.sort(function(a,b){return rName(a).localeCompare(rName(b))});else if(fs.value==='freefirst')list.sort(function(a,b){var fa=/^免费$|开源/.test(a.pricing)?0:/免费/.test(a.pricing)?1:2,fb=/^免费$|开源/.test(b.pricing)?0:/免费/.test(b.pricing)?1:2;return fa-fb||(b.featured?1:0)-(a.featured?1:0)});else list.sort(function(a,b){return (b.featured?1:0)-(a.featured?1:0)})}
+  try{var u=new URL(location.href);[['q',q],['tag',activeTag]].forEach(function(kv){if(kv[1])u.searchParams.set(kv[0],kv[1]);else u.searchParams.delete(kv[0])});['fPrice','fPlat','fType','fGroup','fSort'].forEach(function(id){var el=document.getElementById(id);if(el&&el.value&&el.value!=='rec')u.searchParams.set(id,el.value);else u.searchParams.delete(id)});history.replaceState(null,'',u.toString())}catch(e){}
   if(count)count.textContent=t('count').replace('{n}',list.length);
   if(empty)empty.hidden=list.length>0;
   grid.innerHTML=list.map(card).join('');bind(grid);initReveal(grid);
@@ -158,10 +161,10 @@ if(grid){
  window.__rerender=render;
  if(chips){
   var tags=[];R.forEach(function(r){if(cat==='all'||cat==='favorites'||r.category===cat)r.tags.forEach(function(x){if(tags.indexOf(x)<0)tags.push(x)})});
-  chips.innerHTML='<button class="chip active" data-tag="">'+t('all_tags')+'</button>'+tags.slice(0,18).map(function(x){return '<button class="chip" data-tag="'+esc(x)+'">'+esc(enVal(x))+'</button>'}).join('');
+  chips.innerHTML='<button class="chip'+(activeTag?'':' active')+'" data-tag="">'+t('all_tags')+'</button>'+tags.slice(0,18).map(function(x){return '<button class="chip'+(x===activeTag?' active':'')+'" data-tag="'+esc(x)+'">'+esc(enVal(x))+'</button>'}).join('');
   chips.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){activeTag=b.dataset.tag;chips.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('active',x===b)});render()}});
  }
- if(search)search.addEventListener('input',render);fbar.querySelectorAll('select').forEach(function(x){x.onchange=render});
+ if(search)search.addEventListener('input',render);fbar.querySelectorAll('select').forEach(function(x){x.onchange=render});var fc=document.getElementById('fClear');if(fc)fc.onclick=function(){if(search)search.value='';activeTag='';fbar.querySelectorAll('select').forEach(function(x){x.selectedIndex=0});if(chips)chips.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('active',!x.dataset.tag)});render()};
  render();
 }
 /* detail */
@@ -366,5 +369,231 @@ if(!reduced){
   setTimeout(function(){location.href=dest.toString()},185);
  });
  window.addEventListener('pageshow',function(){document.body.classList.remove('leaving')});
+}
+})();
+/* PIKERTY 3.0 layer: discovery, library, compare, command palette */
+(function(){
+"use strict";
+var R=window.PIKERTY_RESOURCES||[];
+var lang=new URLSearchParams(location.search).get('lang')||localStorage.getItem('pikerty-lang')||'zh';
+var zh=lang.indexOf('zh')===0;
+function L(z,e){return zh?z:e}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function name(r){return zh?r.name:(r.name_en||r.name)}
+function desc(r){return zh?r.description:(r.description_en||r.description)}
+function byId(id){return R.find(function(r){return r.id===id})}
+function get(k,d){try{return JSON.parse(localStorage.getItem(k)||JSON.stringify(d))}catch(e){return d}}
+function set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function priceGroup(r){var p=r.pricing||'';if(/学生|教育/.test(p))return'student';if(p==='免费'||p==='开源')return'free';if(/免费/.test(p))return'freemium';return'paid'}
+/* nav + footer additions */
+var nav=document.querySelector('.top nav');
+if(nav&&!nav.querySelector('[href^="discover"]')){
+ [['discover.html',L('发现','Discover')],['library.html',L('我的资源库','My Library')],['submit.html',L('提交资源','Submit')]].forEach(function(x){
+  var a=document.createElement('a');a.href=x[0]+(lang?'?lang='+encodeURIComponent(lang):'');a.textContent=x[1];nav.appendChild(a);});
+}
+var foot=document.querySelector('.foot div:nth-child(2)');
+if(foot){[['discover.html',L('发现中心','Discover')],['library.html',L('我的资源库','My Library')],['submit.html',L('提交 / 反馈','Submit / Report')],['https://github.com/Pikerty/Pikerty.github.io/blob/main/CHANGELOG.md','Changelog ↗']].forEach(function(x){
+ var a=document.createElement('a');a.href=x[0];a.textContent=x[1];if(/^https/.test(x[0])){a.target='_blank';a.rel='noopener noreferrer'}foot.appendChild(a);});}
+/* compare + later buttons on cards (delegated enhancement) */
+function enhance(root){
+ (root||document).querySelectorAll('.card').forEach(function(c){
+  if(c.dataset.p3)return;c.dataset.p3='1';
+  var fav=c.querySelector('[data-fav]');if(!fav)return;var id=fav.dataset.fav;
+  var act=c.querySelector('.actions');if(!act)return;
+  var cmp=get('pikerty-compare',[]),later=get('pikerty-later',[]);
+  var b=document.createElement('button');b.className='mini';b.dataset.compare=id;
+  b.textContent=(cmp.indexOf(id)>-1?'✓ ':'')+L('比较','Compare');act.appendChild(b);
+  var b2=document.createElement('button');b2.className='mini';b2.dataset.later=id;
+  b2.textContent=(later.indexOf(id)>-1?'✓ ':'')+L('稍后','Later');act.appendChild(b2);
+ });
+}
+new MutationObserver(function(){enhance(document)}).observe(document.body,{childList:true,subtree:true});
+enhance(document);
+function tray(){
+ var cmp=get('pikerty-compare',[]);var el=document.getElementById('cmpTray');
+ if(!cmp.length){if(el)el.remove();return}
+ if(!el){el=document.createElement('div');el.id='cmpTray';el.className='cmp-tray';document.body.appendChild(el)}
+ el.innerHTML='<strong>'+L('比较','Compare')+' '+cmp.length+'/4</strong> '+cmp.map(function(id){var r=byId(id);return r?esc(name(r)):''}).join(' · ')+
+ ' <button class="btn" id="cmpOpen">'+L('查看比较','View')+'</button> <button class="mini" id="cmpClear">'+L('清空','Clear')+'</button>';
+ document.getElementById('cmpClear').onclick=function(){set('pikerty-compare',[]);tray();enhanceRefresh()};
+ document.getElementById('cmpOpen').onclick=showCompare;
+}
+function enhanceRefresh(){document.querySelectorAll('.card').forEach(function(c){delete c.dataset.p3;c.querySelectorAll('[data-compare],[data-later]').forEach(function(x){x.remove()})});enhance(document)}
+function showCompare(){
+ var cmp=get('pikerty-compare',[]).map(byId).filter(Boolean);if(!cmp.length)return;
+ var rows=[[L('分类','Category'),function(r){return r.category}],[L('费用','Pricing'),function(r){return r.pricing}],
+ [L('适用人群','Audience'),function(r){return zh?r.audience:r.audience_en}],[L('资格/限制','Eligibility'),function(r){return r.eligibility}],
+ [L('平台','Platform'),function(r){return r.platform}],[L('语言','Language'),function(r){return r.language}],
+ [L('标签','Tags'),function(r){return r.tags.join(' · ')}],[L('最后验证','Verified'),function(r){return r.last_verified}],
+ [L('官方入口','Official'),function(r){return r.official_url||r.local_file}]];
+ var d=document.createElement('div');d.className='modal';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');
+ d.innerHTML='<div class="modal-box"><button class="mini modal-x" aria-label="Close">×</button><h2>'+L('资源比较','Compare resources')+'</h2><div class="tablewrap"><table class="cmp-table"><thead><tr><th></th>'+cmp.map(function(r){return'<th><a href="resource.html?id='+encodeURIComponent(r.id)+'">'+esc(name(r))+'</a></th>'}).join('')+'</tr></thead><tbody>'+
+ rows.map(function(row){return'<tr><th>'+esc(row[0])+'</th>'+cmp.map(function(r){var v=row[1](r)||'—';return'<td>'+(/^(https?:|tools\.html|downloads\/)/.test(v)?'<a href="'+esc(v)+'" target="_blank" rel="noopener noreferrer">'+esc(v)+'</a>':esc(v))+'</td>'}).join('')+'</tr>'}).join('')+
+ '</tbody></table></div><p class="muted">'+L('费用与资格以官网为准。','Pricing and eligibility per official sites.')+'</p></div>';
+ document.body.appendChild(d);
+ d.querySelector('.modal-x').onclick=function(){d.remove()};
+ d.onclick=function(e){if(e.target===d)d.remove()};
+}
+document.addEventListener('click',function(e){
+ var b=e.target.closest&&e.target.closest('[data-compare],[data-later]');if(!b)return;
+ if(b.dataset.compare){var c=get('pikerty-compare',[]),i=c.indexOf(b.dataset.compare);
+  if(i>-1)c.splice(i,1);else if(c.length>=4){alert(L('最多比较 4 个资源','Compare up to 4'));return}else c.push(b.dataset.compare);
+  set('pikerty-compare',c);tray();enhanceRefresh();}
+ if(b.dataset.later){var l=get('pikerty-later',[]),j=l.indexOf(b.dataset.later);
+  if(j>-1)l.splice(j,1);else l.unshift(b.dataset.later);set('pikerty-later',l);enhanceRefresh();}
+});
+tray();
+/* detail: alternatives by shared tags, report link */
+var detail=document.getElementById('detail');
+if(detail){
+ var id=new URLSearchParams(location.search).get('id'),r=byId(id);
+ if(r){
+  var recent=get('pikerty-recent',[]);recent=[id].concat(recent.filter(function(x){return x!==id})).slice(0,24);set('pikerty-recent',recent);
+  var alt=R.filter(function(x){return x.id!==id&&x.category===r.category})
+   .map(function(x){return{x:x,s:x.tags.filter(function(t){return r.tags.indexOf(t)>-1}).length+(x.featured?0.5:0)}})
+   .sort(function(a,b){return b.s-a.s}).slice(0,6).map(function(o){return o.x});
+  var sec=document.createElement('section');sec.className='wrap';
+  sec.innerHTML='<h2>'+L('同类替代 / 相关资源','Alternatives & related')+'</h2><p class="sub">'+L('按同分类与共同标签整理，非竞品背书；加入比较可并排核对费用与资格。','Grouped by category and shared tags; add to compare to check pricing side by side.')+'</p><div class="grid" id="altGrid"></div>'+
+  '<p><a href="submit.html?report='+encodeURIComponent(id)+'">'+L('报告此资源问题（失效/价格变化）','Report a problem with this resource')+' →</a></p>';
+  detail.parentNode.appendChild(sec);
+  document.getElementById('altGrid').innerHTML=alt.map(miniCard).join('');enhance(sec);
+ }
+}
+function miniCard(r){
+ return '<article class="card"><div class="row"><div class="icon">'+esc(r.icon)+'</div><button class="fav" data-fav="'+r.id+'" aria-label="fav">'+(get('pikerty-favs',[]).indexOf(r.id)>-1?'★':'☆')+'</button></div><h3><a href="resource.html?id='+encodeURIComponent(r.id)+'">'+esc(name(r))+'</a></h3><p>'+esc(desc(r))+'</p><div class="tags">'+r.tags.slice(0,3).map(function(t){return'#'+esc(t)}).join(' ')+'</div><div class="meta">'+esc(r.category)+' · '+esc(r.pricing)+'</div><div class="actions"><a href="resource.html?id='+encodeURIComponent(r.id)+'">'+L('详情','Details')+'</a></div></article>';
+}
+/* fav toggle for dynamically added cards */
+document.addEventListener('click',function(e){
+ var b=e.target.closest&&e.target.closest('#altGrid [data-fav],#libGrid [data-fav],.disc-grid [data-fav]');if(!b)return;
+ var f=get('pikerty-favs',[]),i=f.indexOf(b.dataset.fav);
+ if(i>-1)f.splice(i,1);else f.push(b.dataset.fav);set('pikerty-favs',f);b.textContent=i>-1?'☆':'★';
+});
+/* command palette Ctrl/Cmd+K */
+var palette=document.createElement('div');palette.className='palette';palette.hidden=true;
+palette.innerHTML='<div class="palette-box" role="dialog" aria-modal="true" aria-label="Search"><input id="palIn" type="search" placeholder="'+L('搜索资源、分类、标签…','Search resources, categories, tags…')+'" autocomplete="off"><div id="palList" role="listbox"></div><p class="muted pal-hint">↑↓ '+L('选择','select')+' · Enter '+L('打开','open')+' · Esc '+L('关闭','close')+'</p></div>';
+document.body.appendChild(palette);
+var palIdx=0,palItems=[];
+function palRender(q){
+ q=(q||'').trim().toLowerCase();
+ var hist=get('pikerty-search-history',[]);
+ if(!q){
+  palItems=[];
+  document.getElementById('palList').innerHTML=
+   (hist.length?'<p class="pal-sec">'+L('最近搜索','Recent searches')+'</p>'+hist.slice(0,5).map(function(h){return'<button class="pal-item" data-q="'+esc(h)+'">'+esc(h)+'</button>'}).join(''):'')+
+   '<p class="pal-sec">'+L('编辑推荐搜索','Suggested searches')+'</p>'+['AI','免费课程','证书','学生福利','开源','JSON','编程'].map(function(h){return'<button class="pal-item" data-q="'+esc(h)+'">'+esc(h)+'</button>'}).join('');
+ }else{
+  var toks=q.split(/\s+/);
+  palItems=R.filter(function(r){var hay=(r.name+' '+(r.name_en||'')+' '+r.description+' '+(r.description_en||'')+' '+r.category+' '+r.tags.join(' ')+' '+(r.audience||'')).toLowerCase();
+   return toks.every(function(t){return hay.indexOf(t)>-1})}).slice(0,9);
+  document.getElementById('palList').innerHTML=palItems.length?palItems.map(function(r,i){
+   return'<a class="pal-item'+(i===palIdx?' sel':'')+'" role="option" href="resource.html?id='+encodeURIComponent(r.id)+'"><strong>'+esc(name(r))+'</strong><span>'+esc(r.category)+' · '+esc(r.pricing)+' — '+esc(desc(r))+'</span></a>'}).join('')
+   :'<p class="muted" style="padding:12px">'+L('没有匹配资源，换个关键词。','No matches.')+'</p>';
+ }
+ palette.querySelectorAll('[data-q]').forEach(function(b){b.onclick=function(){document.getElementById('palIn').value=b.dataset.q;palIdx=0;palRender(b.dataset.q);document.getElementById('palIn').focus()}});
+}
+function openPalette(){palette.hidden=false;palIdx=0;var i=document.getElementById('palIn');i.value='';palRender('');setTimeout(function(){i.focus()},30)}
+function closePalette(){palette.hidden=true}
+document.addEventListener('keydown',function(e){
+ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();palette.hidden?openPalette():closePalette()}
+ else if(!palette.hidden&&e.key==='Escape')closePalette();
+ else if(!palette.hidden&&e.key==='ArrowDown'){e.preventDefault();palIdx=Math.min(palIdx+1,Math.max(palItems.length-1,0));palRender(document.getElementById('palIn').value)}
+ else if(!palette.hidden&&e.key==='ArrowUp'){e.preventDefault();palIdx=Math.max(palIdx-1,0);palRender(document.getElementById('palIn').value)}
+ else if(!palette.hidden&&e.key==='Enter'&&palItems[palIdx]){
+  var q=document.getElementById('palIn').value.trim();
+  if(q){var h=get('pikerty-search-history',[]);set('pikerty-search-history',[q].concat(h.filter(function(x){return x!==q})).slice(0,10))}
+  location.href='resource.html?id='+encodeURIComponent(palItems[palIdx].id);}
+});
+document.getElementById('palIn').addEventListener('input',function(){palIdx=0;palRender(this.value)});
+palette.addEventListener('click',function(e){if(e.target===palette)closePalette()});
+var searchBtn=document.querySelector('.top-actions .iconbtn');
+if(searchBtn){searchBtn.title='Ctrl+K';}
+/* discover page */
+var disc=document.getElementById('discoverRoot');
+if(disc){
+ function block(title,sub,list){return'<section class="wrap"><h2>'+esc(title)+'</h2><p class="sub">'+esc(sub)+'</p><div class="grid disc-grid">'+list.slice(0,6).map(miniCard).join('')+'</div></section>'}
+ disc.innerHTML=
+ '<section class="wrap pagehead"><p class="eyebrow">DISCOVER</p><h1>'+L('发现中心','Discover')+'</h1><p class="sub">'+L('以下为编辑精选与人工整理，不伪装社区热度；无真实访问数据时不编造热门榜。','Editorial picks, honestly labelled — no fabricated popularity data.')+'</p>'+
+ '<p><button class="btn" id="randBtn">'+L('随机发现一个资源','Random resource')+'</button> <label class="muted"><input type="checkbox" id="randSkip" checked> '+L('排除最近浏览','Exclude recently viewed')+'</label></p><div id="randOut" class="grid disc-grid"></div></section>'+
+ block(L('编辑精选','Editorial picks'),L('维护者精选的优质资源。','Hand-picked by the maintainer.'),R.filter(function(r){return r.featured}))+
+ block(L('免费资源精选','Free picks'),L('完全免费或开源优先。','Fully free or open source first.'),R.filter(function(r){return priceGroup(r)==='free'}))+
+ block(L('AI 工具精选','AI picks'),'',R.filter(function(r){return r.category==='ai'}))+
+ block(L('学生福利精选','Student benefits'),'',R.filter(function(r){return r.category==='benefits'||priceGroup(r)==='student'}))+
+ block(L('开发者工具精选','Developer picks'),'',R.filter(function(r){return r.category==='developer'}))+
+ block(L('最新收录 / 最近更新','Latest updates'),'',R.slice().sort(function(a,b){return b.updated_at.localeCompare(a.updated_at)}));
+ enhance(disc);
+ document.getElementById('randBtn').onclick=function(){
+  var pool=R.slice();
+  if(document.getElementById('randSkip').checked){var rec=get('pikerty-recent',[]);pool=pool.filter(function(r){return rec.indexOf(r.id)<0})}
+  var r=pool[Math.floor(Math.random()*pool.length)];
+  document.getElementById('randOut').innerHTML=miniCard(r);enhance(disc);
+ };
+}
+/* library page */
+var lib=document.getElementById('libraryRoot');
+if(lib){
+ function renderLib(){
+  var favs=get('pikerty-favs',[]),recent=get('pikerty-recent',[]),later=get('pikerty-later',[]),cols=get('pikerty-collections',{});
+  function grid(ids){var l=ids.map(byId).filter(Boolean);return l.length?'<div class="grid" id="libGrid">'+l.map(miniCard).join('')+'</div>':'<p class="muted">'+L('暂无。','Empty.')+'</p>'}
+  lib.innerHTML='<section class="wrap pagehead"><p class="eyebrow">MY LIBRARY</p><h1>'+L('我的资源库','My Library')+'</h1><p class="sub">'+L('无需登录，全部保存在本浏览器 localStorage；导出备份可迁移到其他设备。','No account needed; stored locally, export to migrate.')+'</p>'+
+  '<p class="lib-actions"><button class="btn" id="expJson">'+L('导出备份 JSON','Export JSON')+'</button> <button class="btn ghost" id="expCsv">'+L('导出收藏 CSV','Export favorites CSV')+'</button> <label class="btn ghost">'+L('导入备份','Import')+'<input type="file" id="impFile" accept="application/json" hidden></label> <button class="btn ghost" id="clearRecent">'+L('清空最近浏览','Clear recent')+'</button></p>'+
+  '<h2>'+L('我的收藏','Favorites')+' ('+favs.length+')</h2>'+grid(favs)+
+  '<h2>'+L('稍后使用','Later')+' ('+later.length+')</h2>'+grid(later)+
+  '<h2>'+L('最近浏览','Recently viewed')+'</h2>'+grid(recent)+
+  '<h2>'+L('自定义收藏夹','Collections')+'</h2><p><input id="colName" placeholder="'+L('新收藏夹名称','New collection name')+'"> <button class="btn" id="colAdd">'+L('创建','Create')+'</button></p>'+
+  Object.keys(cols).map(function(cn){
+   return'<div class="colbox"><h3>'+esc(cn)+' ('+cols[cn].length+')</h3><p><select data-colsel="'+esc(cn)+'">'+favs.map(function(id){var r=byId(id);return r?'<option value="'+id+'">'+esc(name(r))+'</option>':''}).join('')+'</select> <button class="mini" data-coladd="'+esc(cn)+'">'+L('从收藏加入','Add from favorites')+'</button> <button class="mini" data-colrename="'+esc(cn)+'">'+L('重命名','Rename')+'</button> <button class="mini" data-coldel="'+esc(cn)+'">'+L('删除收藏夹','Delete')+'</button></p>'+grid(cols[cn])+'</div>'}).join('')+
+  '</section>';
+  enhance(lib);
+  document.getElementById('expJson').onclick=function(){download('pikerty-library-backup.json',JSON.stringify({favs:favs,recent:recent,later:later,collections:cols,compare:get('pikerty-compare',[])},null,2),'application/json')};
+  document.getElementById('expCsv').onclick=function(){
+   var rows=[['id','name','category','pricing','official_url','last_verified']].concat(favs.map(byId).filter(Boolean).map(function(r){return[r.id,r.name,r.category,r.pricing,r.official_url,r.last_verified]}));
+   download('pikerty-favorites.csv',rows.map(function(x){return x.map(function(v){return'"'+String(v||'').replace(/"/g,'""')+'"'}).join(',')}).join('\n'),'text/csv')};
+  document.getElementById('clearRecent').onclick=function(){set('pikerty-recent',[]);renderLib()};
+  document.getElementById('impFile').onchange=function(){
+   var f=this.files[0];if(!f)return;f.text().then(function(t){try{var d=JSON.parse(t);
+    if(Array.isArray(d.favs))set('pikerty-favs',d.favs);if(Array.isArray(d.recent))set('pikerty-recent',d.recent);
+    if(Array.isArray(d.later))set('pikerty-later',d.later);if(d.collections)set('pikerty-collections',d.collections);
+    renderLib();alert(L('导入完成','Imported'));}catch(e){alert(L('备份文件格式不正确','Invalid backup file'))}})};
+  document.getElementById('colAdd').onclick=function(){
+   var n=document.getElementById('colName').value.trim();if(!n)return;
+   var c=get('pikerty-collections',{});if(!c[n])c[n]=[];set('pikerty-collections',c);renderLib()};
+  lib.querySelectorAll('[data-coladd]').forEach(function(b){b.onclick=function(){
+   var sel=lib.querySelector('[data-colsel="'+CSS.escape(b.dataset.coladd)+'"]');if(!sel||!sel.value)return;
+   var c=get('pikerty-collections',{});if(c[b.dataset.coladd].indexOf(sel.value)<0)c[b.dataset.coladd].push(sel.value);
+   set('pikerty-collections',c);renderLib()}});
+  lib.querySelectorAll('[data-coldel]').forEach(function(b){b.onclick=function(){
+   var c=get('pikerty-collections',{});delete c[b.dataset.coldel];set('pikerty-collections',c);renderLib()}});
+  lib.querySelectorAll('[data-colrename]').forEach(function(b){b.onclick=function(){
+   var n=prompt(L('新名称','New name'),b.dataset.colrename);if(!n||n===b.dataset.colrename)return;
+   var c=get('pikerty-collections',{});c[n]=c[b.dataset.colrename];delete c[b.dataset.colrename];
+   set('pikerty-collections',c);renderLib()}});
+ }
+ function download(fn,text,type){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:type}));a.download=fn;a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)}
+ renderLib();
+}
+/* submit / report page */
+var sub=document.getElementById('submitRoot');
+if(sub){
+ var reportId=new URLSearchParams(location.search).get('report')||'';
+ var rr=byId(reportId);
+ sub.innerHTML='<section class="wrap pagehead"><p class="eyebrow">SUBMIT</p><h1>'+L('提交资源 / 反馈问题','Submit / Report')+'</h1><p class="sub">'+L('提交进入 GitHub Issues 待审核，审核通过后才收录；不会未经审核直接进入资源库。','Submissions go to GitHub Issues for review before listing.')+'</p>'+
+ '<h2>'+L('提交新资源','Submit a resource')+'</h2><form id="subForm" class="formgrid">'+
+ '<label>'+L('资源名称','Name')+'*<input required name="name"></label><label>'+L('官方网站','Official URL')+'*<input required name="url" type="url" placeholder="https://"></label>'+
+ '<label>'+L('分类','Category')+'<select name="cat">'+['ai','courses','certificates','benefits','software','browser','tools','utilities','research','news','developer'].map(function(c){return'<option>'+c+'</option>'}).join('')+'</select></label>'+
+ '<label>'+L('价格模式','Pricing')+'<select name="pricing"><option>免费</option><option>免费+付费</option><option>免费试用</option><option>学生免费</option><option>付费</option><option>开源</option></select></label>'+
+ '<label>'+L('适用平台','Platform')+'<input name="platform" value="Web"></label><label>'+L('标签（逗号分隔）','Tags')+'<input name="tags"></label>'+
+ '<label class="wide">'+L('资源介绍','Description')+'*<textarea required name="desc" rows="3"></textarea></label>'+
+ '<label class="wide">'+L('推荐理由','Why recommend')+'<textarea name="why" rows="2"></textarea></label>'+
+ '<p><button class="btn" type="submit">'+L('生成 GitHub Issue 提交','Create GitHub issue')+' ↗</button></p></form>'+
+ '<h2>'+L('报告问题','Report a problem')+'</h2><form id="repForm" class="formgrid">'+
+ '<label>'+L('资源','Resource')+'<input name="res" value="'+esc(rr?name(rr)+' ('+rr.id+')':'')+'"></label>'+
+ '<label>'+L('问题类型','Type')+'<select name="type"><option>'+L('网站失效','Broken link')+'</option><option>'+L('价格信息错误','Wrong pricing')+'</option><option>'+L('免费状态变化','Free status changed')+'</option><option>'+L('分类错误','Wrong category')+'</option><option>'+L('内容过期','Outdated')+'</option><option>'+L('其他','Other')+'</option></select></label>'+
+ '<label class="wide">'+L('说明','Details')+'<textarea name="detail" rows="3"></textarea></label>'+
+ '<p><button class="btn" type="submit">'+L('生成反馈 Issue','Create report issue')+' ↗</button></p></form></section>';
+ function issue(title,body){window.open('https://github.com/Pikerty/Pikerty.github.io/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body),'_blank','noopener')}
+ document.getElementById('subForm').onsubmit=function(e){e.preventDefault();var f=new FormData(this);
+  issue('[资源提交] '+f.get('name'),'## 资源提交（待审核）\n- 名称：'+f.get('name')+'\n- 官网：'+f.get('url')+'\n- 分类：'+f.get('cat')+'\n- 价格：'+f.get('pricing')+'\n- 平台：'+f.get('platform')+'\n- 标签：'+f.get('tags')+'\n\n## 介绍\n'+f.get('desc')+'\n\n## 推荐理由\n'+f.get('why')+'\n\n审核状态：待审核')};
+ document.getElementById('repForm').onsubmit=function(e){e.preventDefault();var f=new FormData(this);
+  issue('[问题反馈] '+(f.get('res')||'资源'),'## 问题反馈\n- 资源：'+f.get('res')+'\n- 类型：'+f.get('type')+'\n\n'+f.get('detail'))};
 }
 })();

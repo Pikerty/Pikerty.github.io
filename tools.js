@@ -26,3 +26,17 @@ $('colorIn').oninput=color;color();
 $('calcIn').oninput=function(){var v=this.value;if(!/^[0-9+\-*/().\s%]*$/.test(v)){$('calcOut').textContent='只支持数字与 + - * / ( ) %';return}try{$('calcOut').textContent=v?String(Function('return ('+v+')')()):''}catch(e){$('calcOut').textContent='表达式无效'}};
 
 $('hashIn').oninput=async function(){var v=this.value;if(!v){$('hashOut').textContent='';return}var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));$('hashOut').textContent=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')};
+
+function genPw(){var len=Math.min(64,Math.max(8,Number($('pwLen').value)||16));var chars='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789'+($('pwSym').checked?'!@#$%^&*()-_=+':'');var arr=new Uint32Array(len);crypto.getRandomValues(arr);$('pwGenOut').textContent=Array.from(arr).map(function(n){return chars[n%chars.length]}).join('')}
+function caseConv(mode){var v=$('caseIn').value;var words=v.toLowerCase().split(/[^a-z0-9\u4e00-\u9fa5]+/).filter(Boolean);
+ $('caseOut').textContent=mode==='upper'?v.toUpperCase():mode==='lower'?v.toLowerCase():mode==='title'?v.replace(/\b\w/g,function(c){return c.toUpperCase()}):mode==='camel'?words.map(function(w,i){return i?w.charAt(0).toUpperCase()+w.slice(1):w}).join(''):words.join('_')}
+/* copy + clear for every tool output */
+document.querySelectorAll('.tool').forEach(function(sec){
+ var out=sec.querySelector('.out');if(!out)return;
+ var bar=document.createElement('p');
+ var cp=document.createElement('button');cp.className='mini';cp.textContent='复制结果';
+ cp.onclick=function(){var t=out.innerText||out.textContent;if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){cp.textContent='已复制';setTimeout(function(){cp.textContent='复制结果'},1500)})};
+ var cl=document.createElement('button');cl.className='mini';cl.textContent='清空';
+ cl.onclick=function(){sec.querySelectorAll('textarea,input[type="text"],input:not([type])').forEach(function(i){i.value='';i.dispatchEvent(new Event('input'))});if(out.tagName!=='DIV'||!out.querySelector('*'))out.textContent=''};
+ bar.appendChild(cp);bar.appendChild(document.createTextNode(' '));bar.appendChild(cl);sec.appendChild(bar);
+});

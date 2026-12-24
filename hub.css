@@ -637,3 +637,29 @@ footer{background:transparent;border-top:1px solid var(--rule);margin-top:120px}
 @media(prefers-reduced-motion:reduce){
   .card h3 a{transition:none}
 }
+/* PIKERTY 3.0 */
+.mini{border:1px solid var(--rule);background:transparent;color:var(--muted);border-radius:8px;padding:4px 10px;font-size:13px;cursor:pointer}
+.mini:hover{color:var(--text);border-color:var(--text)}
+.actions{gap:14px;flex-wrap:wrap;align-items:center}
+.cmp-tray{position:fixed;left:50%;transform:translateX(-50%);bottom:max(18px,env(safe-area-inset-bottom));z-index:60;background:var(--bg);border:1px solid var(--rule);border-radius:14px;padding:12px 18px;display:flex;gap:12px;align-items:center;max-width:min(92vw,860px);flex-wrap:wrap;justify-content:center;box-shadow:0 12px 40px rgba(0,0,0,.18)}
+.modal,.palette{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.45);display:flex;align-items:flex-start;justify-content:center;padding:8vh 16px 16px}
+.modal-box,.palette-box{background:var(--bg);color:var(--text);border:1px solid var(--rule);border-radius:16px;max-width:920px;width:100%;max-height:82vh;overflow:auto;padding:28px;position:relative}
+.palette-box{max-width:640px;padding:14px}
+.modal-x{position:absolute;right:16px;top:16px}
+.tablewrap{overflow-x:auto}
+.cmp-table{border-collapse:collapse;width:100%;font-size:14px}
+.cmp-table th,.cmp-table td{border-top:1px solid var(--rule);padding:12px;text-align:start;vertical-align:top;min-width:150px;word-break:break-word}
+#palIn{width:100%;font-size:17px;padding:14px;border:1px solid var(--rule);border-radius:12px;background:transparent;color:var(--text)}
+.pal-item{display:block;width:100%;text-align:start;background:transparent;border:0;border-top:1px solid var(--rule);color:var(--text);padding:12px 8px;cursor:pointer;text-decoration:none}
+.pal-item span{display:block;color:var(--muted);font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pal-item.sel,.pal-item:hover{background:color-mix(in srgb,var(--text) 6%,transparent)}
+.pal-sec{color:var(--faint);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:14px 8px 4px}
+.pal-hint{font-size:12.5px;padding:8px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:820px}
+.formgrid label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}
+.formgrid .wide{grid-column:1/-1}
+.formgrid input,.formgrid select,.formgrid textarea,.colbox input,.colbox select,#colName{padding:12px;border:1px solid var(--rule);border-radius:10px;background:transparent;color:var(--text);font-size:15px}
+.colbox{border-top:1px solid var(--rule);padding:24px 0}
+.lib-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+@media(max-width:640px){.formgrid{grid-template-columns:1fr}.modal-box{padding:20px 14px}.cmp-tray{bottom:10px}}
+.palette[hidden],.modal[hidden]{display:none!important}

@@ -1,0 +1,13 @@
+name: 问题反馈
+description: 报告失效、价格变化或内容过期
+title: "[问题反馈] "
+labels: ["problem-report"]
+body:
+  - type: input
+    id: resource
+    attributes: {label: 资源名称/ID}
+    validations: {required: true}
+  - type: textarea
+    id: detail
+    attributes: {label: 问题说明}
+    validations: {required: true}
