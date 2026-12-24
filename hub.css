@@ -505,3 +505,6 @@ html.theme-anim .detail-card,html.theme-anim .tool,html.theme-anim .langmenu{
   button[aria-busy="true"]::after{animation:none}
   .fav.pop{animation:none}
 }
+
+/* v6.1 skip link */
+.skip{position:absolute;left:16px;top:-60px;z-index:200;padding:10px 16px;border-radius:999px;background:var(--text,#111);color:var(--bg,#fff);text-decoration:none;transition:top .2s ease}.skip:focus-visible{top:12px}

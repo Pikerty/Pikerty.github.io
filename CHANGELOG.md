@@ -2,6 +2,15 @@
 
 PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时间倒序。每次改动与日志同批提交。
 
+## 2026-12-24
+
+### v6.1 SEO / 无障碍 / 首屏兜底优化
+- 原因：用户要求优化个人网站；审计发现导航与标题等文案只靠 JS 填充（无 JS/爬虫/首屏时为空白）、全站缺 canonical 与 theme-color、404 页可被索引、键盘用户无跳过链接、sitemap 日期过期。
+- 改动：17 个页面 data-i18n 元素预填中文兜底文案（JS 仍按所选语言覆盖，12 语言不变）；全站加 canonical 与浅/深 theme-color；非首页补 og:image 与 twitter:card；404 加 noindex；全站加「跳到主要内容」跳过链接与 main 锚点（hub.css 新增 .skip 样式）；sitemap lastmod 更新至 2026-12-24。
+- 文件：全部 *.html（learning.html 跳转页除外）、hub.css、sitemap.xml、CHANGELOG.md、README.md。
+- 测试：本地 Chromium 实测桌面浅/深、移动 390px 浅色：无横向溢出、无控制台错误、卡片正常渲染；禁用 JS 时首页标题与导航中文文案正常显示。真实 iPhone 未测。
+- 未解决：og:image 仍为 SVG（部分社交平台不渲染 SVG 分享图），PNG 版需二进制上传渠道，待后续处理；Lighthouse 未测。
+
 ## 2026-12-23
 
 ### v6.0 Apple 级视觉与交互体验重构
