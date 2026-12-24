@@ -80,7 +80,7 @@ var sub=document.querySelector('[data-page-sub]');if(sub)sub.textContent=catDesc
  /* hero search: hidden behind centered icon, morphs open */
  var heroForm=document.querySelector('.hero .searchbar');
  if(heroForm){
-  heroForm.classList.add('search-morph');
+  heroForm.classList.add('search-morph','open');
   var input=heroForm.querySelector('input'),go=heroForm.querySelector('button');
   if(go)go.classList.add('search-go');
   var toggle=document.createElement('button');toggle.type='button';toggle.className='search-toggle';toggle.setAttribute('aria-label',t('search'));toggle.setAttribute('aria-expanded','false');
@@ -106,10 +106,19 @@ document.querySelectorAll('form[action]').forEach(function(f){var inp=document.c
 var favs=[];try{favs=JSON.parse(localStorage.getItem('pikerty-favs')||'[]')}catch(e){}
 function saveFavs(){try{localStorage.setItem('pikerty-favs',JSON.stringify(favs))}catch(e){}}
 var R=window.PIKERTY_RESOURCES||[];
+function domainOf(r){try{return new URL(r.official_url).hostname.replace(/^www\./,'')}catch(e){return 'pikerty.github.io'}}
+function coverHTML(r,large){
+ var d=domainOf(r),h=0;for(var i=0;i<r.id.length;i++)h=(h*31+r.id.charCodeAt(i))%997;
+ var fav='';
+ return '<a class="cover cover-v'+(h%4)+(large?' cover-lg':'')+'" href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'" aria-label="'+esc(rName(r))+'"><span class="cover-mono" aria-hidden="true">'+esc(r.icon)+'</span><span class="cover-meta"><span class="cover-name">'+esc(rName(r))+'</span><span class="cover-dom">'+fav+esc(d)+'</span></span><span class="cover-cat">'+esc(catTitle(r.category))+'</span></a>';
+}
+window.__pikertyCover=coverHTML;
+function dlAccess(r){return (r.access||[]).filter(function(a){return a.type==='download'})}
 function card(r){
  var on=favs.indexOf(r.id)>-1;
  var main=r.resource_type==='local'?'<a href="'+esc(r.local_file)+'" download data-visit="'+r.id+'">'+t('download')+' <span class="arrow">↓</span></a>':r.resource_type==='tool'?'<a href="'+esc(withLang(r.official_url))+'" data-visit="'+r.id+'">'+t('use_tool')+' <span class="arrow">→</span></a>':'<a href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer" data-visit="'+r.id+'">'+t('visit')+' <span class="arrow">↗</span></a>';
- return '<article class="card reveal"><div class="row"><div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><button class="fav'+(on?' on':'')+'" data-fav="'+r.id+'" aria-pressed="'+on+'" aria-label="'+esc(t('fav')+' '+rName(r))+'">'+(on?'★':'☆')+'</button></div><h3><a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+esc(rName(r))+'</a></h3><p>'+esc(rDesc(r))+'</p><div class="spacer"></div><div class="tags">'+r.tags.slice(0,3).map(function(x){return '#'+esc(enVal(x))}).join(' ')+'</div><div class="meta">'+esc(catTitle(r.category))+' <span class="ptag">'+esc(enVal(r.pricing))+'</span> <span class="vdate">'+esc(fmtDate(r.updated_at))+'</span></div><div class="actions">'+main+'<a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+t('details')+'</a></div></article>';
+ var dl=dlAccess(r).filter(function(a){return /^https?:/.test(a.url)}).map(function(a){return '<a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer" data-visit="'+r.id+'">'+(isZh()?'官方下载':'Download')+' <span class="arrow">↓</span></a>'}).join('');
+ return '<article class="card reveal">'+coverHTML(r)+'<div class="row"><div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><button class="fav'+(on?' on':'')+'" data-fav="'+r.id+'" aria-pressed="'+on+'" aria-label="'+esc(t('fav')+' '+rName(r))+'">'+(on?'★':'☆')+'</button></div><h3><a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+esc(rName(r))+'</a></h3><p>'+esc(rDesc(r))+'</p><div class="spacer"></div><div class="tags">'+r.tags.slice(0,3).map(function(x){return '#'+esc(enVal(x))}).join(' ')+'</div><div class="meta">'+esc(catTitle(r.category))+' <span class="ptag">'+esc(enVal(r.pricing))+'</span> <span class="vdate">'+esc(r.platform)+' · '+esc(fmtDate(r.updated_at))+'</span></div><div class="actions">'+main+dl+'<a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+t('details')+'</a></div></article>';
 }
 function bind(root){
  root.querySelectorAll('[data-fav]').forEach(function(b){b.onclick=function(){
@@ -126,6 +135,7 @@ document.querySelectorAll('[data-render]').forEach(function(el){
  var mode=el.dataset.render,list=[];
  if(mode==='featured')list=R.filter(function(r){return r.featured}).slice(0,6);
  else if(mode==='free')list=R.filter(function(r){return /免费/.test(r.pricing)}).slice(0,6);else if(mode==='latest')list=R.slice().sort(function(a,b){return b.updated_at.localeCompare(a.updated_at)||((b.featured?1:0)-(a.featured?1:0))}).slice(0,6);
+ else if(mode==='downloads')list=R.filter(function(r){return dlAccess(r).length}).slice(0,6);
  else if(mode.indexOf('cat:')===0){var cs=mode.slice(4).split(',');list=R.filter(function(r){return cs.indexOf(r.category)>-1}).slice(0,6);}
  el.innerHTML=list.map(card).join('');bind(el);
 });
@@ -179,8 +189,8 @@ if(detail){
   var main=r.resource_type==='local'?'<a class="btn" href="'+esc(r.local_file)+'" download>'+t('download')+'</a>':r.resource_type==='tool'?'<a class="btn" href="'+esc(withLang(r.official_url))+'">'+t('use_tool')+'</a>':'<a class="btn" href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer">'+t('visit')+' ↗</a>';
   var source=r.official_url?'<a href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.official_url)+'</a>':esc(r.local_file);
   detail.innerHTML=
-  '<div class="detail-hero reveal"><div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><p class="eyebrow">'+esc(catTitle(r.category))+' · '+esc(typeName(r))+'</p><h1>'+esc(rName(r))+'</h1><p class="sub">'+esc(rDesc(r))+'</p><div class="detail-actions">'+main+'<button class="btn ghost" data-fav="'+r.id+'" aria-pressed="'+on+'">'+(on?'★ '+t('faved'):'☆ '+t('fav'))+'</button></div></div>'+
-  '<div class="detail-grid"><div class="detail-card reveal"><h2>'+t('overview')+'</h2><p>'+esc(rDesc(r))+'</p><h3>'+(isZh()?'核心价值':'Highlights')+'</h3><p>'+(r.highlights||r.tags).map(function(x){return esc(enVal(x))}).join(' · ')+'</p><h3>'+(isZh()?'适用人群':'Who it is for')+'</h3><p>'+esc(isZh()?r.audience:r.audience_en)+'</p><h3>'+(isZh()?'如何开始':'How to start')+'</h3><p>'+esc(isZh()?r.how_to_start:r.how_to_start_en)+'</p><h3>'+(isZh()?'访问方式':'Access')+'</h3><p class="detail-actions">'+(r.access||[]).map(function(a){var lab={website:isZh()?'官方网站':'Official site',webapp:isZh()?'在线使用':'Use online',download:isZh()?'官方下载':'Official download',docs:isZh()?'官方文档':'Docs',apply:isZh()?'官方申请':'Apply',catalog:isZh()?'课程/产品目录':'Catalog',local:isZh()?'立即使用':'Use now'}[a.type]||a.type;var ext=/^https?:/.test(a.url);return '<a class="btn ghost" href="'+esc(ext?a.url:withLang(a.url))+'"'+(ext?' target="_blank" rel="noopener noreferrer"':'')+'>'+lab+'</a>'}).join('')+'<button class="btn ghost" id="shareBtn">'+(isZh()?'分享':'Share')+'</button></p><h3>FAQ</h3><p><strong>'+(isZh()?'免费吗？':'Is it free?')+'</strong> '+esc(enVal(r.pricing))+' — '+t('disclaimer')+'</p><p><strong>'+(isZh()?'谁能用？':'Who can use it?')+'</strong> '+esc(enVal(r.eligibility))+'</p></div>'+
+  '<div class="detail-hero reveal">'+coverHTML(r,true)+'<div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><p class="eyebrow">'+esc(catTitle(r.category))+' · '+esc(typeName(r))+'</p><h1>'+esc(rName(r))+'</h1><p class="sub">'+esc(rDesc(r))+'</p><div class="detail-actions">'+main+'<button class="btn ghost" data-fav="'+r.id+'" aria-pressed="'+on+'">'+(on?'★ '+t('faved'):'☆ '+t('fav'))+'</button></div></div>'+
+  '<div class="detail-grid"><div class="detail-card reveal"><h2>'+t('overview')+'</h2><p>'+esc(rDesc(r))+'</p><h3>'+(isZh()?'核心价值':'Highlights')+'</h3><p>'+(r.highlights||r.tags).map(function(x){return esc(enVal(x))}).join(' · ')+'</p><h3>'+(isZh()?'适用人群':'Who it is for')+'</h3><p>'+esc(isZh()?r.audience:r.audience_en)+'</p><h3>'+(isZh()?'如何开始':'How to start')+'</h3><p>'+esc(isZh()?r.how_to_start:r.how_to_start_en)+'</p><h3>'+(isZh()?'访问方式':'Access')+'</h3><p class="detail-actions">'+(r.access||[]).map(function(a){var lab={website:isZh()?'官方网站':'Official site',webapp:isZh()?'在线使用':'Use online',download:isZh()?'官方下载':'Official download',docs:isZh()?'官方文档':'Docs',apply:isZh()?'官方申请':'Apply',catalog:isZh()?'课程/产品目录':'Catalog',local:isZh()?'立即使用':'Use now'}[a.type]||a.type;var ext=/^https?:/.test(a.url);return '<a class="btn ghost" href="'+esc(ext?a.url:withLang(a.url))+'"'+(ext?' target="_blank" rel="noopener noreferrer"':'')+'>'+lab+'</a>'}).join('')+(function(){var m=/^https:\/\/github\.com\/([\w.-]+)\/([\w.-]+)\/?$/.exec(r.official_url||'');if(m)return '<a class="btn ghost" href="https://github.com/'+m[1]+'/'+m[2]+'/releases" target="_blank" rel="noopener noreferrer">GitHub Releases ↗</a>';if(r.resource_type==='external'&&!dlAccess(r).length)return '<span class="muted">'+(isZh()?'在线使用 · 本站未收录官方桌面客户端下载':'Use online · no official desktop download listed here')+'</span>';return ''})()+'<button class="btn ghost" id="shareBtn">'+(isZh()?'分享':'Share')+'</button></p><h3>FAQ</h3><p><strong>'+(isZh()?'免费吗？':'Is it free?')+'</strong> '+esc(enVal(r.pricing))+' — '+t('disclaimer')+'</p><p><strong>'+(isZh()?'谁能用？':'Who can use it?')+'</strong> '+esc(enVal(r.eligibility))+'</p></div>'+
   '<div class="detail-card reveal"><h2>'+t('meta')+'</h2><dl class="meta-list">'+
   '<div><dt>'+t('pricing')+'</dt><dd>'+esc(enVal(r.pricing))+'</dd></div>'+
   '<div><dt>'+t('eligibility')+'</dt><dd>'+esc(enVal(r.eligibility))+'</dd></div>'+
@@ -209,13 +219,13 @@ function initReveal(root){
  document.documentElement.classList.add('js-reveal');
  var io=new IntersectionObserver(function(entries){
   entries.forEach(function(en){
-   if(en.isIntersecting){
+   if(en.isIntersecting||en.boundingClientRect.top<0){
     var sibs=en.target.parentElement?Array.prototype.indexOf.call(en.target.parentElement.children,en.target):0;
-    en.target.style.setProperty('--reveal-delay',Math.min(sibs%3,2)*70+'ms');
+    en.target.style.setProperty('--reveal-delay',Math.min(sibs%6,5)*60+'ms');
     en.target.classList.add('in');io.unobserve(en.target);
    }
   });
- },{threshold:0,rootMargin:'0px 0px -4% 0px'});
+ },{threshold:0,rootMargin:'0px 0px -6% 0px'});
  els.forEach(function(e){if(e.getBoundingClientRect().height>window.innerHeight*1.4)e.classList.add('in');else io.observe(e)});
 }
 document.querySelectorAll('main section, .panel').forEach(function(s){if(!s.querySelector('.reveal'))s.classList.add('reveal')});
@@ -460,7 +470,7 @@ if(detail){
  }
 }
 function miniCard(r){
- return '<article class="card"><div class="row"><div class="icon">'+esc(r.icon)+'</div><button class="fav" data-fav="'+r.id+'" aria-label="fav">'+(get('pikerty-favs',[]).indexOf(r.id)>-1?'★':'☆')+'</button></div><h3><a href="resource.html?id='+encodeURIComponent(r.id)+'">'+esc(name(r))+'</a></h3><p>'+esc(desc(r))+'</p><div class="tags">'+r.tags.slice(0,3).map(function(t){return'#'+esc(t)}).join(' ')+'</div><div class="meta">'+esc(r.category)+' · '+esc(r.pricing)+'</div><div class="actions"><a href="resource.html?id='+encodeURIComponent(r.id)+'">'+L('详情','Details')+'</a></div></article>';
+ return '<article class="card">'+(window.__pikertyCover?window.__pikertyCover(r):'')+'<div class="row"><div class="icon">'+esc(r.icon)+'</div><button class="fav" data-fav="'+r.id+'" aria-label="fav">'+(get('pikerty-favs',[]).indexOf(r.id)>-1?'★':'☆')+'</button></div><h3><a href="resource.html?id='+encodeURIComponent(r.id)+'">'+esc(name(r))+'</a></h3><p>'+esc(desc(r))+'</p><div class="tags">'+r.tags.slice(0,3).map(function(t){return'#'+esc(t)}).join(' ')+'</div><div class="meta">'+esc(r.category)+' · '+esc(r.pricing)+'</div><div class="actions"><a href="resource.html?id='+encodeURIComponent(r.id)+'">'+L('详情','Details')+'</a></div></article>';
 }
 /* fav toggle for dynamically added cards */
 document.addEventListener('click',function(e){
@@ -654,4 +664,32 @@ if(grid){
  bar.querySelectorAll('[data-view]').forEach(function(b){b.onclick=function(){apply(b.dataset.view)}});
  apply(view==='list'?'list':'grid');
 }
+})();
+/* v10.0 download center */
+(function(){
+ var el=document.getElementById('dlPage');if(!el)return;
+ var R=window.PIKERTY_RESOURCES||[];
+ var zh=(document.documentElement.lang||'').indexOf('zh')===0;
+ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+ function dl(r){return (r.access||[]).filter(function(a){return a.type==='download'})}
+ function row(r){
+  var btns=dl(r).map(function(a){var ext=/^https?:/.test(a.url);return '<a class="btn" href="'+esc(a.url)+'"'+(ext?' target="_blank" rel="noopener noreferrer"':' download')+'>'+(zh?'官方下载':'Official download')+' ↓</a>'}).join('');
+  var m=/^https:\/\/github\.com\/([\w.-]+)\/([\w.-]+)\/?$/.exec(r.official_url||'');
+  if(m)btns+='<a class="btn ghost" href="https://github.com/'+m[1]+'/'+m[2]+'" target="_blank" rel="noopener noreferrer">GitHub '+(zh?'仓库':'repo')+' ↗</a><a class="btn ghost" href="https://github.com/'+m[1]+'/'+m[2]+'/releases" target="_blank" rel="noopener noreferrer">Releases ↗</a>';
+  if(r.official_url&&!/^https:\/\/github\.com\//.test(r.official_url))btns+='<a class="btn ghost" href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer">'+(zh?'官方网站':'Official site')+' ↗</a>';
+  if(!dl(r).length)btns+='<span class="muted">'+(zh?'在线使用 · 本站未收录官方桌面客户端下载':'Use online · no official desktop download listed here')+'</span>';
+  return '<article class="dl-row reveal"><div class="dl-main"><h3><a href="resource.html?id='+encodeURIComponent(r.id)+'">'+esc(r.name)+'</a></h3><p>'+esc(zh?r.description:(r.description_en||r.description))+'</p><p class="meta">'+esc(r.pricing)+' · '+esc(r.platform)+' · '+(zh?'核实 ':'Verified ')+esc(r.last_verified)+'</p></div><div class="dl-btns">'+btns+'</div></article>';
+ }
+ function render(q){
+  q=(q||'').trim().toLowerCase();
+  function hit(r){return !q||(r.name+' '+r.description+' '+r.category).toLowerCase().indexOf(q)>-1}
+  var withDl=R.filter(function(r){return dl(r).length&&hit(r)});
+  var soft=R.filter(function(r){return r.category==='software'&&!dl(r).length&&hit(r)});
+  el.innerHTML='<h2>'+(zh?'官方下载':'Official downloads')+' ('+withDl.length+')</h2><p class="sub">'+(zh?'只链接官方下载页，不托管安装包；平台与版本以官网为准。':'Links go to official download pages only; platforms and versions follow each official site.')+'</p>'+(withDl.map(row).join('')||'<p class="muted">'+(zh?'没有匹配项。':'No matches.')+'</p>')
+   +'<h2 style="margin-top:56px">'+(zh?'软件与在线使用':'Software & online use')+' ('+soft.length+')</h2><p class="sub">'+(zh?'以下为软件类资源，暂未收录官方下载入口时以在线使用/官网为准，不伪造下载按钮。':'Software resources; where no official download is listed, use online or via the official site.')+'</p>'+soft.map(row).join('');
+  el.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')});
+ }
+ var inp=document.getElementById('dlq');
+ if(inp)inp.addEventListener('input',function(){render(inp.value)});
+ render('');
 })();

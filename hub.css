@@ -704,3 +704,86 @@ body.view-list .card .tags{display:none}
 .hero .searchbar.search-morph .search-close{display:none}
 .hero .searchbar.search-morph:focus-within{border-color:var(--text)}
 .hero .searchbar.search-morph .search-go{flex:none;overflow:visible;white-space:nowrap}
+
+/* v10.0 full experience upgrade (2026-12-24)
+   Typography: centered hero, CJK-safe letter-spacing, clear scale.
+   Covers: generated brand preview panels (monogram + official domain +
+   official favicon when the site serves one, removed on error) — never
+   fake screenshots. Scroll: staggered transform/opacity reveal only.
+   Download center rows. Motion 160-800ms, reduced-motion respected. */
+:root{--fs-hero:clamp(46px,6vw,76px);--fs-h2:15px;--fs-body:16px;--cover-r:16px}
+body{font-size:var(--fs-body);letter-spacing:0}
+.hero{padding:112px 40px 64px;text-align:center}
+.hero h1{font-size:var(--fs-hero);line-height:1.16;letter-spacing:0;font-weight:700;
+  margin:0 auto 22px;max-width:12em;text-wrap:balance}
+.hero .sub{margin:0 auto;font-size:20px;line-height:1.7;max-width:36em}
+.hero .searchbar,.hero .searchbar.search-morph{margin:46px auto 20px;width:min(680px,100%)}
+.hero-stats{text-align:center}
+.quick,.hotkeys{justify-content:center}
+.hero .searchbar.search-morph{border-radius:18px;min-height:60px;
+  transition:border-color .25s var(--ease-out),box-shadow .3s var(--ease-out)}
+.hero .searchbar.search-morph:focus-within{border-color:var(--focusborder);box-shadow:var(--ring)}
+.searchbar input{letter-spacing:0}
+.btn,.searchbar button{transition:opacity .2s var(--ease-out),transform .16s var(--spring),border-color .25s var(--ease-out),background-color .3s var(--ease-out)}
+.btn:active,.searchbar button:active{transform:scale(.98)}
+:focus-visible{outline:2px solid var(--faint);outline-offset:3px}
+
+/* resource cover preview */
+.cover{position:relative;display:block;aspect-ratio:16/9.2;border-radius:var(--cover-r);
+  overflow:hidden;margin:0 0 20px;border:1px solid var(--rule);color:var(--text);
+  background:linear-gradient(135deg,color-mix(in srgb,var(--text) 9%,var(--bg)),var(--bg) 62%)}
+.cover::before{content:"";position:absolute;inset:0;opacity:.5;
+  background:radial-gradient(120% 90% at 88% -10%,color-mix(in srgb,var(--text) 16%,transparent),transparent 55%)}
+.cover-v1::before{background:radial-gradient(110% 90% at -10% 110%,color-mix(in srgb,var(--text) 16%,transparent),transparent 55%)}
+.cover-v2::before{background:repeating-linear-gradient(115deg,transparent 0 26px,color-mix(in srgb,var(--text) 6%,transparent) 26px 27px)}
+.cover-v3::before{background:radial-gradient(60% 60% at 50% 120%,color-mix(in srgb,var(--text) 18%,transparent),transparent 60%)}
+.cover-mono{position:absolute;inset-inline-start:22px;top:18px;font-size:52px;font-weight:700;
+  line-height:1;letter-spacing:-.02em;color:color-mix(in srgb,var(--text) 82%,transparent);
+  transition:transform .45s var(--ease-out)}
+.cover-meta{position:absolute;inset-inline:22px;bottom:16px;display:flex;flex-direction:column;gap:3px}
+.cover-name{font-size:16px;font-weight:650;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cover-dom{display:flex;align-items:center;gap:7px;font-size:12.5px;color:var(--muted)}
+.cover-fav{width:16px;height:16px;border-radius:4px;object-fit:contain}
+.cover-cat{position:absolute;top:16px;inset-inline-end:16px;font-size:11.5px;letter-spacing:.08em;
+  color:var(--muted);border:1px solid var(--rule);border-radius:999px;padding:3px 10px;
+  background:color-mix(in srgb,var(--bg) 72%,transparent)}
+@media(hover:hover) and (pointer:fine){
+  .card:hover .cover-mono{transform:translateY(-3px) scale(1.04)}
+  .cover:hover{opacity:1;border-color:var(--hoverborder)}
+}
+.cover-lg{aspect-ratio:21/9;margin:0 0 36px}
+.cover-lg .cover-mono{font-size:84px;inset-inline-start:32px;top:28px}
+.cover-lg .cover-meta{inset-inline:32px;bottom:24px}
+.cover-lg .cover-name{font-size:22px}
+body.view-list .cover{display:none}
+.detail-hero .icon{display:none}
+
+/* scroll reveal: gentle stagger, transform/opacity only */
+html.js-reveal .reveal{transform:translateY(28px);
+  transition:opacity .8s var(--ease-out),transform .8s var(--ease-out);
+  transition-delay:var(--reveal-delay,0ms)}
+html.js-reveal .reveal.in{transform:none}
+main>section.wrap>h2{letter-spacing:.1em}
+
+/* download center */
+.dl-row{display:grid;grid-template-columns:1fr auto;gap:20px 40px;align-items:center;
+  padding:26px 0;border-top:1px solid var(--rule)}
+.dl-row h3{margin:0 0 6px;font-size:19px;letter-spacing:-.015em}
+.dl-row p{margin:0 0 6px;color:var(--muted);font-size:15px;line-height:1.7;max-width:62ch}
+.dl-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;align-items:center}
+@media(max-width:760px){
+  .dl-row{grid-template-columns:1fr}
+  .dl-btns{justify-content:flex-start}
+  .hero{padding:76px 24px 48px}
+  .hero h1{font-size:44px}
+  .hero .sub{font-size:17.5px}
+  .cover-lg{aspect-ratio:16/10}
+  .cover-lg .cover-mono{font-size:56px}
+}
+@media(prefers-reduced-motion:reduce){
+  html.js-reveal .reveal{transition:none;transform:none;opacity:1}
+  .cover-mono{transition:none}
+}
+.hero .searchbar.search-morph .search-toggle{flex:0 0 54px;width:54px}
+.hero .searchbar.search-morph input{flex:1 1 auto;min-width:0}
+.hero .searchbar.search-morph .search-go{flex:0 0 auto}

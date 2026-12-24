@@ -17,6 +17,7 @@ PIKERTY 公益数字资源库：面向所有互联网用户开放的公益型数
 - 科研与学术、全球新闻与媒体、开发者与开源资源
 - 每项资源有独立详情页（`resource.html?id=...`），含来源、授权、费用、资格与核实日期
 - 站内工具为纯前端实现，输入只在访客浏览器内处理
+- 下载中心：`downloads.html`（官方下载页与 GitHub Releases 入口汇总，不托管安装包；无官方下载的资源标注在线使用）
 - 站内可下载资源：`downloads/pikerty-resource-index.csv`、`downloads/resource-submission-template.md`
 - 原创视觉资产：`assets/hero-art.svg`（全站黑白灰背景插画）、`assets/poster-cover.svg`（主题海报封面，首页展示并作分享封面）
 
