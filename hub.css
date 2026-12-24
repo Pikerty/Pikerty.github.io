@@ -918,3 +918,25 @@ footer{font-size:15px;line-height:1.92;margin-top:152px;padding:92px 0 80px}
   footer{margin-top:104px;padding:68px 0 60px}
 }
 @media(max-width:1400px){.top nav{justify-content:flex-start;gap:22px}}
+
+/* v15.0 stage3: 5-item nav + more menu, one-line footer, hero positioning */
+.top nav{overflow:visible}
+.morewrap{position:relative;display:inline-flex}
+.morebtn{font:inherit;font-size:13.5px;color:var(--muted);background:none;border:0;cursor:pointer;padding:8px 2px;transition:color .2s var(--ease-out),transform .18s var(--ease-press)}
+.morebtn:hover,.morebtn.current{color:var(--text)}
+.morebtn:active{transform:scale(.97);opacity:.85}
+.morebtn:focus-visible{outline:2px solid var(--focus-ring,#8e8e93);outline-offset:3px;border-radius:6px}
+.moremenu{position:absolute;top:calc(100% + 10px);right:0;z-index:60;min-width:210px;padding:8px;
+ background:var(--surface,#1c1c1e);border:1px solid var(--divider);border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.28)}
+.moremenu[hidden]{display:none}
+.moremenu a{display:block;padding:9px 12px;border-radius:9px;font-size:14px;color:var(--muted);white-space:nowrap}
+.moremenu a:hover,.moremenu a:focus-visible{color:var(--text);background:var(--surface-muted,rgba(127,127,127,.14));opacity:1}
+.moremenu a[aria-current="page"]{color:var(--text);font-weight:600}
+.hero-pos{margin-top:10px;font-size:15px;color:var(--muted);letter-spacing:.01em}
+.foot-one{display:block;text-align:center}
+.foot-one p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.7}
+@media(max-width:760px){
+ .top nav{gap:18px}
+ .moremenu{position:fixed;left:16px;right:16px;top:auto;max-height:62vh;overflow:auto}
+ .moremenu a{padding:12px}
+}

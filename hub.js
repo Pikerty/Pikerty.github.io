@@ -137,6 +137,7 @@ document.querySelectorAll('[data-render]').forEach(function(el){
  var mode=el.dataset.render,list=[];
  if(mode==='featured')list=R.filter(function(r){return r.featured}).slice(0,6);
  else if(mode==='free')list=R.filter(function(r){return /免费/.test(r.pricing)}).slice(0,6);else if(mode==='latest')list=R.slice().sort(function(a,b){return b.updated_at.localeCompare(a.updated_at)||((b.featured?1:0)-(a.featured?1:0))}).slice(0,6);
+ else if(mode==='expiring'){var today=new Date(),soon=new Date(Date.now()+30*864e5).toISOString().slice(0,10),td=today.toISOString().slice(0,10);list=R.filter(function(r){return r.expires_at&&r.expires_at>=td&&r.expires_at<=soon}).sort(function(a,b){return a.expires_at.localeCompare(b.expires_at)}).slice(0,6);var ee=document.getElementById('expiringEmpty');if(ee)ee.hidden=list.length>0;}
  else if(mode==='downloads')list=R.filter(function(r){return dlAccess(r).length}).slice(0,6);
  else if(mode.indexOf('cat:')===0){var cs=mode.slice(4).split(',');list=R.filter(function(r){return cs.indexOf(r.category)>-1}).slice(0,6);}
  el.innerHTML=list.map(card).join('');bind(el);
@@ -238,6 +239,7 @@ initReveal(document);
 })();
 /* v5.1 creator social links in footer (all pages) */
 (function(){
+ return; /* v15: footer reduced to one author line, social bar retired */
  var foot=document.querySelector('footer .foot');if(!foot||document.querySelector('.foot-social'))return;
  var L={'zh-CN':'关注创作者','zh-TW':'關注創作者',en:'Follow the creator',ja:'クリエイターをフォロー',ko:'크리에이터 팔로우',es:'Sigue al creador',pt:'Siga o criador',fr:'Suivre le créateur',de:'Ersteller folgen',ru:'Подписаться на автора',ar:'تابع المنشئ',hi:'निर्माता को फॉलो करें'};
  var lang=document.documentElement.lang||'zh-CN';
@@ -400,15 +402,7 @@ function byId(id){return R.find(function(r){return r.id===id})}
 function get(k,d){try{return JSON.parse(localStorage.getItem(k)||JSON.stringify(d))}catch(e){return d}}
 function set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 function priceGroup(r){var p=r.pricing||'';if(/学生|教育/.test(p))return'student';if(p==='完全免费'||p==='开源')return'free';if(/免费/.test(p))return'freemium';return'paid'}
-/* nav + footer additions */
-var nav=document.querySelector('.top nav');
-if(nav&&!nav.querySelector('[href^="discover"]')){
- [['discover.html',L('发现','Discover')],['library.html',L('我的资源库','My Library')],['submit.html',L('提交资源','Submit')]].forEach(function(x){
-  var a=document.createElement('a');a.href=x[0]+(lang?'?lang='+encodeURIComponent(lang):'');a.textContent=x[1];nav.appendChild(a);});
-}
-var foot=document.querySelector('.foot div:nth-child(2)');
-if(foot){[['discover.html',L('发现中心','Discover')],['library.html',L('我的资源库','My Library')],['submit.html',L('提交 / 反馈','Submit / Report')],['https://github.com/Pikerty/Pikerty.github.io/blob/main/CHANGELOG.md','Changelog ↗']].forEach(function(x){
- var a=document.createElement('a');a.href=x[0];a.textContent=x[1];if(/^https/.test(x[0])){a.target='_blank';a.rel='noopener noreferrer'}foot.appendChild(a);});}
+/* v15: nav is static 5-item (AI/学习/福利/工具/更多), no appended entries */
 /* compare + later buttons on cards (delegated enhancement) */
 function enhance(root){
  (root||document).querySelectorAll('.card').forEach(function(c){
@@ -728,4 +722,39 @@ if(grid){
    haptic(f.querySelector('button[type="submit"]'),[12,40,12]);
   }
  });
+})();
+
+/* v15.0 stage3: 5-item nav "more" menu + nav labels */
+(function(){
+"use strict";
+var zh=(document.documentElement.lang||'').indexOf('zh')===0;
+var labels={ai:'AI',learn:zh?'学习':'Learn',benefits:zh?'福利':'Benefits',tools:zh?'工具':'Tools',more:zh?'更多':'More'};
+document.querySelectorAll('[data-nav]').forEach(function(el){
+ if(labels[el.dataset.nav])el.textContent=labels[el.dataset.nav];});
+var menuNames={'life.html':['生活','Life'],'humanities.html':['人文','Humanities'],'finance.html':['金融','Finance'],
+ 'abroad.html':['出国','Abroad'],'certificates.html':['证书','Certificates'],'research.html':['科研学术','Research'],
+ 'developer.html':['开发者','Developer'],'software.html':['软件','Software'],'browser.html':['浏览器与扩展','Browser'],
+ 'utilities.html':['实用服务','Utilities'],'news.html':['新闻媒体','News'],
+ 'resources.html':['全部资源 · 发现','All resources · Discover'],'library.html':['我的资源库 · 收藏','My Library · Favorites'],
+ 'downloads.html':['下载中心','Downloads'],'submit.html':['提交资源 / 反馈','Submit / Report'],'about.html':['关于本站','About']};
+var page=(location.pathname.split('/').pop()||'index.html').toLowerCase();
+document.querySelectorAll('.moremenu a').forEach(function(a){
+ var href=(a.getAttribute('href')||'').split('?')[0];
+ if(menuNames[href])a.textContent=menuNames[href][zh?0:1];
+ if(href===page)a.setAttribute('aria-current','page');});
+var btn=document.querySelector('.morebtn'),menu=document.querySelector('.moremenu');
+if(!btn||!menu)return;
+if(menu.querySelector('[aria-current="page"]'))btn.classList.add('current');
+function close(focus){menu.hidden=true;btn.setAttribute('aria-expanded','false');if(focus)btn.focus()}
+btn.addEventListener('click',function(e){e.stopPropagation();
+ var open=menu.hidden;menu.hidden=!open;btn.setAttribute('aria-expanded',String(open));
+ if(open){var first=menu.querySelector('a');if(first)first.focus({preventScroll:true})}});
+document.addEventListener('click',function(e){if(!menu.hidden&&!menu.contains(e.target))close(false)});
+document.addEventListener('keydown',function(e){
+ if(menu.hidden)return;
+ var items=Array.prototype.slice.call(menu.querySelectorAll('a'));
+ var i=items.indexOf(document.activeElement);
+ if(e.key==='Escape'){close(true)}
+ else if(e.key==='ArrowDown'){e.preventDefault();(items[i+1]||items[0]).focus()}
+ else if(e.key==='ArrowUp'){e.preventDefault();(items[i-1]||items[items.length-1]).focus()}});
 })();
