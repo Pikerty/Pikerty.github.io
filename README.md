@@ -52,3 +52,4 @@ GitHub Pages 静态部署，纯 HTML + CSS + JavaScript，无付费 API、无后
 - v8.0 PIKERTY 3.0（2026-12-24）：Ctrl+K 命令面板、高级筛选 URL 同步、资源比较、发现中心（discover.html）、我的资源库（library.html，收藏夹/备份导入导出）、提交与反馈（submit.html + Issue 模板）、密码生成器与大小写转换（共 19 工具）。
 - v11.0（2026-12-24）：设计变量体系、正文行高 1.7、统一按压反馈、WCAG AA 对比度、触感反馈（震动+pulse 视觉替代）、safe-area；分支 PR #2 合并上线。
 - v12.0（2026-12-24）：字体排版清晰化——正文 17px/行高 1.9、Hero 与区块/卡片间距整体放宽、辅助文字对比度提高。
+- v13.0 阶段1（2026-12-25）：pricing 写法 15 种统一为 7 种（细节保留在资格说明）、123 条外链全量检测并修复 1 条真死链、GitHub Actions 自动生成 PNG 分享封面、Lighthouse 本地基线性能 89/无障碍 100/SEO 100。

@@ -2,144 +2,144 @@ id,name,category,description,official_url,pricing,language,last_verified
 chatgpt,ChatGPT,ai,OpenAI 的通用 AI 助手，写作、编程、分析与多模态对话。,https://chatgpt.com,免费+付费,多语言,2026-12-22
 claude,Claude,ai,Anthropic 的 AI 助手，长文本与代码能力强。,https://claude.ai,免费+付费,多语言,2026-12-22
 gemini,Gemini,ai,Google 的 AI 助手，与搜索和 Workspace 结合。,https://gemini.google.com,免费+付费,多语言,2026-12-22
-deepseek,DeepSeek,ai,国产开源大模型与对话服务，推理能力突出。,https://www.deepseek.com,免费,中文/英文,2026-12-22
+deepseek,DeepSeek,ai,国产开源大模型与对话服务，推理能力突出。,https://www.deepseek.com,完全免费,中文/英文,2026-12-22
 perplexity,Perplexity,ai,带引用的 AI 搜索，适合查资料溯源。,https://www.perplexity.ai,免费+付费,多语言,2026-12-22
 grok,Grok,ai,xAI 的 AI 助手，与 X 平台信息结合。,https://grok.com,免费+付费,多语言,2026-12-22
 notebooklm,NotebookLM,ai,Google 的资料研读工具，上传文档生成摘要与播客。,https://notebooklm.google.com,免费+付费,多语言,2026-12-22
 cursor,Cursor,ai,AI 原生代码编辑器，结对编程。,https://cursor.com,免费+付费,英文,2026-12-22
 windsurf,Windsurf,ai,AI 编程 IDE，智能体式改代码。,https://windsurf.com,免费+付费,英文,2026-12-22
 hugging-face,Hugging Face,ai,开源模型与数据集平台，模型试玩与托管。,https://huggingface.co,免费+付费,英文,2026-12-22
-google-chrome,Google Chrome,browser,主流浏览器，扩展生态最丰富。,https://www.google.com/chrome/,免费,多语言,2026-12-22
-microsoft-edge,Microsoft Edge,browser,微软浏览器，内置 AI 与垂直标签页。,https://www.microsoft.com/edge,免费,多语言,2026-12-22
-firefox,Firefox,browser,Mozilla 开源浏览器，重视隐私。,https://www.mozilla.org/firefox/,免费,多语言,2026-12-22
-chrome-web-store,Chrome Web Store,browser,Chrome 扩展与主题官方商店。,https://chromewebstore.google.com,免费,多语言,2026-12-22
-ublock-origin,uBlock Origin,browser,高效广告与跟踪拦截扩展。,https://github.com/gorhill/uBlock,免费,多语言,2026-12-22
+google-chrome,Google Chrome,browser,主流浏览器，扩展生态最丰富。,https://www.google.com/chrome/,完全免费,多语言,2026-12-22
+microsoft-edge,Microsoft Edge,browser,微软浏览器，内置 AI 与垂直标签页。,https://www.microsoft.com/edge,完全免费,多语言,2026-12-22
+firefox,Firefox,browser,Mozilla 开源浏览器，重视隐私。,https://www.mozilla.org/firefox/,完全免费,多语言,2026-12-22
+chrome-web-store,Chrome Web Store,browser,Chrome 扩展与主题官方商店。,https://chromewebstore.google.com,完全免费,多语言,2026-12-22
+ublock-origin,uBlock Origin,browser,高效广告与跟踪拦截扩展。,https://github.com/gorhill/uBlock,完全免费,多语言,2026-12-22
 bitwarden,Bitwarden,browser,开源密码管理器，跨平台同步。,https://bitwarden.com,免费+付费,多语言,2026-12-22
-privacy-badger,Privacy Badger,browser,EFF 的自动跟踪拦截扩展。,https://privacybadger.org,免费,多语言,2026-12-22
+privacy-badger,Privacy Badger,browser,EFF 的自动跟踪拦截扩展。,https://privacybadger.org,完全免费,多语言,2026-12-22
 figma,Figma,software,协作式界面设计工具，浏览器即可用。,https://www.figma.com,免费+付费,英文,2026-12-22
 notion,Notion,software,笔记、文档与项目管理一体。,https://www.notion.com,免费+付费,多语言,2026-12-22
 obsidian,Obsidian,software,本地优先的双向链接笔记。,https://obsidian.md,免费+付费,多语言,2026-12-22
-vs-code,VS Code,software,微软开源代码编辑器，插件生态庞大。,https://code.visualstudio.com,免费,多语言,2026-12-22
-github-desktop,GitHub Desktop,software,GitHub 官方桌面客户端，图形化 Git。,https://desktop.github.com,免费,英文,2026-12-22
+vs-code,VS Code,software,微软开源代码编辑器，插件生态庞大。,https://code.visualstudio.com,完全免费,多语言,2026-12-22
+github-desktop,GitHub Desktop,software,GitHub 官方桌面客户端，图形化 Git。,https://desktop.github.com,完全免费,英文,2026-12-22
 davinci-resolve,DaVinci Resolve,software,专业剪辑与调色，免费版功能完整。,https://www.blackmagicdesign.com/products/davinciresolve,免费+付费,多语言,2026-12-22
-audacity,Audacity,software,开源音频录制与编辑。,https://www.audacityteam.org,免费,多语言,2026-12-22
-bbc,BBC,news,英国广播公司，国际新闻与纪录片。,https://www.bbc.com,免费,英文/多语言,2026-12-22
+audacity,Audacity,software,开源音频录制与编辑。,https://www.audacityteam.org,完全免费,多语言,2026-12-22
+bbc,BBC,news,英国广播公司，国际新闻与纪录片。,https://www.bbc.com,完全免费,英文/多语言,2026-12-22
 reuters,Reuters,news,路透社，全球财经与突发新闻。,https://www.reuters.com,免费+付费,英文,2026-12-22
-associated-press,Associated Press,news,美联社，全球通讯社新闻。,https://apnews.com,免费,英文,2026-12-22
-the-guardian,The Guardian,news,英国《卫报》，开放阅读。,https://www.theguardian.com,免费,英文,2026-12-22
-financial-times,Financial Times,news,英国《金融时报》，财经深度报道。,https://www.ft.com,付费订阅,英文,2026-12-22
-the-new-york-times,The New York Times,news,《纽约时报》，国际与深度报道。,https://www.nytimes.com,付费订阅,英文,2026-12-22
-bloomberg,Bloomberg,news,彭博，全球财经市场资讯。,https://www.bloomberg.com,付费订阅,英文,2026-12-22
-r32,新华社,news,中国国家通讯社官方网站。,https://www.news.cn,免费,中文,2026-12-22
-r33,央视新闻,news,中央广播电视总台新闻频道。,https://news.cctv.com,免费,中文,2026-12-22
+associated-press,Associated Press,news,美联社，全球通讯社新闻。,https://apnews.com,完全免费,英文,2026-12-22
+the-guardian,The Guardian,news,英国《卫报》，开放阅读。,https://www.theguardian.com,完全免费,英文,2026-12-22
+financial-times,Financial Times,news,英国《金融时报》，财经深度报道。,https://www.ft.com,付费,英文,2026-12-22
+the-new-york-times,The New York Times,news,《纽约时报》，国际与深度报道。,https://www.nytimes.com,付费,英文,2026-12-22
+bloomberg,Bloomberg,news,彭博，全球财经市场资讯。,https://www.bloomberg.com,付费,英文,2026-12-22
+r32,新华社,news,中国国家通讯社官方网站。,https://www.news.cn,完全免费,中文,2026-12-22
+r33,央视新闻,news,中央广播电视总台新闻频道。,https://news.cctv.com,完全免费,中文,2026-12-22
 r34,财新,news,财经新闻与深度调查报道。,https://www.caixin.com,免费+付费,中文,2026-12-22
-r35,澎湃新闻,news,时政与思想类新闻媒体。,https://www.thepaper.cn,免费,中文,2026-12-22
+r35,澎湃新闻,news,时政与思想类新闻媒体。,https://www.thepaper.cn,完全免费,中文,2026-12-22
 r36,联合早报,news,新加坡华文媒体，国际视角。,https://www.zaobao.com.sg,免费+付费,中文,2026-12-22
-google-scholar,Google Scholar,research,学术文献检索，引用追踪。,https://scholar.google.com,免费,多语言,2026-12-22
-arxiv,arXiv,research,预印本论文库，物理、数学、计算机。,https://arxiv.org,免费,英文,2026-12-22
+google-scholar,Google Scholar,research,学术文献检索，引用追踪。,https://scholar.google.com,完全免费,多语言,2026-12-22
+arxiv,arXiv,research,预印本论文库，物理、数学、计算机。,https://arxiv.org,完全免费,英文,2026-12-22
 nature,Nature,research,顶级综合科学期刊。,https://www.nature.com,免费+付费,英文,2026-12-22
 science,Science,research,美国科学促进会期刊。,https://www.science.org,免费+付费,英文,2026-12-22
-pubmed,PubMed,research,生物医学文献数据库，免费检索。,https://pubmed.ncbi.nlm.nih.gov,免费,英文,2026-12-22
-semantic-scholar,Semantic Scholar,research,AI 驱动的学术搜索与引用图谱。,https://www.semanticscholar.org,免费,英文,2026-12-22
-ieee-xplore,IEEE Xplore,research,电气电子与计算机工程文献库。,https://ieeexplore.ieee.org,付费/机构订阅,英文,2026-12-22
-acm-digital-library,ACM Digital Library,research,计算机科学文献库。,https://dl.acm.org,付费/机构订阅,英文,2026-12-22
+pubmed,PubMed,research,生物医学文献数据库，免费检索。,https://pubmed.ncbi.nlm.nih.gov,完全免费,英文,2026-12-22
+semantic-scholar,Semantic Scholar,research,AI 驱动的学术搜索与引用图谱。,https://www.semanticscholar.org,完全免费,英文,2026-12-22
+ieee-xplore,IEEE Xplore,research,电气电子与计算机工程文献库。,https://ieeexplore.ieee.org,付费,英文,2026-12-22
+acm-digital-library,ACM Digital Library,research,计算机科学文献库。,https://dl.acm.org,付费,英文,2026-12-22
 springer-nature,Springer Nature,research,大型学术出版平台。,https://link.springer.com,免费+付费,英文,2026-12-22
-sciencedirect,ScienceDirect,research,Elsevier 期刊与图书平台。,https://www.sciencedirect.com,付费/机构订阅,英文,2026-12-22
+sciencedirect,ScienceDirect,research,Elsevier 期刊与图书平台。,https://www.sciencedirect.com,付费,英文,2026-12-22
 jstor,JSTOR,research,人文社科期刊与图书档案。,https://www.jstor.org,免费+付费,英文,2026-12-22
-r48,中国知网,research,中文学术期刊、学位论文数据库。,https://www.cnki.net,付费/机构订阅,中文,2026-12-22
-r49,万方数据,research,中文学术与学位论文数据库。,https://www.wanfangdata.com.cn,付费/机构订阅,中文,2026-12-22
+r48,中国知网,research,中文学术期刊、学位论文数据库。,https://www.cnki.net,付费,中文,2026-12-22
+r49,万方数据,research,中文学术与学位论文数据库。,https://www.wanfangdata.com.cn,付费,中文,2026-12-22
 github,GitHub,developer,全球最大的代码托管与协作平台。,https://github.com,免费+付费,英文,2026-12-22
 gitlab,GitLab,developer,DevOps 与代码托管平台。,https://gitlab.com,免费+付费,英文,2026-12-22
-stack-overflow,Stack Overflow,developer,程序员问答社区。,https://stackoverflow.com,免费,英文,2026-12-22
-mdn-web-docs,MDN Web Docs,developer,Mozilla 的 Web 开发权威文档。,https://developer.mozilla.org,免费,多语言,2026-12-22
+stack-overflow,Stack Overflow,developer,程序员问答社区。,https://stackoverflow.com,完全免费,英文,2026-12-22
+mdn-web-docs,MDN Web Docs,developer,Mozilla 的 Web 开发权威文档。,https://developer.mozilla.org,完全免费,多语言,2026-12-22
 w3schools,W3Schools,developer,入门友好的 Web 技术教程。,https://www.w3schools.com,免费+付费,英文,2026-12-22
 vercel,Vercel,developer,前端部署与托管平台。,https://vercel.com,免费+付费,英文,2026-12-22
 cloudflare,Cloudflare,developer,CDN、DNS 与边缘计算平台。,https://www.cloudflare.com,免费+付费,多语言,2026-12-22
 docker,Docker,developer,容器化开发与部署工具。,https://www.docker.com,免费+付费,英文,2026-12-22
 npm,npm,developer,JavaScript 包注册表。,https://www.npmjs.com,免费+付费,英文,2026-12-22
-pypi,PyPI,developer,Python 包索引。,https://pypi.org,免费,英文,2026-12-22
+pypi,PyPI,developer,Python 包索引。,https://pypi.org,完全免费,英文,2026-12-22
 coursera,Coursera,courses,大学与企业在线课程平台。,https://www.coursera.org,免费+付费,多语言,2026-12-22
 edx,edX,courses,哈佛、MIT 等高校在线课程。,https://www.edx.org,免费+付费,英文,2026-12-22
-mit-opencourseware,MIT OpenCourseWare,courses,MIT 全部课程资料免费公开。,https://ocw.mit.edu,免费,英文,2026-12-22
-khan-academy,Khan Academy,courses,免费基础教育与练习。,https://www.khanacademy.org,免费,多语言,2026-12-22
-freecodecamp,freeCodeCamp,courses,免费编程课程与认证。,https://www.freecodecamp.org,免费,英文,2026-12-22
+mit-opencourseware,MIT OpenCourseWare,courses,MIT 全部课程资料免费公开。,https://ocw.mit.edu,完全免费,英文,2026-12-22
+khan-academy,Khan Academy,courses,免费基础教育与练习。,https://www.khanacademy.org,完全免费,多语言,2026-12-22
+freecodecamp,freeCodeCamp,courses,免费编程课程与认证。,https://www.freecodecamp.org,完全免费,英文,2026-12-22
 mooc,中国大学 MOOC,courses,国内高校慕课平台。,https://www.icourse163.org,免费+付费,中文,2026-12-22
-r66,国家智慧教育公共服务平台,courses,教育部官方教育资源平台。,https://www.smartedu.cn,免费,中文,2026-12-22
+r66,国家智慧教育公共服务平台,courses,教育部官方教育资源平台。,https://www.smartedu.cn,完全免费,中文,2026-12-22
 deepl,DeepL,utilities,高质量机器翻译。,https://www.deepl.com/translator,免费+付费,多语言,2026-12-22
-google,Google 翻译,utilities,多语言翻译与图片翻译。,https://translate.google.com,免费,多语言,2026-12-22
+google,Google 翻译,utilities,多语言翻译与图片翻译。,https://translate.google.com,完全免费,多语言,2026-12-22
 tinypng,TinyPNG,utilities,图片压缩，保真度高。,https://tinypng.com,免费+付费,英文,2026-12-22
-squoosh,Squoosh,utilities,Google 的本地图片压缩与格式转换。,https://squoosh.app,免费,英文,2026-12-22
+squoosh,Squoosh,utilities,Google 的本地图片压缩与格式转换。,https://squoosh.app,完全免费,英文,2026-12-22
 ilovepdf,iLovePDF,utilities,PDF 合并、拆分、转换工具集。,https://www.ilovepdf.com,免费+付费,多语言,2026-12-22
-time-is,time.is,utilities,精确时间与时区对照。,https://time.is,免费,多语言,2026-12-22
+time-is,time.is,utilities,精确时间与时区对照。,https://time.is,完全免费,多语言,2026-12-22
 wolframalpha,WolframAlpha,utilities,计算知识引擎，数学与科学。,https://www.wolframalpha.com,免费+付费,英文,2026-12-22
 coolors,Coolors,utilities,配色方案生成器。,https://coolors.co,免费+付费,英文,2026-12-22
-harvard-online,Harvard Online,courses,哈佛大学在线课程入口，含免费与付费课程，证书条件以课程页为准。,https://online-learning.harvard.edu,免费旁听/付费证书,英文,2026-12-22
-stanford-online,Stanford Online,courses,斯坦福大学在线学习平台，课程与专业证书项目。,https://online.stanford.edu,免费/付费,英文,2026-12-22
-yale-open-courses,Yale Open Courses,courses,耶鲁大学开放课程，免费观看完整课程材料。,https://oyc.yale.edu,免费,英文,2026-12-22
-openlearn,OpenLearn,courses,英国开放大学免费学习平台，含免费课程与结业声明。,https://www.open.edu/openlearn,免费,英文,2026-12-22
-google-career-certificates,Google Career Certificates,certificates,Google 职业证书项目，面向数据、IT、项目管理等方向，费用与助学金以官网为准。,https://grow.google/certificates,付费/助学金,多语言,2026-12-22
-microsoft-learn,Microsoft Learn,certificates,微软官方学习平台，免费学习路径与付费认证考试。,https://learn.microsoft.com/training,免费学习/付费考试,多语言,2026-12-22
-aws-skill-builder,AWS Skill Builder,certificates,亚马逊云官方培训，含免费数字课程与付费订阅。,https://skillbuilder.aws,免费/付费,多语言,2026-12-22
-cisco-networking-academy,Cisco Networking Academy,certificates,思科网络学院，网络、网络安全与编程课程。,https://www.netacad.com,免费/机构课程,多语言,2026-12-22
-ibm-skillsbuild,IBM SkillsBuild,certificates,IBM 免费技能学习平台，含 AI、数据与网络安全课程。,https://skillsbuild.org,免费,多语言,2026-12-22
-hubspot-academy,HubSpot Academy,certificates,HubSpot 免费营销与销售课程及证书。,https://academy.hubspot.com,免费,多语言,2026-12-22
-github-student-developer-pack,GitHub Student Developer Pack,benefits,学生开发者福利包，含多家开发工具权益，需学生身份认证。,https://education.github.com/pack,学生免费,英文,2026-12-22
-jetbrains,JetBrains 学生计划,benefits,JetBrains IDE 学生免费授权，需学生身份或学校邮箱认证。,https://www.jetbrains.com/community/education,学生免费,多语言,2026-12-22
-microsoft,Microsoft 教育优惠,benefits,微软教育产品与优惠入口，资格与地区以官网为准。,https://www.microsoft.com/education,教育优惠,多语言,2026-12-22
-autodesk,Autodesk 教育计划,benefits,Autodesk 软件教育授权，面向符合条件的学生与教师。,https://www.autodesk.com/education,教育免费,多语言,2026-12-22
+harvard-online,Harvard Online,courses,哈佛大学在线课程入口，含免费与付费课程，证书条件以课程页为准。,https://online-learning.harvard.edu,免费学习，证书/考试付费,英文,2026-12-22
+stanford-online,Stanford Online,courses,斯坦福大学在线学习平台，课程与专业证书项目。,https://online.stanford.edu,免费+付费,英文,2026-12-22
+yale-open-courses,Yale Open Courses,courses,耶鲁大学开放课程，免费观看完整课程材料。,https://oyc.yale.edu,完全免费,英文,2026-12-22
+openlearn,OpenLearn,courses,英国开放大学免费学习平台，含免费课程与结业声明。,https://www.open.edu/openlearn,完全免费,英文,2026-12-22
+google-career-certificates,Google Career Certificates,certificates,Google 职业证书项目，面向数据、IT、项目管理等方向，费用与助学金以官网为准。,https://grow.google/certificates,付费,多语言,2026-12-22
+microsoft-learn,Microsoft Learn,certificates,微软官方学习平台，免费学习路径与付费认证考试。,https://learn.microsoft.com/training,免费学习，证书/考试付费,多语言,2026-12-22
+aws-skill-builder,AWS Skill Builder,certificates,亚马逊云官方培训，含免费数字课程与付费订阅。,https://skillbuilder.aws,免费+付费,多语言,2026-12-22
+cisco-networking-academy,Cisco Networking Academy,certificates,思科网络学院，网络、网络安全与编程课程。,https://www.netacad.com,免费+付费,多语言,2026-12-22
+ibm-skillsbuild,IBM SkillsBuild,certificates,IBM 免费技能学习平台，含 AI、数据与网络安全课程。,https://skillsbuild.org,完全免费,多语言,2026-12-22
+hubspot-academy,HubSpot Academy,certificates,HubSpot 免费营销与销售课程及证书。,https://academy.hubspot.com,完全免费,多语言,2026-12-22
+github-student-developer-pack,GitHub Student Developer Pack,benefits,学生开发者福利包，含多家开发工具权益，需学生身份认证。,https://education.github.com/pack,学生/教育免费,英文,2026-12-22
+jetbrains,JetBrains 学生计划,benefits,JetBrains IDE 学生免费授权，需学生身份或学校邮箱认证。,https://www.jetbrains.com/community/education,学生/教育免费,多语言,2026-12-22
+microsoft,Microsoft 教育优惠,benefits,微软教育产品与优惠入口，资格与地区以官网为准。,https://www.microsoft.com/education,学生/教育优惠,多语言,2026-12-22
+autodesk,Autodesk 教育计划,benefits,Autodesk 软件教育授权，面向符合条件的学生与教师。,https://www.autodesk.com/education,学生/教育免费,多语言,2026-12-22
 model-context-protocol,Model Context Protocol,ai,MCP 开放协议官方站，连接 AI 应用与外部工具和数据。,https://modelcontextprotocol.io,开源,英文,2026-12-22
-ollama,Ollama,ai,本地运行开源大模型的工具，官方下载与模型库。,https://ollama.com,免费,英文,2026-12-22
-libreoffice,LibreOffice,software,免费开源办公套件，官方下载。,https://www.libreoffice.org,免费,多语言,2026-12-22
-blender,Blender,software,免费开源 3D 创作套件，官方下载。,https://www.blender.org,免费,多语言,2026-12-22
-obs-studio,OBS Studio,software,免费开源直播与录屏软件，官方下载。,https://obsproject.com,免费,多语言,2026-12-22
-tool-json,JSON 格式化,tools,站内格式化、压缩与校验 JSON。,tools.html#json,免费,中文,2026-12-22
-tool-markdown,Markdown 预览,tools,站内编辑并预览 Markdown。,tools.html#markdown,免费,中文,2026-12-22
-tool-html,HTML 预览,tools,站内预览 HTML 代码效果。,tools.html#html,免费,中文,2026-12-22
-tool-gradient,CSS 渐变生成器,tools,生成 CSS 渐变代码。,tools.html#gradient,免费,中文,2026-12-22
-tool-image,图片压缩与转换,tools,浏览器本地压缩并转换图片格式，不上传服务器。,tools.html#image,免费,中文,2026-12-22
-tool-password,密码强度检测,tools,本地检测密码强度，不保存密码。,tools.html#password,免费,中文,2026-12-22
-tool-timestamp,时间戳转换,tools,Unix 时间戳与日期互转。,tools.html#timestamp,免费,中文,2026-12-22
-tool-unit,单位换算,tools,长度、重量与温度换算。,tools.html#unit,免费,中文,2026-12-22
-tool-base,进制转换,tools,二进制、八进制、十进制、十六进制互转。,tools.html#base,免费,中文,2026-12-22
-tool-diff,文本比较,tools,逐行比较两段文本差异。,tools.html#diff,免费,中文,2026-12-22
-tool-count,字数统计,tools,统计字数、字符与行数。,tools.html#count,免费,中文,2026-12-22
-tool-regex,正则表达式测试,tools,本地测试正则匹配。,tools.html#regex,免费,中文,2026-12-22
-tool-base64,Base64 编解码,tools,Base64 编码与解码。,tools.html#base64,免费,中文,2026-12-22
-tool-url,URL 编解码,tools,URL 编码与解码。,tools.html#url,免费,中文,2026-12-22
-tool-color,颜色选择器,tools,取色并转换 HEX/RGB。,tools.html#color,免费,中文,2026-12-22
-tool-calc,在线计算器,tools,基础四则运算计算器。,tools.html#calc,免费,中文,2026-12-22
-resource-index-csv,PIKERTY 资源索引 CSV,developer,本站资源目录的可下载 CSV 索引，便于离线查阅与二次整理。,,免费,中文,2026-12-22
-figma-education,Figma 教育计划,benefits,Figma 教育版计划，需符合教育资格。,https://www.figma.com/education,教育免费,多语言,2026-12-22
-cloudflare-free,Cloudflare 免费计划,benefits,Cloudflare 免费 CDN、DNS 与安全服务层。,https://www.cloudflare.com/plans/free,免费层,多语言,2026-12-22
-tool-hash,文本哈希 SHA-256,tools,本地计算文本 SHA-256，不上传。,tools.html#hash,免费,多语言,2026-12-22
+ollama,Ollama,ai,本地运行开源大模型的工具，官方下载与模型库。,https://ollama.com,完全免费,英文,2026-12-22
+libreoffice,LibreOffice,software,免费开源办公套件，官方下载。,https://www.libreoffice.org,完全免费,多语言,2026-12-22
+blender,Blender,software,免费开源 3D 创作套件，官方下载。,https://www.blender.org,完全免费,多语言,2026-12-22
+obs-studio,OBS Studio,software,免费开源直播与录屏软件，官方下载。,https://obsproject.com,完全免费,多语言,2026-12-22
+tool-json,JSON 格式化,tools,站内格式化、压缩与校验 JSON。,tools.html#json,完全免费,中文,2026-12-22
+tool-markdown,Markdown 预览,tools,站内编辑并预览 Markdown。,tools.html#markdown,完全免费,中文,2026-12-22
+tool-html,HTML 预览,tools,站内预览 HTML 代码效果。,tools.html#html,完全免费,中文,2026-12-22
+tool-gradient,CSS 渐变生成器,tools,生成 CSS 渐变代码。,tools.html#gradient,完全免费,中文,2026-12-22
+tool-image,图片压缩与转换,tools,浏览器本地压缩并转换图片格式，不上传服务器。,tools.html#image,完全免费,中文,2026-12-22
+tool-password,密码强度检测,tools,本地检测密码强度，不保存密码。,tools.html#password,完全免费,中文,2026-12-22
+tool-timestamp,时间戳转换,tools,Unix 时间戳与日期互转。,tools.html#timestamp,完全免费,中文,2026-12-22
+tool-unit,单位换算,tools,长度、重量与温度换算。,tools.html#unit,完全免费,中文,2026-12-22
+tool-base,进制转换,tools,二进制、八进制、十进制、十六进制互转。,tools.html#base,完全免费,中文,2026-12-22
+tool-diff,文本比较,tools,逐行比较两段文本差异。,tools.html#diff,完全免费,中文,2026-12-22
+tool-count,字数统计,tools,统计字数、字符与行数。,tools.html#count,完全免费,中文,2026-12-22
+tool-regex,正则表达式测试,tools,本地测试正则匹配。,tools.html#regex,完全免费,中文,2026-12-22
+tool-base64,Base64 编解码,tools,Base64 编码与解码。,tools.html#base64,完全免费,中文,2026-12-22
+tool-url,URL 编解码,tools,URL 编码与解码。,tools.html#url,完全免费,中文,2026-12-22
+tool-color,颜色选择器,tools,取色并转换 HEX/RGB。,tools.html#color,完全免费,中文,2026-12-22
+tool-calc,在线计算器,tools,基础四则运算计算器。,tools.html#calc,完全免费,中文,2026-12-22
+resource-index-csv,PIKERTY 资源索引 CSV,developer,本站资源目录的可下载 CSV 索引，便于离线查阅与二次整理。,,完全免费,中文,2026-12-22
+figma-education,Figma 教育计划,benefits,Figma 教育版计划，需符合教育资格。,https://www.figma.com/education,学生/教育免费,多语言,2026-12-22
+cloudflare-free,Cloudflare 免费计划,benefits,Cloudflare 免费 CDN、DNS 与安全服务层。,https://www.cloudflare.com/plans/free,免费+付费,多语言,2026-12-22
+tool-hash,文本哈希 SHA-256,tools,本地计算文本 SHA-256，不上传。,tools.html#hash,完全免费,多语言,2026-12-22
 elevenlabs,ElevenLabs,ai,AI 语音合成与配音，文本转自然语音。,https://elevenlabs.io,免费+付费,多语言,2026-12-24
 runway,Runway,ai,AI 视频生成与编辑，文本/图片生成视频。,https://runwayml.com,免费+付费,多语言,2026-12-24
 suno,Suno,ai,AI 音乐生成，用文字描述创作歌曲。,https://suno.com,免费+付费,多语言,2026-12-24
 leonardo,Leonardo.Ai,ai,AI 图片生成与素材创作平台。,https://leonardo.ai,免费+付费,多语言,2026-12-24
 mistral,Mistral AI,ai,欧洲 AI 公司，对话助手与开源模型。,https://mistral.ai,免费+付费,多语言,2026-12-24
-kimi,Kimi,ai,月之暗面 AI 助手，长文本阅读与分析。,https://www.kimi.com,免费,多语言,2026-12-24
-cs50,Harvard CS50,courses,哈佛计算机科学入门课，免费旁听。,https://cs50.harvard.edu,免费旁听/付费证书,多语言,2026-12-24
+kimi,Kimi,ai,月之暗面 AI 助手，长文本阅读与分析。,https://www.kimi.com,完全免费,多语言,2026-12-24
+cs50,Harvard CS50,courses,哈佛计算机科学入门课，免费旁听。,https://cs50.harvard.edu,免费学习，证书/考试付费,多语言,2026-12-24
 duolingo,Duolingo,courses,游戏化语言学习，免费学外语。,https://www.duolingo.com,免费+付费,多语言,2026-12-24
-openstax,OpenStax,courses,免费开放教材，大学与高中学科。,https://openstax.org,免费,多语言,2026-12-24
-gutenberg,Project Gutenberg,courses,免费公版电子书图书馆。,https://www.gutenberg.org,免费,多语言,2026-12-24
-3blue1brown,3Blue1Brown,courses,可视化数学讲解，线性代数与微积分。,https://www.3blue1brown.com,免费,多语言,2026-12-24
-databricks-academy,Databricks Academy,certificates,数据与 AI 免费课程与认证学习路径。,https://www.databricks.com/learn/training,免费学习/付费考试,多语言,2026-12-24
-trailhead,Salesforce Trailhead,certificates,免费学习 Salesforce 与职业技能徽章。,https://trailhead.salesforce.com,免费,多语言,2026-12-24
-oracle-university,Oracle University,certificates,Oracle 云与数据库培训与认证。,https://education.oracle.com,免费/付费,多语言,2026-12-24
-google-digital-garage,Google 数字人才培养计划,certificates,免费数字营销与职业技能课程。,https://grow.google/intl/zh_cn/,免费,多语言,2026-12-24
-notion-education,Notion 教育计划,benefits,学生与教师免费使用 Notion Plus。,https://www.notion.com/product/notion-for-education,教育免费,多语言,2026-12-24
-canva-education,Canva 教育版,benefits,师生免费使用 Canva 设计工具。,https://www.canva.com/education/,教育免费,多语言,2026-12-24
-azure-students,Microsoft Azure 学生计划,benefits,学生免费云额度，无需信用卡。,https://azure.microsoft.com/free/students,学生免费,多语言,2026-12-24
-adobe-students,Adobe 学生计划,benefits,Creative Cloud 学生优惠订阅。,https://www.adobe.com/creativecloud/buy/students.html,学生优惠,多语言,2026-12-24
+openstax,OpenStax,courses,免费开放教材，大学与高中学科。,https://openstax.org,完全免费,多语言,2026-12-24
+gutenberg,Project Gutenberg,courses,免费公版电子书图书馆。,https://www.gutenberg.org,完全免费,多语言,2026-12-24
+3blue1brown,3Blue1Brown,courses,可视化数学讲解，线性代数与微积分。,https://www.3blue1brown.com,完全免费,多语言,2026-12-24
+databricks-academy,Databricks Academy,certificates,数据与 AI 免费课程与认证学习路径。,https://www.databricks.com/learn/training,免费学习，证书/考试付费,多语言,2026-12-24
+trailhead,Salesforce Trailhead,certificates,免费学习 Salesforce 与职业技能徽章。,https://trailhead.salesforce.com,完全免费,多语言,2026-12-24
+oracle-university,Oracle University,certificates,Oracle 云与数据库培训与认证。,https://education.oracle.com,免费+付费,多语言,2026-12-24
+google-digital-garage,Google 数字人才培养计划,certificates,免费数字营销与职业技能课程。,https://grow.google/,完全免费,多语言,2026-12-25
+notion-education,Notion 教育计划,benefits,学生与教师免费使用 Notion Plus。,https://www.notion.com/product/notion-for-education,学生/教育免费,多语言,2026-12-24
+canva-education,Canva 教育版,benefits,师生免费使用 Canva 设计工具。,https://www.canva.com/education/,学生/教育免费,多语言,2026-12-24
+azure-students,Microsoft Azure 学生计划,benefits,学生免费云额度，无需信用卡。,https://azure.microsoft.com/free/students,学生/教育免费,多语言,2026-12-24
+adobe-students,Adobe 学生计划,benefits,Creative Cloud 学生优惠订阅。,https://www.adobe.com/creativecloud/buy/students.html,学生/教育优惠,多语言,2026-12-24
 codepen,CodePen,developer,在线前端代码编辑与分享。,https://codepen.io,免费+付费,多语言,2026-12-24
 replit,Replit,developer,浏览器里写代码、运行与部署应用。,https://replit.com,免费+付费,多语言,2026-12-24
 supabase,Supabase,developer,开源后端平台：数据库、认证与存储。,https://supabase.com,免费+付费,多语言,2026-12-24
 shadcn,shadcn/ui,developer,可复制的 React UI 组件集合。,https://ui.shadcn.com,开源,多语言,2026-12-24
-zotero,Zotero,research,免费文献管理与引用工具。,https://www.zotero.org,免费,多语言,2026-12-24
-kaggle-datasets,Kaggle Datasets,research,公开数据集与数据科学竞赛。,https://www.kaggle.com/datasets,免费,多语言,2026-12-24
-core,CORE,research,全球开放获取论文聚合搜索。,https://core.ac.uk,免费,多语言,2026-12-24
+zotero,Zotero,research,免费文献管理与引用工具。,https://www.zotero.org,完全免费,多语言,2026-12-24
+kaggle-datasets,Kaggle Datasets,research,公开数据集与数据科学竞赛。,https://www.kaggle.com/datasets,完全免费,多语言,2026-12-24
+core,CORE,research,全球开放获取论文聚合搜索。,https://core.ac.uk,完全免费,多语言,2026-12-24
 photopea,Photopea,utilities,浏览器里的免费图片编辑器，兼容 PSD。,https://www.photopea.com,免费+付费,多语言,2026-12-24
-excalidraw,Excalidraw,utilities,手绘风在线白板与流程图。,https://excalidraw.com,免费,多语言,2026-12-24
-tool-qr,二维码生成器,tools,本地生成二维码，文本不上传。,tools.html#qr,免费,多语言,2026-12-24
-tool-pwgen,密码生成器,tools,本地随机生成强密码。,tools.html#pwgen,免费,多语言,2026-12-24
-tool-case,大小写转换,tools,大写、小写、标题式、camelCase、snake_case。,tools.html#case,免费,多语言,2026-12-24
+excalidraw,Excalidraw,utilities,手绘风在线白板与流程图。,https://excalidraw.com,完全免费,多语言,2026-12-24
+tool-qr,二维码生成器,tools,本地生成二维码，文本不上传。,tools.html#qr,完全免费,多语言,2026-12-24
+tool-pwgen,密码生成器,tools,本地随机生成强密码。,tools.html#pwgen,完全免费,多语言,2026-12-24
+tool-case,大小写转换,tools,大写、小写、标题式、camelCase、snake_case。,tools.html#case,完全免费,多语言,2026-12-24

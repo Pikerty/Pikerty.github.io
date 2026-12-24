@@ -2,6 +2,15 @@
 
 PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时间倒序。每次改动与日志同批提交。
 
+## 2026-12-25
+
+### v13.0 阶段1：修问题（pricing 统一、死链修复、PNG 分享封面、Lighthouse 基线）
+- pricing 口径统一：144 项资源费用写法 15 种收为 7 种——完全免费 69、免费+付费 51、付费 9、学生/教育免费 7、免费学习，证书/考试付费 4、学生/教育优惠 2、开源 2。被合并掉的细节（付费订阅/机构订阅/助学金/免费层等）保留在各资源「适用资格」说明中，不丢信息。resources.json、resources.js、CSV 索引同步；筛选下拉由 15 项变 7 项，价格分组与免费优先排序、提交表单选项、英文标签同步更新。
+- 死链检测：123 个外部官方链接全量检查，96 个直接 200；403/401/超时多为对方反爬（Claude、Canva 教育、Stack Overflow 等），抽查确认可达；真死链 1 条——Google 数字人才培养计划旧地址 grow.google/intl/zh_cn/ 已 404，改为官方现址 https://grow.google/ 并更新核实日期。Kaggle Datasets、WolframAlpha 对脚本返回 404 但浏览器抓取正常，判定为反爬误报，未改。
+- PNG 分享封面：新增 GitHub Actions 工作流 `.github/workflows/og-cover.yml`，由 assets/poster-cover.svg 自动渲染 1200×630 的 assets/poster-cover.png 并提交（推送工具只支持文本，二进制由工作流生成）；PNG 生成后全站 og:image/twitter:image 由 SVG 切换为 PNG，微信与社交平台可正常显示分享图。
+- Lighthouse 基线（本地同代码、移动模拟）：性能 89、无障碍 100、最佳实践 100、SEO 100（桌面四项 100）。线上直测因出口代理无法完成，阶段5再测线上；性能差在 FCP/LCP 2.9s，后续阶段优化。
+- 验证：本地 Chromium 资源页 144 卡正常渲染、费用筛选 7 项；推送前逐文件核线上 blob SHA 与本地 v12 基线一致（HEAD 5815371）。
+
 ## 2026-12-24
 
 ### v12.0 字体排版清晰化
