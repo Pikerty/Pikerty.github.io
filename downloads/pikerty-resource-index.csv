@@ -111,3 +111,35 @@ tool-calc,在线计算器,tools,基础四则运算计算器。,tools.html#calc,�
 resource-index-csv,PIKERTY 资源索引 CSV,developer,本站资源目录的可下载 CSV 索引，便于离线查阅与二次整理。,,免费,中文,2026-12-22
 figma-education,Figma 教育计划,benefits,Figma 教育版计划，需符合教育资格。,https://www.figma.com/education,教育免费,多语言,2026-12-22
 cloudflare-free,Cloudflare 免费计划,benefits,Cloudflare 免费 CDN、DNS 与安全服务层。,https://www.cloudflare.com/plans/free,免费层,多语言,2026-12-22
+tool-hash,文本哈希 SHA-256,tools,本地计算文本 SHA-256，不上传。,tools.html#hash,免费,多语言,2026-12-22
+elevenlabs,ElevenLabs,ai,AI 语音合成与配音，文本转自然语音。,https://elevenlabs.io,免费+付费,多语言,2026-12-24
+runway,Runway,ai,AI 视频生成与编辑，文本/图片生成视频。,https://runwayml.com,免费+付费,多语言,2026-12-24
+suno,Suno,ai,AI 音乐生成，用文字描述创作歌曲。,https://suno.com,免费+付费,多语言,2026-12-24
+leonardo,Leonardo.Ai,ai,AI 图片生成与素材创作平台。,https://leonardo.ai,免费+付费,多语言,2026-12-24
+mistral,Mistral AI,ai,欧洲 AI 公司，对话助手与开源模型。,https://mistral.ai,免费+付费,多语言,2026-12-24
+kimi,Kimi,ai,月之暗面 AI 助手，长文本阅读与分析。,https://www.kimi.com,免费,多语言,2026-12-24
+cs50,Harvard CS50,courses,哈佛计算机科学入门课，免费旁听。,https://cs50.harvard.edu,免费旁听/付费证书,多语言,2026-12-24
+duolingo,Duolingo,courses,游戏化语言学习，免费学外语。,https://www.duolingo.com,免费+付费,多语言,2026-12-24
+openstax,OpenStax,courses,免费开放教材，大学与高中学科。,https://openstax.org,免费,多语言,2026-12-24
+gutenberg,Project Gutenberg,courses,免费公版电子书图书馆。,https://www.gutenberg.org,免费,多语言,2026-12-24
+3blue1brown,3Blue1Brown,courses,可视化数学讲解，线性代数与微积分。,https://www.3blue1brown.com,免费,多语言,2026-12-24
+databricks-academy,Databricks Academy,certificates,数据与 AI 免费课程与认证学习路径。,https://www.databricks.com/learn/training,免费学习/付费考试,多语言,2026-12-24
+trailhead,Salesforce Trailhead,certificates,免费学习 Salesforce 与职业技能徽章。,https://trailhead.salesforce.com,免费,多语言,2026-12-24
+oracle-university,Oracle University,certificates,Oracle 云与数据库培训与认证。,https://education.oracle.com,免费/付费,多语言,2026-12-24
+google-digital-garage,Google 数字人才培养计划,certificates,免费数字营销与职业技能课程。,https://grow.google/intl/zh_cn/,免费,多语言,2026-12-24
+notion-education,Notion 教育计划,benefits,学生与教师免费使用 Notion Plus。,https://www.notion.com/product/notion-for-education,教育免费,多语言,2026-12-24
+canva-education,Canva 教育版,benefits,师生免费使用 Canva 设计工具。,https://www.canva.com/education/,教育免费,多语言,2026-12-24
+azure-students,Microsoft Azure 学生计划,benefits,学生免费云额度，无需信用卡。,https://azure.microsoft.com/free/students,学生免费,多语言,2026-12-24
+adobe-students,Adobe 学生计划,benefits,Creative Cloud 学生优惠订阅。,https://www.adobe.com/creativecloud/buy/students.html,学生优惠,多语言,2026-12-24
+codepen,CodePen,developer,在线前端代码编辑与分享。,https://codepen.io,免费+付费,多语言,2026-12-24
+replit,Replit,developer,浏览器里写代码、运行与部署应用。,https://replit.com,免费+付费,多语言,2026-12-24
+supabase,Supabase,developer,开源后端平台：数据库、认证与存储。,https://supabase.com,免费+付费,多语言,2026-12-24
+shadcn,shadcn/ui,developer,可复制的 React UI 组件集合。,https://ui.shadcn.com,开源,多语言,2026-12-24
+zotero,Zotero,research,免费文献管理与引用工具。,https://www.zotero.org,免费,多语言,2026-12-24
+kaggle-datasets,Kaggle Datasets,research,公开数据集与数据科学竞赛。,https://www.kaggle.com/datasets,免费,多语言,2026-12-24
+core,CORE,research,全球开放获取论文聚合搜索。,https://core.ac.uk,免费,多语言,2026-12-24
+photopea,Photopea,utilities,浏览器里的免费图片编辑器，兼容 PSD。,https://www.photopea.com,免费+付费,多语言,2026-12-24
+excalidraw,Excalidraw,utilities,手绘风在线白板与流程图。,https://excalidraw.com,免费,多语言,2026-12-24
+tool-qr,二维码生成器,tools,本地生成二维码，文本不上传。,tools.html#qr,免费,多语言,2026-12-24
+tool-pwgen,密码生成器,tools,本地随机生成强密码。,tools.html#pwgen,免费,多语言,2026-12-24
+tool-case,大小写转换,tools,大写、小写、标题式、camelCase、snake_case。,tools.html#case,免费,多语言,2026-12-24

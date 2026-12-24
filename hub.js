@@ -109,7 +109,7 @@ var R=window.PIKERTY_RESOURCES||[];
 function card(r){
  var on=favs.indexOf(r.id)>-1;
  var main=r.resource_type==='local'?'<a href="'+esc(r.local_file)+'" download data-visit="'+r.id+'">'+t('download')+' <span class="arrow">↓</span></a>':r.resource_type==='tool'?'<a href="'+esc(withLang(r.official_url))+'" data-visit="'+r.id+'">'+t('use_tool')+' <span class="arrow">→</span></a>':'<a href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer" data-visit="'+r.id+'">'+t('visit')+' <span class="arrow">↗</span></a>';
- return '<article class="card reveal"><div class="row"><div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><button class="fav'+(on?' on':'')+'" data-fav="'+r.id+'" aria-pressed="'+on+'" aria-label="'+esc(t('fav')+' '+rName(r))+'">'+(on?'★':'☆')+'</button></div><h3><a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+esc(rName(r))+'</a></h3><p>'+esc(rDesc(r))+'</p><div class="spacer"></div><div class="tags">'+r.tags.slice(0,3).map(function(x){return '#'+esc(enVal(x))}).join(' ')+'</div><div class="meta">'+esc(catTitle(r.category))+' · '+esc(enVal(r.pricing))+'</div><div class="actions">'+main+'<a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+t('details')+'</a></div></article>';
+ return '<article class="card reveal"><div class="row"><div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><button class="fav'+(on?' on':'')+'" data-fav="'+r.id+'" aria-pressed="'+on+'" aria-label="'+esc(t('fav')+' '+rName(r))+'">'+(on?'★':'☆')+'</button></div><h3><a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+esc(rName(r))+'</a></h3><p>'+esc(rDesc(r))+'</p><div class="spacer"></div><div class="tags">'+r.tags.slice(0,3).map(function(x){return '#'+esc(enVal(x))}).join(' ')+'</div><div class="meta">'+esc(catTitle(r.category))+' <span class="ptag">'+esc(enVal(r.pricing))+'</span> <span class="vdate">'+esc(fmtDate(r.updated_at))+'</span></div><div class="actions">'+main+'<a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+t('details')+'</a></div></article>';
 }
 function bind(root){
  root.querySelectorAll('[data-fav]').forEach(function(b){b.onclick=function(){
@@ -125,7 +125,7 @@ function bind(root){
 document.querySelectorAll('[data-render]').forEach(function(el){
  var mode=el.dataset.render,list=[];
  if(mode==='featured')list=R.filter(function(r){return r.featured}).slice(0,6);
- else if(mode==='free')list=R.filter(function(r){return /免费/.test(r.pricing)}).slice(0,6);else if(mode==='latest')list=R.slice(-6).reverse();
+ else if(mode==='free')list=R.filter(function(r){return /免费/.test(r.pricing)}).slice(0,6);else if(mode==='latest')list=R.slice().sort(function(a,b){return b.updated_at.localeCompare(a.updated_at)||((b.featured?1:0)-(a.featured?1:0))}).slice(0,6);
  else if(mode.indexOf('cat:')===0){var cs=mode.slice(4).split(',');list=R.filter(function(r){return cs.indexOf(r.category)>-1}).slice(0,6);}
  el.innerHTML=list.map(card).join('');bind(el);
 });
@@ -215,8 +215,8 @@ function initReveal(root){
     en.target.classList.add('in');io.unobserve(en.target);
    }
   });
- },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
- els.forEach(function(e){io.observe(e)});
+ },{threshold:0,rootMargin:'0px 0px -4% 0px'});
+ els.forEach(function(e){if(e.getBoundingClientRect().height>window.innerHeight*1.4)e.classList.add('in');else io.observe(e)});
 }
 document.querySelectorAll('main section, .panel').forEach(function(s){if(!s.querySelector('.reveal'))s.classList.add('reveal')});
 initReveal(document);
@@ -595,5 +595,63 @@ if(sub){
   issue('[资源提交] '+f.get('name'),'## 资源提交（待审核）\n- 名称：'+f.get('name')+'\n- 官网：'+f.get('url')+'\n- 分类：'+f.get('cat')+'\n- 价格：'+f.get('pricing')+'\n- 平台：'+f.get('platform')+'\n- 标签：'+f.get('tags')+'\n\n## 介绍\n'+f.get('desc')+'\n\n## 推荐理由\n'+f.get('why')+'\n\n审核状态：待审核')};
  document.getElementById('repForm').onsubmit=function(e){e.preventDefault();var f=new FormData(this);
   issue('[问题反馈] '+(f.get('res')||'资源'),'## 问题反馈\n- 资源：'+f.get('res')+'\n- 类型：'+f.get('type')+'\n\n'+f.get('detail'))};
+}
+})();
+/* v9.0 phase-3: hero hints/stats, random discover, grid-list toggle, section links */
+(function(){
+"use strict";
+var R=window.PIKERTY_RESOURCES||[];
+var lang=new URLSearchParams(location.search).get('lang')||localStorage.getItem('pikerty-lang')||'zh';
+var zh=lang.indexOf('zh')===0;
+function L(z,e){return zh?z:e}
+/* hero stats from real data */
+var hs=document.getElementById('heroStats');
+if(hs&&R.length){
+ var free=R.filter(function(r){return /免费|开源/.test(r.pricing)}).length;
+ var cats=(window.PIKERTY_CATEGORIES||[]).length;
+ hs.textContent=L(R.length+' 项资源 · '+cats+' 个分类 · '+free+' 项含免费额度 · 官方入口逐项核对',
+   R.length+' resources · '+cats+' categories · '+free+' with a free tier · official links checked');
+}
+/* rotating search hints */
+var heroInput=document.querySelector('.hero .searchbar input');
+if(heroInput&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ var hints=zh?['搜索 AI 工具','查找免费课程','寻找开发者工具','发现学生福利','搜索免费证书','查找文献管理工具']
+             :['Search AI tools','Find free courses','Find developer tools','Discover student benefits','Search free certificates'];
+ var hi=0;
+ setInterval(function(){
+   if(document.activeElement===heroInput||heroInput.value)return;
+   hi=(hi+1)%hints.length;heroInput.placeholder=hints[hi];
+ },3200);
+ heroInput.placeholder=hints[0];
+}
+/* random discover (excludes recently viewed when possible) */
+var rb=document.getElementById('randomBtn');
+if(rb&&R.length)rb.onclick=function(){
+ var recent=[];try{recent=JSON.parse(localStorage.getItem('pikerty-recent')||'[]')}catch(e){}
+ var pool=R.filter(function(r){return recent.indexOf(r.id)<0});
+ if(!pool.length)pool=R;
+ var pick=pool[Math.floor(Math.random()*pool.length)];
+ location.href='resource.html?id='+encodeURIComponent(pick.id)+(lang?'&lang='+encodeURIComponent(lang):'');
+};
+/* section "view all" links */
+document.querySelectorAll('h2[data-more]').forEach(function(h){
+ var a=document.createElement('a');a.className='more';
+ a.href=h.dataset.more+(lang?'?lang='+encodeURIComponent(lang):'');
+ a.textContent=L('查看全部 →','View all →');h.appendChild(a);
+});
+/* grid / list toggle on listing pages, persisted */
+var grid=document.getElementById('grid');
+if(grid){
+ var view='grid';try{view=localStorage.getItem('pikerty-view')||'grid'}catch(e){}
+ var bar=document.createElement('div');bar.className='viewbar';
+ bar.innerHTML='<button class="mini" data-view="grid" type="button">'+L('网格','Grid')+'</button> <button class="mini" data-view="list" type="button">'+L('列表','List')+'</button>';
+ grid.parentNode.insertBefore(bar,grid);
+ function apply(v){view=v;document.body.classList.toggle('view-list',v==='list');
+   bar.querySelectorAll('[data-view]').forEach(function(b){
+     b.classList.toggle('active',b.dataset.view===v);
+     b.setAttribute('aria-pressed',String(b.dataset.view===v));});
+   try{localStorage.setItem('pikerty-view',v)}catch(e){}}
+ bar.querySelectorAll('[data-view]').forEach(function(b){b.onclick=function(){apply(b.dataset.view)}});
+ apply(view==='list'?'list':'grid');
 }
 })();
