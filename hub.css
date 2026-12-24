@@ -508,3 +508,132 @@ html.theme-anim .detail-card,html.theme-anim .tool,html.theme-anim .langmenu{
 
 /* v6.1 skip link */
 .skip{position:absolute;left:16px;top:-60px;z-index:200;padding:10px 16px;border-radius:999px;background:var(--text,#111);color:var(--bg,#fff);text-decoration:none;transition:top .2s ease}.skip:focus-visible{top:12px}
+
+/* v7.0 editorial redesign (2026-12-24)
+   Direction: mature product, not template. De-card everything: hairline
+   rules, whitespace and type hierarchy carry structure. No glass, no
+   art backdrop, no eyebrow chips, no pill-everything. Left-aligned
+   hero with one focal statement; numbered section heads; resource
+   entries read as an index, categories as table rows. Motion stays
+   transform/opacity, 160-320ms, reduced-motion respected. */
+:root{--wrap:1180px;--radius:14px;--measure:68ch;
+  --rule:color-mix(in srgb,var(--text) 14%,transparent)}
+body::before,body::after{display:none}
+body{line-height:1.75;letter-spacing:.002em}
+.wrap{padding-inline:max(40px,env(safe-area-inset-left)) max(40px,env(safe-area-inset-right))}
+
+/* nav: quieter, hairline only after scroll */
+.top{background:color-mix(in srgb,var(--bg) 88%,transparent);border-bottom:1px solid transparent}
+.top.scrolled{border-bottom-color:var(--rule);box-shadow:none}
+.top-in{padding:20px 40px}
+.top.scrolled .top-in{padding-top:14px;padding-bottom:14px}
+.brand{letter-spacing:.3em;font-size:13px}
+.top nav{gap:34px}
+.top nav a{font-size:13.5px}
+.iconbtn,.langbtn{border-color:transparent}
+.iconbtn:hover,.langbtn:hover{border-color:var(--rule);background:transparent}
+
+/* hero: left aligned, one statement, search as underline field */
+.hero{padding:128px 40px 88px;text-align:start}
+.hero .eyebrow{display:none}
+.hero h1{font-size:clamp(46px,6vw,80px);line-height:1.12;letter-spacing:-.025em;
+  font-weight:700;margin:0 0 26px;max-width:11em}
+.hero .sub{margin:0;font-size:20px;color:var(--muted);max-width:34em}
+.hero .searchbar,.hero .searchbar.search-morph{margin:52px 0 22px}
+.hero .searchbar.search-morph{border-radius:14px}
+.hero .searchbar.search-morph.open{width:min(560px,100%)}
+.quick{justify-content:flex-start;gap:26px}
+.quick a{border:0;border-radius:0;padding:6px 0;color:var(--muted);
+  border-bottom:1px solid var(--rule)}
+.quick a:hover{color:var(--text);border-bottom-color:var(--text);background:transparent}
+.poster{margin:72px 0 0;max-width:none;text-align:start}
+.poster-frame{border-radius:18px;border-color:var(--rule);box-shadow:none}
+.poster figcaption{letter-spacing:.06em;text-transform:none;font-size:12.5px}
+
+/* sections: numbered editorial heads with hairline */
+main{counter-reset:sec}
+main>section.wrap{padding:72px 40px}
+main>section.wrap>h2{display:flex;align-items:baseline;gap:18px;
+  font-size:15px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;
+  margin:0 0 8px;padding-top:28px;border-top:1px solid var(--rule)}
+main>section.wrap>h2::before{counter-increment:sec;content:counter(sec,decimal-leading-zero);
+  font-size:13px;color:var(--faint);letter-spacing:.1em;font-weight:500}
+main>section:nth-of-type(even)::before{display:none}
+section .sub{font-size:16px;margin:0 0 12px}
+
+/* resource index: no cards, hairline rows in 3 columns */
+.grid,.catgrid{justify-content:flex-start;gap:0 48px}
+.grid>*,.catgrid>*{flex-basis:calc((100% - 96px)/3)}
+.card,.cat{background:transparent!important;border:0;border-top:1px solid var(--rule);
+  border-radius:0;box-shadow:none;padding:28px 0 30px;backdrop-filter:none;-webkit-backdrop-filter:none}
+.card:hover,.cat:hover{background:transparent!important;transform:none;box-shadow:none}
+.card h3{font-size:19px;letter-spacing:-.015em;margin:16px 0 8px}
+.card h3 a{background-image:linear-gradient(currentColor,currentColor);
+  background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;
+  transition:background-size .32s var(--ease-out)}
+.card:hover h3 a{background-size:100% 1px}
+.card p,.cat p{font-size:15px;line-height:1.72}
+.card .icon{width:auto;height:auto;border:0;background:transparent;border-radius:0;
+  font-size:15px;font-weight:650;letter-spacing:.04em;color:var(--faint);margin:0}
+.card .row{align-items:center}
+.tags{color:var(--faint)}
+.actions a{border-bottom:1px solid var(--rule);padding-bottom:2px}
+.actions a:hover{border-bottom-color:var(--text);opacity:1}
+
+/* categories: full-width index rows */
+.catgrid{flex-direction:column;gap:0}
+.catgrid>*{flex:none;width:100%}
+.cat{display:grid;grid-template-columns:minmax(180px,1fr) 2fr auto;gap:24px;
+  align-items:baseline;padding:24px 0}
+.cat strong{font-size:22px;letter-spacing:-.02em}
+.cat p{margin:0}
+.cat .muted{padding:0;white-space:nowrap;transition:transform .25s var(--ease-out),color .2s}
+.cat:hover .muted{transform:translateX(4px);color:var(--text)}
+html[dir="rtl"] .cat:hover .muted{transform:translateX(-4px)}
+
+/* panels & detail: plain blocks, no containers */
+.panel,.detail-card,.tool{background:transparent!important;border:0;border-top:1px solid var(--rule);
+  border-radius:0;box-shadow:none;padding:36px 0;backdrop-filter:none;-webkit-backdrop-filter:none}
+.panel h2{font-size:26px;letter-spacing:-.02em;text-transform:none}
+.detail-hero{text-align:start;padding:64px 0 8px}
+.detail-hero .icon{margin:0 0 24px;width:auto;height:auto;border:0;background:transparent;
+  font-size:20px;color:var(--faint)}
+.detail-hero .sub{margin:0}
+.detail-actions{justify-content:flex-start}
+.detail-grid{gap:56px}
+.btn{border-radius:10px;padding:12px 24px}
+.chip{border-radius:8px}
+.chip.active{box-shadow:none}
+.filterbar{justify-content:flex-start}
+.filterbar select{border-radius:8px;background:transparent}
+.searchbar input{border-radius:12px;background:transparent}
+.searchbar button{border-radius:10px}
+.pagehead{padding-top:96px}
+.pagehead h1{letter-spacing:-.025em}
+.about-body{max-width:var(--measure)}
+.about-body p,.about-body li{font-size:16.5px}
+
+/* footer: hairline, quiet */
+footer{background:transparent;border-top:1px solid var(--rule);margin-top:120px}
+.social-row a{border-radius:10px}
+.to-top{border-radius:12px;background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}
+
+@media(max-width:1024px){.grid>*{flex-basis:calc((100% - 48px)/2)}}
+@media(max-width:760px){
+  .cat{grid-template-columns:1fr auto;gap:6px 18px}
+  .cat p{grid-column:1/-1;order:3}
+}
+@media(max-width:640px){
+  .hero{padding:84px 24px 60px}
+  .hero h1{font-size:44px}
+  .hero .sub{font-size:17.5px}
+  main>section.wrap{padding:52px 24px}
+  .grid>*{flex-basis:100%}
+  .card{padding:24px 0 26px}
+  .poster{margin-top:52px}
+  .quick{gap:18px}
+  .pagehead{padding-top:64px}
+}
+@media(prefers-reduced-motion:reduce){
+  .card h3 a{transition:none}
+}
