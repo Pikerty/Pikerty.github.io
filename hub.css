@@ -954,3 +954,10 @@ html[data-theme="dark"] .x-soon{color:#ffd97a;border-color:#ffd97a}
 .toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));transform:translate(-50%,16px);z-index:200;background:var(--text);color:var(--bg);padding:11px 20px;border-radius:999px;font-size:15px;line-height:1.4;box-shadow:0 8px 28px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s cubic-bezier(.2,.8,.2,1);max-width:min(92vw,480px);text-align:center}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){.toast{transition:opacity .01s;transform:translate(-50%,0)}}
+
+/* v17 stage5: touch targets >=40px on coarse pointers */
+@media(pointer:coarse){
+ h2 .more,.hotkeys a,.hotkeys button,.card h3 a,.brand,.actions a{
+  display:inline-flex;align-items:center;min-height:40px}
+ .hotkeys a,.hotkeys button{padding-top:6px;padding-bottom:6px}
+}
