@@ -1,9 +1,59 @@
-# PIKERTY — Public Digital Resource Library
+# PIKERTY — 公益数字资源库
 
-PIKERTY 公益数字资源库：面向所有互联网用户开放的公益型数字资源平台，帮助访客发现、了解和访问优质数字工具、AI 服务、大学公开课、证书项目、学生福利、全球新闻媒体、学术研究资源和开发者平台。
+![PIKERTY 公益数字资源库](assets/poster-cover.svg)
 
-- 网站：https://Pikerty.github.io
-- 仓库：https://github.com/Pikerty/Pikerty.github.io
+**探索数字世界。发现优质 AI 工具、知识、课程与开放资源。**
+
+国内外免费资源与优惠，一站查找；只收官方入口，逐项核对。无需注册、无需付费，打开就能用。
+
+### 👉 打开网站：https://Pikerty.github.io
+
+> 分享这个仓库给朋友，对方打开本页就能看到网站的全部内容分类与精选资源，点任意链接即可直达网站对应页面。
+
+- **173 项资源 · 15 个分类 · 20 个站内在线工具**
+- 全站搜索（Ctrl/Cmd + K）、按分类/地区/费用/学生身份筛选、收藏与比较（保存在浏览器本地）
+- 每项资源有站内详情页：简介、费用、资格、地区、有效期、核对日期与官方入口
+- 深色/浅色模式、12 种语言、手机与电脑自适应
+
+## 分类入口（点开直达网站）
+
+| 分类 | 资源数 |
+| --- | --- |
+| [AI 与人工智能](https://Pikerty.github.io/ai.html) | 18 |
+| [全球大学与公开课程](https://Pikerty.github.io/courses.html) | 16 |
+| [证书与职业技能](https://Pikerty.github.io/certificates.html) | 10 |
+| [福利中心（学生福利）](https://Pikerty.github.io/benefits.html) | 10 |
+| [生活](https://Pikerty.github.io/life.html) | 5 |
+| [人文](https://Pikerty.github.io/humanities.html) | 8 |
+| [金融（官方数据与投教）](https://Pikerty.github.io/finance.html) | 8 |
+| [出国（签证与领事）](https://Pikerty.github.io/abroad.html) | 8 |
+| [在线实用工具](https://Pikerty.github.io/tools.html) | 20 |
+| [科研与学术](https://Pikerty.github.io/research.html) | 16 |
+| [开发者与开源](https://Pikerty.github.io/developer.html) | 15 |
+| [软件与数字工具](https://Pikerty.github.io/software.html) | 10 |
+| [浏览器与扩展](https://Pikerty.github.io/browser.html) | 7 |
+| [外部实用服务](https://Pikerty.github.io/utilities.html) | 10 |
+| [全球新闻与媒体](https://Pikerty.github.io/news.html) | 12 |
+
+## 精选资源
+
+- **ChatGPT**（免费+付费）— OpenAI 的通用 AI 助手，写作、编程、分析与多模态对话。 [站内详情](https://Pikerty.github.io/resource.html?id=chatgpt) · [官方入口](https://chatgpt.com)
+- **Claude**（免费+付费）— Anthropic 的 AI 助手，长文本与代码能力强。 [站内详情](https://Pikerty.github.io/resource.html?id=claude) · [官方入口](https://claude.ai)
+- **Perplexity**（免费+付费）— 带引用的 AI 搜索，适合查资料溯源。 [站内详情](https://Pikerty.github.io/resource.html?id=perplexity) · [官方入口](https://www.perplexity.ai)
+- **NotebookLM**（免费+付费）— Google 的资料研读工具，上传文档生成摘要与播客。 [站内详情](https://Pikerty.github.io/resource.html?id=notebooklm) · [官方入口](https://notebooklm.google.com)
+- **arXiv**（完全免费）— 预印本论文库，物理、数学、计算机。 [站内详情](https://Pikerty.github.io/resource.html?id=arxiv) · [官方入口](https://arxiv.org)
+- **GitLab**（免费+付费）— DevOps 与代码托管平台。 [站内详情](https://Pikerty.github.io/resource.html?id=gitlab) · [官方入口](https://gitlab.com)
+- **Harvard Online**（免费学习，证书/考试付费）— 哈佛大学在线课程入口，含免费与付费课程，证书条件以课程页为准。 [站内详情](https://Pikerty.github.io/resource.html?id=harvard-online) · [官方入口](https://online-learning.harvard.edu)
+- **Stanford Online**（免费+付费）— 斯坦福大学在线学习平台，课程与专业证书项目。 [站内详情](https://Pikerty.github.io/resource.html?id=stanford-online) · [官方入口](https://online.stanford.edu)
+- **Yale Open Courses**（完全免费）— 耶鲁大学开放课程，免费观看完整课程材料。 [站内详情](https://Pikerty.github.io/resource.html?id=yale-open-courses) · [官方入口](https://oyc.yale.edu)
+- **OpenLearn**（完全免费）— 英国开放大学免费学习平台，含免费课程与结业声明。 [站内详情](https://Pikerty.github.io/resource.html?id=openlearn) · [官方入口](https://www.open.edu/openlearn)
+- **Google Career Certificates**（付费）— Google 职业证书项目，面向数据、IT、项目管理等方向，费用与助学金以官网为准。 [站内详情](https://Pikerty.github.io/resource.html?id=google-career-certificates) · [官方入口](https://grow.google/certificates)
+- **Microsoft Learn**（免费学习，证书/考试付费）— 微软官方学习平台，免费学习路径与付费认证考试。 [站内详情](https://Pikerty.github.io/resource.html?id=microsoft-learn) · [官方入口](https://learn.microsoft.com/training)
+
+[查看全部 173 项资源 →](https://Pikerty.github.io/resources.html) · [下载中心 →](https://Pikerty.github.io/downloads.html) · [提交资源 / 反馈失效 →](https://Pikerty.github.io/submit.html)
+
+---
+
 - Creator: Pikerty
 - Founder & Maintainer: Pikerty
 - Designed and maintained by Pikerty.
@@ -56,5 +106,6 @@ GitHub Pages 静态部署，纯 HTML + CSS + JavaScript，无付费 API、无后
 - v13.0 阶段1（2026-12-25）：pricing 写法 15 种统一为 7 种（细节保留在资格说明）、123 条外链全量检测并修复 1 条真死链、PNG 分享封面已备好待手动上传（推送工具不支持二进制）、Lighthouse 本地基线性能 89/无障碍 100/SEO 100。
 - v14.0 阶段2（2026-12-25）：173 项资源补齐子类/地区/有效期/学生身份字段，新建生活/人文/金融/出国四大类与页面（首批 29 项官方资源，金融附风险提示），修复首页分类表未定义 bug，详情页展示新字段、过期自动沉底。
 - v17.0 阶段5（2026-12-25）：全量测试验收（26 页×7 宽度、键盘、对比度 AA、Lighthouse 移动性能 97/无障碍 100/SEO 100、站内外死链全查无真死链），修复下载/提交页标题与触摸目标高度。
+- v17.1（2026-12-25）：仓库首页同步网站内容——README 顶部加封面、网站直达、15 分类入口表与精选资源，分享仓库即可看到网站内容。
 - v16.0 阶段4（2026-12-25）：分类/地区/学生身份筛选、过期标记沉底与即将过期提示、搜索无结果相近推荐、收藏/复制等 toast 轻提示、首页主要内容静态写入 HTML。
 - v15.0 阶段3（2026-12-25）：导航收 5 项（AI/学习/福利/工具/更多下拉），首页重排为定位+搜索→分类→精选→最新→即将过期，收藏并入我的资源库、发现并入全部资源（旧网址跳转），页脚一行作者信息。
