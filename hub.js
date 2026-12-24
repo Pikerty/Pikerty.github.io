@@ -693,3 +693,34 @@ if(grid){
  if(inp)inp.addEventListener('input',function(){render(inp.value)});
  render('');
 })();
+
+/* v11 haptic feedback (2026-12-24, branch): confirm actions vibrate where supported
+   (Android Chrome), with a .pulse visual substitute everywhere (iOS Safari has no
+   navigator.vibrate). Fully disabled under prefers-reduced-motion. Delegated, so
+   re-rendered cards are covered; does not alter any existing handler's behaviour. */
+(function(){
+ var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(reduced)return;
+ function haptic(el,pattern){
+  try{if(navigator.vibrate)navigator.vibrate(pattern)}catch(e){}
+  if(el&&el.classList){el.classList.remove('pulse');void el.offsetWidth;el.classList.add('pulse');
+   setTimeout(function(){el.classList.remove('pulse')},360)}
+ }
+ document.addEventListener('click',function(e){
+  if(!e.target.closest)return;
+  var fav=e.target.closest('[data-fav]');
+  if(fav){haptic(fav,10);return}
+  var mini=e.target.closest('[data-compare],[data-later]');
+  if(mini){haptic(mini,10);return}
+  var share=e.target.closest('#shareBtn');
+  if(share){haptic(share,[12,40,12]);return}
+  var cp=e.target.closest('button.mini');
+  if(cp&&/复制|copy/i.test(cp.textContent||''))haptic(cp,[12,40,12]);
+ });
+ document.addEventListener('submit',function(e){
+  var f=e.target;
+  if(f&&(f.id==='subForm'||f.id==='repForm')){
+   haptic(f.querySelector('button[type="submit"]'),[12,40,12]);
+  }
+ });
+})();

@@ -787,3 +787,57 @@ main>section.wrap>h2{letter-spacing:.1em}
 .hero .searchbar.search-morph .search-toggle{flex:0 0 54px;width:54px}
 .hero .searchbar.search-morph input{flex:1 1 auto;min-width:0}
 .hero .searchbar.search-morph .search-go{flex:0 0 auto}
+
+/* v11 design-token, press-feedback, contrast & haptic-visual layer (2026-12-24, branch)
+   Scope: unify tokens, :active press feedback, focus ring, --faint contrast (WCAG AA),
+   body line-height 1.85 -> 1.7, safe-area top, coarse-pointer targets, .pulse visual
+   feedback for haptics. No content, data, routing or layout-structure changes. */
+:root{
+  --fs-xs:12.5px;--fs-sm:13.5px;--fs-base:16px;--fs-md:17px;
+  --fs-h3:clamp(18px,1.6vw,20px);--fs-h2:clamp(26px,3.4vw,38px);
+  --fs-h1:clamp(34px,5vw,56px);--fs-hero:clamp(46px,6.8vw,88px);
+  --space-1:8px;--space-2:16px;--space-3:24px;--space-4:32px;
+  --space-5:48px;--space-6:64px;--space-7:96px;
+  --shadow-sm:0 2px 10px rgba(0,0,0,.14);--shadow-md:0 12px 40px rgba(0,0,0,.20);
+  --dur-press:180ms;--dur-hover:200ms;
+  --ease-press:cubic-bezier(.2,.8,.2,1);--press-scale:.97;--press-opacity:.85;
+  --faint:#8e8e93;--focus-ring:#c7c7cc;
+}
+html[data-theme="light"]{--faint:#6e6e73;--focus-ring:#3a3a3c;
+  --shadow-sm:0 2px 10px rgba(0,0,0,.06);--shadow-md:0 12px 40px rgba(0,0,0,.10)}
+body{line-height:1.7}
+p,.panel p,.detail-card p,footer{line-height:1.7}
+.panel p{max-width:68ch}
+h1,h2,h3{letter-spacing:-.015em}
+.hero h1{letter-spacing:-.02em}
+/* safe-area: sticky header clears the notch in standalone/landscape;
+   inline insets and footer bottom were already handled in earlier layers */
+.top{padding-top:env(safe-area-inset-top)}
+/* unified press feedback: scale(.97) + opacity, 180ms ease-press recovery */
+.btn,.searchbar button,.chip,.mini,.iconbtn,.langbtn,.fav,.quick a,.social-row a,.to-top{
+  transition:transform var(--dur-press) var(--ease-press),opacity var(--dur-press) var(--ease-press),
+  color var(--dur-hover) var(--ease),background-color var(--dur-hover) var(--ease),
+  border-color var(--dur-hover) var(--ease)}
+.btn:active,.searchbar button:active,.chip:active,.mini:active,.iconbtn:active,
+.langbtn:active,.fav:active,.quick a:active,.social-row a:active,.to-top:active{
+  transform:scale(var(--press-scale));opacity:var(--press-opacity)}
+.card{transition:transform var(--dur-hover) var(--ease),opacity var(--dur-hover) var(--ease)}
+@media(hover:hover) and (pointer:fine){
+  .card:hover,html.js-reveal .card.reveal.in:hover{transform:translateY(-2px)}
+}
+/* keyboard focus: 2px solid ring, theme-aware */
+:focus-visible{outline:2px solid var(--focus-ring);outline-offset:3px;border-radius:6px}
+/* haptic visual substitute (iOS has no navigator.vibrate): brief pulse on confirm */
+@keyframes pikerty-pulse{0%{transform:scale(1)}35%{transform:scale(1.14)}100%{transform:scale(1)}}
+.pulse{animation:pikerty-pulse .32s var(--ease-press)}
+/* coarse pointers: remaining small targets reach 44px */
+@media(pointer:coarse){
+  .mini,.btn{min-height:44px}
+  .actions a{display:inline-flex;align-items:center;min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){
+  .pulse{animation:none}
+  .btn:active,.searchbar button:active,.chip:active,.mini:active,.iconbtn:active,
+  .langbtn:active,.fav:active,.quick a:active,.social-row a:active,.to-top:active{transform:none}
+  .card:hover,html.js-reveal .card.reveal.in:hover{transform:none}
+}
