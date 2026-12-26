@@ -961,3 +961,7 @@ html[data-theme="dark"] .x-soon{color:#ffd97a;border-color:#ffd97a}
   display:inline-flex;align-items:center;min-height:40px}
  .hotkeys a,.hotkeys button{padding-top:6px;padding-bottom:6px}
 }
+
+/* v18 limited offers: highlight what/who/deadline */
+.offer-line{margin-top:10px;padding:12px 14px;border:1px solid var(--border);border-radius:14px;font-size:15px;line-height:1.75}
+.offer-line strong{font-weight:650}

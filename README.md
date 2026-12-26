@@ -10,7 +10,7 @@
 
 > 分享这个仓库给朋友，对方打开本页就能看到网站的全部内容分类与精选资源，点任意链接即可直达网站对应页面。
 
-- **173 项资源 · 15 个分类 · 20 个站内在线工具**
+- **215 项资源 · 15 个分类 · 10 项限时优惠 · 20 个站内在线工具**
 - 全站搜索（Ctrl/Cmd + K）、按分类/地区/费用/学生身份筛选、收藏与比较（保存在浏览器本地）
 - 每项资源有站内详情页：简介、费用、资格、地区、有效期、核对日期与官方入口
 - 深色/浅色模式、12 种语言、手机与电脑自适应
@@ -19,14 +19,14 @@
 
 | 分类 | 资源数 |
 | --- | --- |
-| [AI 与人工智能](https://Pikerty.github.io/ai.html) | 18 |
-| [全球大学与公开课程](https://Pikerty.github.io/courses.html) | 16 |
-| [证书与职业技能](https://Pikerty.github.io/certificates.html) | 10 |
-| [福利中心（学生福利）](https://Pikerty.github.io/benefits.html) | 10 |
-| [生活](https://Pikerty.github.io/life.html) | 5 |
-| [人文](https://Pikerty.github.io/humanities.html) | 8 |
-| [金融（官方数据与投教）](https://Pikerty.github.io/finance.html) | 8 |
-| [出国（签证与领事）](https://Pikerty.github.io/abroad.html) | 8 |
+| [AI 与人工智能](https://Pikerty.github.io/ai.html) | 22 |
+| [全球大学与公开课程](https://Pikerty.github.io/courses.html) | 17 |
+| [证书与职业技能](https://Pikerty.github.io/certificates.html) | 11 |
+| [福利中心（学生福利）](https://Pikerty.github.io/benefits.html) | 12 |
+| [生活](https://Pikerty.github.io/life.html) | 11 |
+| [人文](https://Pikerty.github.io/humanities.html) | 11 |
+| [金融（官方数据与投教）](https://Pikerty.github.io/finance.html) | 12 |
+| [出国（签证与领事）](https://Pikerty.github.io/abroad.html) | 12 |
 | [在线实用工具](https://Pikerty.github.io/tools.html) | 20 |
 | [科研与学术](https://Pikerty.github.io/research.html) | 16 |
 | [开发者与开源](https://Pikerty.github.io/developer.html) | 15 |
@@ -34,6 +34,7 @@
 | [浏览器与扩展](https://Pikerty.github.io/browser.html) | 7 |
 | [外部实用服务](https://Pikerty.github.io/utilities.html) | 10 |
 | [全球新闻与媒体](https://Pikerty.github.io/news.html) | 12 |
+| [限时优惠（官方免费活动）](https://Pikerty.github.io/offers.html) | 10 |
 
 ## 精选资源
 
@@ -50,7 +51,7 @@
 - **Google Career Certificates**（付费）— Google 职业证书项目，面向数据、IT、项目管理等方向，费用与助学金以官网为准。 [站内详情](https://Pikerty.github.io/resource.html?id=google-career-certificates) · [官方入口](https://grow.google/certificates)
 - **Microsoft Learn**（免费学习，证书/考试付费）— 微软官方学习平台，免费学习路径与付费认证考试。 [站内详情](https://Pikerty.github.io/resource.html?id=microsoft-learn) · [官方入口](https://learn.microsoft.com/training)
 
-[查看全部 173 项资源 →](https://Pikerty.github.io/resources.html) · [下载中心 →](https://Pikerty.github.io/downloads.html) · [提交资源 / 反馈失效 →](https://Pikerty.github.io/submit.html)
+[查看全部 215 项资源 →](https://Pikerty.github.io/resources.html) · [限时优惠 →](https://Pikerty.github.io/offers.html) · [下载中心 →](https://Pikerty.github.io/downloads.html) · [提交资源 / 反馈失效 →](https://Pikerty.github.io/submit.html)
 
 ---
 

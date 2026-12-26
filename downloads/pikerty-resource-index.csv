@@ -1,174 +1,216 @@
-id,name,category,subcategory,description,official_url,pricing,language,region,student_required,expires_at,last_verified
-chatgpt,ChatGPT,ai,编程,OpenAI 的通用 AI 助手，写作、编程、分析与多模态对话。,https://chatgpt.com,免费+付费,多语言,全球,否,,2026-12-22
-claude,Claude,ai,编程,Anthropic 的 AI 助手，长文本与代码能力强。,https://claude.ai,免费+付费,多语言,全球,否,,2026-12-22
-gemini,Gemini,ai,搜索,Google 的 AI 助手，与搜索和 Workspace 结合。,https://gemini.google.com,免费+付费,多语言,全球,否,,2026-12-22
-deepseek,DeepSeek,ai,开源模型,国产开源大模型与对话服务，推理能力突出。,https://www.deepseek.com,完全免费,中文/英文,中国,否,,2026-12-22
-perplexity,Perplexity,ai,搜索,带引用的 AI 搜索，适合查资料溯源。,https://www.perplexity.ai,免费+付费,多语言,全球,否,,2026-12-22
-grok,Grok,ai,对话,xAI 的 AI 助手，与 X 平台信息结合。,https://grok.com,免费+付费,多语言,全球,否,,2026-12-22
-notebooklm,NotebookLM,ai,对话,Google 的资料研读工具，上传文档生成摘要与播客。,https://notebooklm.google.com,免费+付费,多语言,全球,否,,2026-12-22
-cursor,Cursor,ai,编程,AI 原生代码编辑器，结对编程。,https://cursor.com,免费+付费,英文,全球,否,,2026-12-22
-windsurf,Windsurf,ai,编程,AI 编程 IDE，智能体式改代码。,https://windsurf.com,免费+付费,英文,全球,否,,2026-12-22
-hugging-face,Hugging Face,ai,开源模型,开源模型与数据集平台，模型试玩与托管。,https://huggingface.co,免费+付费,英文,全球,否,,2026-12-22
-google-chrome,Google Chrome,browser,浏览器与扩展,主流浏览器，扩展生态最丰富。,https://www.google.com/chrome/,完全免费,多语言,全球,否,,2026-12-22
-microsoft-edge,Microsoft Edge,browser,浏览器与扩展,微软浏览器，内置 AI 与垂直标签页。,https://www.microsoft.com/edge,完全免费,多语言,全球,否,,2026-12-22
-firefox,Firefox,browser,浏览器与扩展,Mozilla 开源浏览器，重视隐私。,https://www.mozilla.org/firefox/,完全免费,多语言,全球,否,,2026-12-22
-chrome-web-store,Chrome Web Store,browser,浏览器与扩展,Chrome 扩展与主题官方商店。,https://chromewebstore.google.com,完全免费,多语言,全球,否,,2026-12-22
-ublock-origin,uBlock Origin,browser,浏览器与扩展,高效广告与跟踪拦截扩展。,https://github.com/gorhill/uBlock,完全免费,多语言,全球,否,,2026-12-22
-bitwarden,Bitwarden,browser,浏览器与扩展,开源密码管理器，跨平台同步。,https://bitwarden.com,免费+付费,多语言,全球,否,,2026-12-22
-privacy-badger,Privacy Badger,browser,浏览器与扩展,EFF 的自动跟踪拦截扩展。,https://privacybadger.org,完全免费,多语言,全球,否,,2026-12-22
-figma,Figma,software,官方软件下载,协作式界面设计工具，浏览器即可用。,https://www.figma.com,免费+付费,英文,全球,否,,2026-12-22
-notion,Notion,software,官方软件下载,笔记、文档与项目管理一体。,https://www.notion.com,免费+付费,多语言,全球,否,,2026-12-22
-obsidian,Obsidian,software,官方软件下载,本地优先的双向链接笔记。,https://obsidian.md,免费+付费,多语言,全球,否,,2026-12-22
-vs-code,VS Code,software,官方软件下载,微软开源代码编辑器，插件生态庞大。,https://code.visualstudio.com,完全免费,多语言,全球,否,,2026-12-22
-github-desktop,GitHub Desktop,software,官方软件下载,GitHub 官方桌面客户端，图形化 Git。,https://desktop.github.com,完全免费,英文,全球,否,,2026-12-22
-davinci-resolve,DaVinci Resolve,software,官方软件下载,专业剪辑与调色，免费版功能完整。,https://www.blackmagicdesign.com/products/davinciresolve,免费+付费,多语言,全球,否,,2026-12-22
-audacity,Audacity,software,官方软件下载,开源音频录制与编辑。,https://www.audacityteam.org,完全免费,多语言,全球,否,,2026-12-22
-bbc,BBC,news,新闻媒体,英国广播公司，国际新闻与纪录片。,https://www.bbc.com,完全免费,英文/多语言,全球,否,,2026-12-22
-reuters,Reuters,news,新闻媒体,路透社，全球财经与突发新闻。,https://www.reuters.com,免费+付费,英文,全球,否,,2026-12-22
-associated-press,Associated Press,news,新闻媒体,美联社，全球通讯社新闻。,https://apnews.com,完全免费,英文,全球,否,,2026-12-22
-the-guardian,The Guardian,news,新闻媒体,英国《卫报》，开放阅读。,https://www.theguardian.com,完全免费,英文,全球,否,,2026-12-22
-financial-times,Financial Times,news,新闻媒体,英国《金融时报》，财经深度报道。,https://www.ft.com,付费,英文,全球,否,,2026-12-22
-the-new-york-times,The New York Times,news,新闻媒体,《纽约时报》，国际与深度报道。,https://www.nytimes.com,付费,英文,全球,否,,2026-12-22
-bloomberg,Bloomberg,news,新闻媒体,彭博，全球财经市场资讯。,https://www.bloomberg.com,付费,英文,全球,否,,2026-12-22
-r32,新华社,news,新闻媒体,中国国家通讯社官方网站。,https://www.news.cn,完全免费,中文,中国,否,,2026-12-22
-r33,央视新闻,news,新闻媒体,中央广播电视总台新闻频道。,https://news.cctv.com,完全免费,中文,中国,否,,2026-12-22
-r34,财新,news,新闻媒体,财经新闻与深度调查报道。,https://www.caixin.com,免费+付费,中文,中国,否,,2026-12-22
-r35,澎湃新闻,news,新闻媒体,时政与思想类新闻媒体。,https://www.thepaper.cn,完全免费,中文,中国,否,,2026-12-22
-r36,联合早报,news,新闻媒体,新加坡华文媒体，国际视角。,https://www.zaobao.com.sg,免费+付费,中文,全球,否,,2026-12-22
-google-scholar,Google Scholar,research,论文,学术文献检索，引用追踪。,https://scholar.google.com,完全免费,多语言,全球,否,,2026-12-22
-arxiv,arXiv,research,论文,预印本论文库，物理、数学、计算机。,https://arxiv.org,完全免费,英文,全球,否,,2026-12-22
-nature,Nature,research,论文,顶级综合科学期刊。,https://www.nature.com,免费+付费,英文,全球,否,,2026-12-22
-science,Science,research,论文,美国科学促进会期刊。,https://www.science.org,免费+付费,英文,全球,否,,2026-12-22
-pubmed,PubMed,research,论文,生物医学文献数据库，免费检索。,https://pubmed.ncbi.nlm.nih.gov,完全免费,英文,全球,否,,2026-12-22
-semantic-scholar,Semantic Scholar,research,论文,AI 驱动的学术搜索与引用图谱。,https://www.semanticscholar.org,完全免费,英文,全球,否,,2026-12-22
-ieee-xplore,IEEE Xplore,research,论文,电气电子与计算机工程文献库。,https://ieeexplore.ieee.org,付费,英文,全球,否,,2026-12-22
-acm-digital-library,ACM Digital Library,research,论文,计算机科学文献库。,https://dl.acm.org,付费,英文,全球,否,,2026-12-22
-springer-nature,Springer Nature,research,论文,大型学术出版平台。,https://link.springer.com,免费+付费,英文,全球,否,,2026-12-22
-sciencedirect,ScienceDirect,research,论文,Elsevier 期刊与图书平台。,https://www.sciencedirect.com,付费,英文,全球,否,,2026-12-22
-jstor,JSTOR,research,论文,人文社科期刊与图书档案。,https://www.jstor.org,免费+付费,英文,全球,否,,2026-12-22
-r48,中国知网,research,论文,中文学术期刊、学位论文数据库。,https://www.cnki.net,付费,中文,中国,否,,2026-12-22
-r49,万方数据,research,论文,中文学术与学位论文数据库。,https://www.wanfangdata.com.cn,付费,中文,中国,否,,2026-12-22
-github,GitHub,developer,开发者工具,全球最大的代码托管与协作平台。,https://github.com,免费+付费,英文,全球,否,,2026-12-22
-gitlab,GitLab,developer,开发者工具,DevOps 与代码托管平台。,https://gitlab.com,免费+付费,英文,全球,否,,2026-12-22
-stack-overflow,Stack Overflow,developer,开发者工具,程序员问答社区。,https://stackoverflow.com,完全免费,英文,全球,否,,2026-12-22
-mdn-web-docs,MDN Web Docs,developer,开发者工具,Mozilla 的 Web 开发权威文档。,https://developer.mozilla.org,完全免费,多语言,全球,否,,2026-12-22
-w3schools,W3Schools,developer,开发者工具,入门友好的 Web 技术教程。,https://www.w3schools.com,免费+付费,英文,全球,否,,2026-12-22
-vercel,Vercel,developer,开发者工具,前端部署与托管平台。,https://vercel.com,免费+付费,英文,全球,否,,2026-12-22
-cloudflare,Cloudflare,developer,开发者工具,CDN、DNS 与边缘计算平台。,https://www.cloudflare.com,免费+付费,多语言,全球,否,,2026-12-22
-docker,Docker,developer,开发者工具,容器化开发与部署工具。,https://www.docker.com,免费+付费,英文,全球,否,,2026-12-22
-npm,npm,developer,开发者工具,JavaScript 包注册表。,https://www.npmjs.com,免费+付费,英文,全球,否,,2026-12-22
-pypi,PyPI,developer,开发者工具,Python 包索引。,https://pypi.org,完全免费,英文,全球,否,,2026-12-22
-coursera,Coursera,courses,公开课,大学与企业在线课程平台。,https://www.coursera.org,免费+付费,多语言,全球,否,,2026-12-22
-edx,edX,courses,公开课,哈佛、MIT 等高校在线课程。,https://www.edx.org,免费+付费,英文,全球,否,,2026-12-22
-mit-opencourseware,MIT OpenCourseWare,courses,公开课,MIT 全部课程资料免费公开。,https://ocw.mit.edu,完全免费,英文,全球,否,,2026-12-22
-khan-academy,Khan Academy,courses,公开课,免费基础教育与练习。,https://www.khanacademy.org,完全免费,多语言,全球,否,,2026-12-22
-freecodecamp,freeCodeCamp,courses,编程课程,免费编程课程与认证。,https://www.freecodecamp.org,完全免费,英文,全球,否,,2026-12-22
-mooc,中国大学 MOOC,courses,公开课,国内高校慕课平台。,https://www.icourse163.org,免费+付费,中文,中国,否,,2026-12-22
-r66,国家智慧教育公共服务平台,courses,公开课,教育部官方教育资源平台。,https://www.smartedu.cn,完全免费,中文,中国,否,,2026-12-22
-deepl,DeepL,utilities,在线服务,高质量机器翻译。,https://www.deepl.com/translator,免费+付费,多语言,全球,否,,2026-12-22
-google,Google 翻译,utilities,在线服务,多语言翻译与图片翻译。,https://translate.google.com,完全免费,多语言,全球,否,,2026-12-22
-tinypng,TinyPNG,utilities,在线服务,图片压缩，保真度高。,https://tinypng.com,免费+付费,英文,全球,否,,2026-12-22
-squoosh,Squoosh,utilities,在线服务,Google 的本地图片压缩与格式转换。,https://squoosh.app,完全免费,英文,全球,否,,2026-12-22
-ilovepdf,iLovePDF,utilities,在线服务,PDF 合并、拆分、转换工具集。,https://www.ilovepdf.com,免费+付费,多语言,全球,否,,2026-12-22
-time-is,time.is,utilities,在线服务,精确时间与时区对照。,https://time.is,完全免费,多语言,全球,否,,2026-12-22
-wolframalpha,WolframAlpha,utilities,在线服务,计算知识引擎，数学与科学。,https://www.wolframalpha.com,免费+付费,英文,全球,否,,2026-12-22
-coolors,Coolors,utilities,在线服务,配色方案生成器。,https://coolors.co,免费+付费,英文,全球,否,,2026-12-22
-harvard-online,Harvard Online,courses,公开课,哈佛大学在线课程入口，含免费与付费课程，证书条件以课程页为准。,https://online-learning.harvard.edu,免费学习，证书/考试付费,英文,全球,否,,2026-12-22
-stanford-online,Stanford Online,courses,公开课,斯坦福大学在线学习平台，课程与专业证书项目。,https://online.stanford.edu,免费+付费,英文,全球,否,,2026-12-22
-yale-open-courses,Yale Open Courses,courses,公开课,耶鲁大学开放课程，免费观看完整课程材料。,https://oyc.yale.edu,完全免费,英文,全球,否,,2026-12-22
-openlearn,OpenLearn,courses,公开课,英国开放大学免费学习平台，含免费课程与结业声明。,https://www.open.edu/openlearn,完全免费,英文,全球,否,,2026-12-22
-google-career-certificates,Google Career Certificates,certificates,证书项目,Google 职业证书项目，面向数据、IT、项目管理等方向，费用与助学金以官网为准。,https://grow.google/certificates,付费,多语言,全球,否,,2026-12-22
-microsoft-learn,Microsoft Learn,certificates,证书项目,微软官方学习平台，免费学习路径与付费认证考试。,https://learn.microsoft.com/training,免费学习，证书/考试付费,多语言,全球,否,,2026-12-22
-aws-skill-builder,AWS Skill Builder,certificates,证书项目,亚马逊云官方培训，含免费数字课程与付费订阅。,https://skillbuilder.aws,免费+付费,多语言,全球,否,,2026-12-22
-cisco-networking-academy,Cisco Networking Academy,certificates,证书项目,思科网络学院，网络、网络安全与编程课程。,https://www.netacad.com,免费+付费,多语言,全球,否,,2026-12-22
-ibm-skillsbuild,IBM SkillsBuild,certificates,证书项目,IBM 免费技能学习平台，含 AI、数据与网络安全课程。,https://skillsbuild.org,完全免费,多语言,全球,否,,2026-12-22
-hubspot-academy,HubSpot Academy,certificates,证书项目,HubSpot 免费营销与销售课程及证书。,https://academy.hubspot.com,完全免费,多语言,全球,否,,2026-12-22
-github-student-developer-pack,GitHub Student Developer Pack,benefits,学生福利,学生开发者福利包，含多家开发工具权益，需学生身份认证。,https://education.github.com/pack,学生/教育免费,英文,全球,是,,2026-12-22
-jetbrains,JetBrains 学生计划,benefits,学生福利,JetBrains IDE 学生免费授权，需学生身份或学校邮箱认证。,https://www.jetbrains.com/community/education,学生/教育免费,多语言,全球,是,,2026-12-22
-microsoft,Microsoft 教育优惠,benefits,学生福利,微软教育产品与优惠入口，资格与地区以官网为准。,https://www.microsoft.com/education,学生/教育优惠,多语言,全球,是,,2026-12-22
-autodesk,Autodesk 教育计划,benefits,学生福利,Autodesk 软件教育授权，面向符合条件的学生与教师。,https://www.autodesk.com/education,学生/教育免费,多语言,全球,是,,2026-12-22
-model-context-protocol,Model Context Protocol,ai,开源模型,MCP 开放协议官方站，连接 AI 应用与外部工具和数据。,https://modelcontextprotocol.io,开源,英文,全球,否,,2026-12-22
-ollama,Ollama,ai,开源模型,本地运行开源大模型的工具，官方下载与模型库。,https://ollama.com,完全免费,英文,全球,否,,2026-12-22
-libreoffice,LibreOffice,software,官方软件下载,免费开源办公套件，官方下载。,https://www.libreoffice.org,完全免费,多语言,全球,否,,2026-12-22
-blender,Blender,software,官方软件下载,免费开源 3D 创作套件，官方下载。,https://www.blender.org,完全免费,多语言,全球,否,,2026-12-22
-obs-studio,OBS Studio,software,官方软件下载,免费开源直播与录屏软件，官方下载。,https://obsproject.com,完全免费,多语言,全球,否,,2026-12-22
-tool-json,JSON 格式化,tools,在线工具,站内格式化、压缩与校验 JSON。,tools.html#json,完全免费,中文,全球,否,,2026-12-22
-tool-markdown,Markdown 预览,tools,在线工具,站内编辑并预览 Markdown。,tools.html#markdown,完全免费,中文,全球,否,,2026-12-22
-tool-html,HTML 预览,tools,在线工具,站内预览 HTML 代码效果。,tools.html#html,完全免费,中文,全球,否,,2026-12-22
-tool-gradient,CSS 渐变生成器,tools,在线工具,生成 CSS 渐变代码。,tools.html#gradient,完全免费,中文,全球,否,,2026-12-22
-tool-image,图片压缩与转换,tools,在线工具,浏览器本地压缩并转换图片格式，不上传服务器。,tools.html#image,完全免费,中文,全球,否,,2026-12-22
-tool-password,密码强度检测,tools,在线工具,本地检测密码强度，不保存密码。,tools.html#password,完全免费,中文,全球,否,,2026-12-22
-tool-timestamp,时间戳转换,tools,在线工具,Unix 时间戳与日期互转。,tools.html#timestamp,完全免费,中文,全球,否,,2026-12-22
-tool-unit,单位换算,tools,在线工具,长度、重量与温度换算。,tools.html#unit,完全免费,中文,全球,否,,2026-12-22
-tool-base,进制转换,tools,在线工具,二进制、八进制、十进制、十六进制互转。,tools.html#base,完全免费,中文,全球,否,,2026-12-22
-tool-diff,文本比较,tools,在线工具,逐行比较两段文本差异。,tools.html#diff,完全免费,中文,全球,否,,2026-12-22
-tool-count,字数统计,tools,在线工具,统计字数、字符与行数。,tools.html#count,完全免费,中文,全球,否,,2026-12-22
-tool-regex,正则表达式测试,tools,在线工具,本地测试正则匹配。,tools.html#regex,完全免费,中文,全球,否,,2026-12-22
-tool-base64,Base64 编解码,tools,在线工具,Base64 编码与解码。,tools.html#base64,完全免费,中文,全球,否,,2026-12-22
-tool-url,URL 编解码,tools,在线工具,URL 编码与解码。,tools.html#url,完全免费,中文,全球,否,,2026-12-22
-tool-color,颜色选择器,tools,在线工具,取色并转换 HEX/RGB。,tools.html#color,完全免费,中文,全球,否,,2026-12-22
-tool-calc,在线计算器,tools,在线工具,基础四则运算计算器。,tools.html#calc,完全免费,中文,全球,否,,2026-12-22
-resource-index-csv,PIKERTY 资源索引 CSV,developer,开发者工具,本站资源目录的可下载 CSV 索引，便于离线查阅与二次整理。,,完全免费,中文,全球,否,,2026-12-22
-figma-education,Figma 教育计划,benefits,学生福利,Figma 教育版计划，需符合教育资格。,https://www.figma.com/education,学生/教育免费,多语言,全球,是,,2026-12-22
-cloudflare-free,Cloudflare 免费计划,benefits,学生福利,Cloudflare 免费 CDN、DNS 与安全服务层。,https://www.cloudflare.com/plans/free,免费+付费,多语言,全球,否,,2026-12-22
-tool-hash,文本哈希 SHA-256,tools,在线工具,本地计算文本 SHA-256，不上传。,tools.html#hash,完全免费,多语言,全球,否,,2026-12-22
-elevenlabs,ElevenLabs,ai,语音,AI 语音合成与配音，文本转自然语音。,https://elevenlabs.io,免费+付费,多语言,全球,否,,2026-12-24
-runway,Runway,ai,视频,AI 视频生成与编辑，文本/图片生成视频。,https://runwayml.com,免费+付费,多语言,全球,否,,2026-12-24
-suno,Suno,ai,语音,AI 音乐生成，用文字描述创作歌曲。,https://suno.com,免费+付费,多语言,全球,否,,2026-12-24
-leonardo,Leonardo.Ai,ai,图像,AI 图片生成与素材创作平台。,https://leonardo.ai,免费+付费,多语言,全球,否,,2026-12-24
-mistral,Mistral AI,ai,开源模型,欧洲 AI 公司，对话助手与开源模型。,https://mistral.ai,免费+付费,多语言,全球,否,,2026-12-24
-kimi,Kimi,ai,对话,月之暗面 AI 助手，长文本阅读与分析。,https://www.kimi.com,完全免费,多语言,中国,否,,2026-12-24
-cs50,Harvard CS50,courses,编程课程,哈佛计算机科学入门课，免费旁听。,https://cs50.harvard.edu,免费学习，证书/考试付费,多语言,全球,否,,2026-12-24
-duolingo,Duolingo,courses,语言,游戏化语言学习，免费学外语。,https://www.duolingo.com,免费+付费,多语言,全球,否,,2026-12-24
-openstax,OpenStax,courses,免费教材,免费开放教材，大学与高中学科。,https://openstax.org,完全免费,多语言,全球,否,,2026-12-24
-gutenberg,Project Gutenberg,courses,免费教材,免费公版电子书图书馆。,https://www.gutenberg.org,完全免费,多语言,全球,否,,2026-12-24
-3blue1brown,3Blue1Brown,courses,公开课,可视化数学讲解，线性代数与微积分。,https://www.3blue1brown.com,完全免费,多语言,全球,否,,2026-12-24
-databricks-academy,Databricks Academy,certificates,证书项目,数据与 AI 免费课程与认证学习路径。,https://www.databricks.com/learn/training,免费学习，证书/考试付费,多语言,全球,否,,2026-12-24
-trailhead,Salesforce Trailhead,certificates,证书项目,免费学习 Salesforce 与职业技能徽章。,https://trailhead.salesforce.com,完全免费,多语言,全球,否,,2026-12-24
-oracle-university,Oracle University,certificates,证书项目,Oracle 云与数据库培训与认证。,https://education.oracle.com,免费+付费,多语言,全球,否,,2026-12-24
-google-digital-garage,Google 数字人才培养计划,certificates,证书项目,免费数字营销与职业技能课程。,https://grow.google/,完全免费,多语言,全球,否,,2026-12-25
-notion-education,Notion 教育计划,benefits,学生福利,学生与教师免费使用 Notion Plus。,https://www.notion.com/product/notion-for-education,学生/教育免费,多语言,全球,是,,2026-12-24
-canva-education,Canva 教育版,benefits,学生福利,师生免费使用 Canva 设计工具。,https://www.canva.com/education/,学生/教育免费,多语言,全球,是,,2026-12-24
-azure-students,Microsoft Azure 学生计划,benefits,学生福利,学生免费云额度，无需信用卡。,https://azure.microsoft.com/free/students,学生/教育免费,多语言,全球,是,,2026-12-24
-adobe-students,Adobe 学生计划,benefits,学生福利,Creative Cloud 学生优惠订阅。,https://www.adobe.com/creativecloud/buy/students.html,学生/教育优惠,多语言,全球,是,,2026-12-24
-codepen,CodePen,developer,开发者工具,在线前端代码编辑与分享。,https://codepen.io,免费+付费,多语言,全球,否,,2026-12-24
-replit,Replit,developer,开发者工具,浏览器里写代码、运行与部署应用。,https://replit.com,免费+付费,多语言,全球,否,,2026-12-24
-supabase,Supabase,developer,开发者工具,开源后端平台：数据库、认证与存储。,https://supabase.com,免费+付费,多语言,全球,否,,2026-12-24
-shadcn,shadcn/ui,developer,开发者工具,可复制的 React UI 组件集合。,https://ui.shadcn.com,开源,多语言,全球,否,,2026-12-24
-zotero,Zotero,research,文献管理,免费文献管理与引用工具。,https://www.zotero.org,完全免费,多语言,全球,否,,2026-12-24
-kaggle-datasets,Kaggle Datasets,research,数据集,公开数据集与数据科学竞赛。,https://www.kaggle.com/datasets,完全免费,多语言,全球,否,,2026-12-24
-core,CORE,research,论文,全球开放获取论文聚合搜索。,https://core.ac.uk,完全免费,多语言,全球,否,,2026-12-24
-photopea,Photopea,utilities,在线服务,浏览器里的免费图片编辑器，兼容 PSD。,https://www.photopea.com,免费+付费,多语言,全球,否,,2026-12-24
-excalidraw,Excalidraw,utilities,在线服务,手绘风在线白板与流程图。,https://excalidraw.com,完全免费,多语言,全球,否,,2026-12-24
-tool-qr,二维码生成器,tools,在线工具,本地生成二维码，文本不上传。,tools.html#qr,完全免费,多语言,全球,否,,2026-12-24
-tool-pwgen,密码生成器,tools,在线工具,本地随机生成强密码。,tools.html#pwgen,完全免费,多语言,全球,否,,2026-12-24
-tool-case,大小写转换,tools,在线工具,大写、小写、标题式、camelCase、snake_case。,tools.html#case,完全免费,多语言,全球,否,,2026-12-24
-12306,中国铁路 12306,life,出行,官方火车票预订、改签与退票入口，无服务费。,https://www.12306.cn,完全免费,中文,中国,否,,2026-12-25
-gjzwfw,国家政务服务平台,life,优惠活动,国务院官方政务服务总入口，社保、公积金、证件等一网通办。,https://gjzwfw.www.gov.cn,完全免费,中文,中国,否,,2026-12-25
-nhsa,国家医保服务平台,life,优惠活动,医保参保、异地就医备案、医保码等官方服务。,https://fuwu.nhsa.gov.cn,完全免费,中文,中国,否,,2026-12-25
-12315,全国 12315 平台,life,购物,市场监管总局官方消费投诉举报入口，网购维权先走这里。,https://www.12315.cn,完全免费,中文,中国,否,,2026-12-25
-weather-cn,中国天气网,life,出行,中国气象局官方天气预报与预警信息。,https://www.weather.com.cn,完全免费,中文,中国,否,,2026-12-25
-nlc,国家图书馆,humanities,图书馆,馆藏检索、数字资源与古籍在线阅读官方入口。,https://www.nlc.cn,完全免费,中文,中国,否,,2026-12-25
-dpm,故宫博物院,humanities,博物馆,故宫官方门票预约、数字文物库与展览信息。,https://www.dpm.org.cn,完全免费,中文,中国,否,,2026-12-25
-chnmuseum,中国国家博物馆,humanities,博物馆,国博官方预约、展览与馆藏信息。,https://www.chnmuseum.cn,完全免费,中文,中国,否,,2026-12-25
-british-museum,大英博物馆,humanities,博物馆,大英博物馆官方馆藏在线检索与参观信息，免费参观。,https://www.britishmuseum.org,完全免费,英文,全球,否,,2026-12-25
-metmuseum,大都会艺术博物馆,humanities,艺术,大都会艺术博物馆官方开放获取馆藏图片与参观信息。,https://www.metmuseum.org,完全免费,英文,全球,否,,2026-12-25
-louvre,卢浮宫博物馆,humanities,博物馆,卢浮宫官方门票、馆藏与参观信息。,https://www.louvre.fr,完全免费,多语言,全球,否,,2026-12-25
-archive-org,Internet Archive,humanities,图书馆,非营利数字图书馆，免费借阅电子书、音视频与网页存档。,https://archive.org,完全免费,多语言,全球,否,,2026-12-25
-wikisource,维基文库,humanities,文学,自由的公共领域文献图书馆，古籍与经典原文免费阅读。,https://zh.wikisource.org,完全免费,中文,全球,否,,2026-12-25
-pbc,中国人民银行,finance,官方数据,央行官方货币政策、利率与金融统计数据。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.pbc.gov.cn,完全免费,中文,中国,否,,2026-12-25
-stats-gov,国家统计局,finance,官方数据,GDP、CPI、就业等官方统计数据与发布。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.stats.gov.cn,完全免费,中文,中国,否,,2026-12-25
-csrc,中国证监会,finance,理财知识,证券期货监管官方信息与投资者保护。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.csrc.gov.cn,完全免费,中文,中国,否,,2026-12-25
-nfra,国家金融监督管理总局,finance,理财知识,银行保险监管官方信息与消费者权益保护。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.nfra.gov.cn,完全免费,中文,中国,否,,2026-12-25
-sse,上海证券交易所,finance,官方数据,上交所官方行情、公告与投资者教育。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.sse.com.cn,完全免费,中文,中国,否,,2026-12-25
-szse,深圳证券交易所,finance,官方数据,深交所官方行情、公告与投资者教育。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.szse.cn,完全免费,中文,中国,否,,2026-12-25
-investor-org,中国投资者网,finance,理财知识,证监会投资者保护官方投教平台，防诈骗与维权指引。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.investor.org.cn,完全免费,中文,中国,否,,2026-12-25
-fred,FRED 经济数据,finance,官方数据,圣路易斯联储免费经济数据库，全球宏观指标。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://fred.stlouisfed.org,完全免费,英文,全球,否,,2026-12-25
-cs-mfa,中国领事服务网,abroad,领事服务,外交部官方领事保护、护照签证与海外安全提醒。,https://cs.mfa.gov.cn,完全免费,中文,中国,否,,2026-12-25
-nia,国家移民管理局,abroad,出入境证件,护照、往来港澳台证件与出入境官方办理入口。,https://www.nia.gov.cn,完全免费,中文,中国,否,,2026-12-25
-us-visa,美国签证官方信息,abroad,签证,美国国务院官方签证类型、申请流程与费用说明。,https://travel.state.gov,完全免费,英文,全球,否,,2026-12-25
-uk-visa,英国签证与移民,abroad,签证,英国政府官方签证、移民与入籍入口。,https://www.gov.uk/browse/visas-immigration,完全免费,英文,全球,否,,2026-12-25
-canada-ircc,加拿大移民与签证,abroad,签证,加拿大政府官方移民、签证与公民服务入口。,https://www.canada.ca/en/immigration-refugees-citizenship.html,完全免费,英文/法文,全球,否,,2026-12-25
-au-immi,澳大利亚签证与移民,abroad,签证,澳大利亚内政部官方签证与移民入口。,https://immi.homeaffairs.gov.au,完全免费,英文,全球,否,,2026-12-25
-jp-visa,日本签证官方信息,abroad,签证,日本外务省官方签证类型与申请说明。,https://www.mofa.go.jp/j_info/visit/visa/index.html,完全免费,英文,全球,否,,2026-12-25
-sg-ica,新加坡移民与关卡局,abroad,签证,新加坡官方签证、入境与证件服务入口。,https://www.ica.gov.sg,完全免费,英文,全球,否,,2026-12-25
+id,name,category,subcategory,description,official_url,pricing,language,region,student_required,expires_at,last_verified,eligibility,claim_steps,limited_offer
+chatgpt,ChatGPT,ai,编程,OpenAI 的通用 AI 助手，写作、编程、分析与多模态对话。,https://chatgpt.com,免费+付费,多语言,全球,否,,2026-12-22,支持地区用户可用，免登录可有限对话、注册账号后功能更全；免费层有模型与次数限制，Plus/Pro等付费解锁更高额度；待核实：中国大陆官方可用性及当前免费额度,,否
+claude,Claude,ai,编程,Anthropic 的 AI 助手，长文本与代码能力强。,https://claude.ai,免费+付费,多语言,全球,否,,2026-12-22,支持地区用户注册账号使用；免费层有对话次数与模型限制，Pro/Max付费提高额度；待核实：中国大陆官方可用性及当前免费额度,,否
+gemini,Gemini,ai,搜索,Google 的 AI 助手，与搜索和 Workspace 结合。,https://gemini.google.com,免费+付费,多语言,全球,否,,2026-12-22,需Google账号，支持地区可用；免费层有模型与功能限制，Google AI Pro/Ultra等付费提高额度，学生优惠限指定国家与学校验证；待核实：中国大陆可用性、学生优惠覆盖地区,,否
+deepseek,DeepSeek,ai,开源模型,国产开源大模型与对话服务，推理能力突出。,https://www.deepseek.com,完全免费,中文/英文,中国,否,,2026-12-22,面向中国等地区用户，注册账号后免费对话，深度思考等功能受服务器与次数限制；API按量付费、与网页免费层分开；待核实：注册是否强制手机号、免费次数上限,,否
+perplexity,Perplexity,ai,搜索,带引用的 AI 搜索，适合查资料溯源。,https://www.perplexity.ai,免费+付费,多语言,全球,否,,2026-12-22,访客可有限搜索，注册账号保存历史与收藏；免费层高级搜索次数受限，Pro付费提高额度；待核实：当前免费高级搜索次数及中国大陆可用性,,否
+grok,Grok,ai,对话,xAI 的 AI 助手，与 X 平台信息结合。,https://grok.com,免费+付费,多语言,全球,否,,2026-12-22,需Grok或X账号，支持地区可用；免费层对话与图片等功能次数受限，付费订阅提高额度；待核实：当前免费额度与中国大陆可用性,,否
+notebooklm,NotebookLM,ai,对话,Google 的资料研读工具，上传文档生成摘要与播客。,https://notebooklm.google.com,免费+付费,多语言,全球,否,,2026-12-22,需Google账号，支持地区可用；免费层笔记本、来源数量与音频生成次数受限，付费计划提高上限；待核实：当前免费上限数字及中国大陆可用性,,否
+cursor,Cursor,ai,编程,AI 原生代码编辑器，结对编程。,https://cursor.com,免费+付费,英文,全球,否,,2026-12-22,任何开发者可下载，注册账号使用AI功能；免费Hobby层Agent与Tab补全额度有限，付费计划提高模型额度；学生优惠如有须按官网验证在读身份；待核实：当前免费额度与学生优惠条件,,否
+windsurf,Windsurf,ai,编程,AI 编程 IDE，智能体式改代码。,https://windsurf.com,免费+付费,英文,全球,否,,2026-12-22,任何开发者可下载并注册账号；免费层AI补全与Agent额度有限，付费计划提高额度；待核实：产品品牌/入口现状、当前免费额度及学生优惠,,否
+hugging-face,Hugging Face,ai,开源模型,开源模型与数据集平台，模型试玩与托管。,https://huggingface.co,免费+付费,英文,全球,否,,2026-12-22,访客可浏览公开模型与数据集，上传、讨论及托管需注册账号；公开托管有免费层，私有存储、GPU计算与团队功能付费；各模型另受自身许可证限制,,否
+google-chrome,Google Chrome,browser,浏览器与扩展,主流浏览器，扩展生态最丰富。,https://www.google.com/chrome/,完全免费,多语言,全球,否,,2026-12-22,所有用户可免费下载安装，无需Google账号即可浏览；同步、扩展安装等需Google账号，地区可用性以官网为准。待核实：当前版本系统要求与地区下载限制,,否
+microsoft-edge,Microsoft Edge,browser,浏览器与扩展,微软浏览器，内置 AI 与垂直标签页。,https://www.microsoft.com/edge,完全免费,多语言,全球,否,,2026-12-22,所有用户可免费使用，无需Microsoft账号即可浏览；同步等功能需Microsoft账号。待核实：非Windows平台可用性与AI功能地区限制,,否
+firefox,Firefox,browser,浏览器与扩展,Mozilla 开源浏览器，重视隐私。,https://www.mozilla.org/firefox/,完全免费,多语言,全球,否,,2026-12-22,所有用户可免费下载使用，无需Mozilla账号即可浏览；同步需Mozilla账号。待核实：官方页当前免费与系统支持表述,,否
+chrome-web-store,Chrome Web Store,browser,浏览器与扩展,Chrome 扩展与主题官方商店。,https://chromewebstore.google.com,完全免费,多语言,全球,否,,2026-12-22,访客可浏览扩展；安装扩展通常需Chrome浏览器，部分扩展付费或需Google账号，地区可用性受限。待核实：当前地区可用性与付费扩展规则,,否
+ublock-origin,uBlock Origin,browser,浏览器与扩展,高效广告与跟踪拦截扩展。,https://github.com/gorhill/uBlock,完全免费,多语言,全球,否,,2026-12-25,所有用户免费开源使用，无需账号，本地在浏览器内拦截；Chrome Web Store版已移除，Firefox/Edge等渠道或手动安装，功能受浏览器Manifest版本限制,,否
+bitwarden,Bitwarden,browser,浏览器与扩展,开源密码管理器，跨平台同步。,https://bitwarden.com,免费+付费,多语言,全球,否,,2026-12-22,个人用户注册账号后可用免费版跨设备同步密码；高级功能如内置验证器、附件、紧急访问等需付费Premium/Families。待核实：免费版当前共享人数与功能边界,,否
+privacy-badger,Privacy Badger,browser,浏览器与扩展,EFF 的自动跟踪拦截扩展。,https://privacybadger.org,完全免费,多语言,全球,否,,2026-12-25,所有用户免费使用EFF扩展，无需账号，本地在浏览器内学习并拦截第三方跟踪；需授予访问网站数据权限,,否
+figma,Figma,software,官方软件下载,协作式界面设计工具，浏览器即可用。,https://www.figma.com,免费+付费,英文,全球,否,,2026-12-25,注册账号后可用免费Starter：1个文件夹内3个Design/Sites文件、3个FigJam、3个Slides，草稿不限，版本历史30天，无Dev Mode/团队库；更多文件与协作需付费,,否
+notion,Notion,software,官方软件下载,笔记、文档与项目管理一体。,https://www.notion.com,免费+付费,多语言,全球,否,,2026-12-25,注册账号后个人可免费使用Free版，每工作区文件存储512MB，多人协作与Notion AI受限；学生/教师用学校邮箱可申请免费教育版；更大存储与团队功能需付费,,否
+obsidian,Obsidian,software,官方软件下载,本地优先的双向链接笔记。,https://obsidian.md,免费+付费,多语言,全球,否,,2026-12-25,所有用户可免费下载本地使用，无需账号，笔记保存在本地设备可离线用；官方Sync/Publish为付费增值服务,,否
+vs-code,VS Code,software,官方软件下载,微软开源代码编辑器，插件生态庞大。,https://code.visualstudio.com,完全免费,多语言,全球,否,,2026-12-25,所有用户可免费下载本地使用，Windows/macOS/Linux及浏览器版，无需账号即可编辑代码；部分扩展或AI服务可能需账号/付费,,否
+github-desktop,GitHub Desktop,software,官方软件下载,GitHub 官方桌面客户端，图形化 Git。,https://desktop.github.com,完全免费,英文,全球,否,,2026-12-22,所有用户可免费下载本地使用；连接GitHub仓库需GitHub账号，私有仓库权限取决于账号计划。待核实：当前支持系统与账号要求,,否
+davinci-resolve,DaVinci Resolve,software,官方软件下载,专业剪辑与调色，免费版功能完整。,https://www.blackmagicdesign.com/products/davinciresolve,免费+付费,多语言,全球,否,,2026-12-22,注册/下载后可免费使用基础剪辑调色版，本地处理；Studio版高级特效、协作等需付费授权。待核实：免费版当前功能与分辨率/水印边界,,否
+audacity,Audacity,software,官方软件下载,开源音频录制与编辑。,https://www.audacityteam.org,完全免费,多语言,全球,否,,2026-12-22,所有用户可免费下载本地录制编辑音频，无需账号。待核实：当前版本系统支持与可选云功能账号要求,,否
+bbc,BBC,news,新闻媒体,英国广播公司，国际新闻与纪录片。,https://www.bbc.com,完全免费,英文/多语言,全球,否,,2026-12-22,全球访客可免费阅读部分新闻；BBC iPlayer等视频服务限英国且需BBC账号与电视执照，国际版可能有广告/付费。待核实：当前国际版付费与账号规则,,否
+reuters,Reuters,news,新闻媒体,路透社，全球财经与突发新闻。,https://www.reuters.com,免费+付费,英文,全球,否,,2026-12-22,访客可免费读部分新闻，注册账号可扩大额度；完整阅读需付费订阅，地区价格不同。待核实：当前免费篇数与订阅边界,,否
+associated-press,Associated Press,news,新闻媒体,美联社，全球通讯社新闻。,https://apnews.com,完全免费,英文,全球,否,,2026-12-22,所有访客可免费阅读AP News，无需付费订阅；个性化等功能可能需账号。待核实：当前账号与地区限制,,否
+the-guardian,The Guardian,news,新闻媒体,英国《卫报》，开放阅读。,https://www.theguardian.com,完全免费,英文,全球,否,,2026-12-22,所有访客可免费在线阅读网站新闻，无硬付费墙；App无限阅读、无广告等需付费支持者订阅。待核实：当前App免费篇数,,否
+financial-times,Financial Times,news,新闻媒体,英国《金融时报》，财经深度报道。,https://www.ft.com,付费,英文,全球,否,,2026-12-22,访客仅可看少量免费/试读内容，完整财经报道需注册并付费订阅，学生/机构有优惠通道。待核实：当前试读篇数与学生资格,,否
+the-new-york-times,The New York Times,news,新闻媒体,《纽约时报》，国际与深度报道。,https://www.nytimes.com,付费,英文,全球,否,,2026-12-22,访客可看少量免费文章，完整阅读需付费订阅账号，地区定价不同。待核实：当前免费篇数,,否
+bloomberg,Bloomberg,news,新闻媒体,彭博，全球财经市场资讯。,https://www.bloomberg.com,付费,英文,全球,否,,2026-12-22,访客可看少量免费文章，完整财经市场资讯需付费订阅账号。待核实：当前免费篇数与地区定价,,否
+r32,新华社,news,新闻媒体,中国国家通讯社官方网站。,https://www.news.cn,完全免费,中文,中国,否,,2026-12-22,所有访客可免费浏览新华社官网新闻，无需账号；转载使用受版权条款限制。待核实：稿件转载授权边界,,否
+r33,央视新闻,news,新闻媒体,中央广播电视总台新闻频道。,https://news.cctv.com,完全免费,中文,中国,否,,2026-12-22,所有访客可免费浏览央视新闻网页，无需账号；部分视频可能有地区版权限制。待核实：视频地区限制,,否
+r34,财新,news,新闻媒体,财经新闻与深度调查报道。,https://www.caixin.com,免费+付费,中文,中国,否,,2026-12-22,访客可免费读部分财新新闻，深度报道需注册并付费订阅。待核实：当前免费篇数与订阅档位,,否
+r35,澎湃新闻,news,新闻媒体,时政与思想类新闻媒体。,https://www.thepaper.cn,完全免费,中文,中国,否,,2026-12-22,所有访客可免费浏览澎湃新闻，无需付费；评论等互动需账号。待核实：当前互动账号要求,,否
+r36,联合早报,news,新闻媒体,新加坡华文媒体，国际视角。,https://www.zaobao.com.sg,免费+付费,中文,全球,否,,2026-12-22,访客可免费读部分联合早报新闻，完整阅读需付费订阅，海外地区定价不同。待核实：当前免费篇数,,否
+google-scholar,Google Scholar,research,论文,学术文献检索，引用追踪。,https://scholar.google.com,完全免费,多语言,全球,否,,2026-12-22,所有访客可免费检索学术文献，无需账号；全文能否打开取决于出版商开放获取或机构订阅，Google服务地区可用性受限。待核实：当前地区可用性,,否
+arxiv,arXiv,research,论文,预印本论文库，物理、数学、计算机。,https://arxiv.org,完全免费,英文,全球,否,,2026-12-25,所有访客可免费检索下载开放获取预印本，无需账号；投稿需注册账号并满足学科背书等要求，论文未经arXiv同行评审,,否
+nature,Nature,research,论文,顶级综合科学期刊。,https://www.nature.com,免费+付费,英文,全球,否,,2026-12-22,访客可免费看摘要与开放获取文章；订阅期刊全文需个人付费或机构订阅账号。待核实：当前开放获取与单篇购买边界,,否
+science,Science,research,论文,美国科学促进会期刊。,https://www.science.org,免费+付费,英文,全球,否,,2026-12-22,访客可免费看部分内容与摘要；完整期刊文章需AAAS会员/订阅或机构账号。待核实：当前免费内容边界,,否
+pubmed,PubMed,research,论文,生物医学文献数据库，免费检索。,https://pubmed.ncbi.nlm.nih.gov,完全免费,英文,全球,否,,2026-12-22,所有访客可免费检索生物医学引文与摘要；全文链接至PubMed Central免费或出版商付费页。待核实：官方页免费表述与全文边界,,否
+semantic-scholar,Semantic Scholar,research,论文,AI 驱动的学术搜索与引用图谱。,https://www.semanticscholar.org,完全免费,英文,全球,否,,2026-12-22,所有访客可免费检索论文与引用图谱，无需账号；保存文库等功能需注册，API有速率限制。待核实：当前API额度,,否
+ieee-xplore,IEEE Xplore,research,论文,电气电子与计算机工程文献库。,https://ieeexplore.ieee.org,付费,英文,全球,否,,2026-12-22,访客可免费检索摘要；全文下载需IEEE会员、个人付费或机构订阅账号。待核实：当前单篇价格与会员权益,,否
+acm-digital-library,ACM Digital Library,research,论文,计算机科学文献库。,https://dl.acm.org,付费,英文,全球,否,,2026-12-22,访客可检索部分元数据；全文需ACM会员、机构订阅或单篇付费。待核实：当前开放获取范围,,否
+springer-nature,Springer Nature,research,论文,大型学术出版平台。,https://link.springer.com,免费+付费,英文,全球,否,,2026-12-22,访客可免费看开放获取文章与摘要；订阅内容需机构账号或单篇付费。待核实：当前单篇与机构访问边界,,否
+sciencedirect,ScienceDirect,research,论文,Elsevier 期刊与图书平台。,https://www.sciencedirect.com,付费,英文,全球,否,,2026-12-22,访客可检索摘要与开放获取文章；多数全文需机构订阅或单篇付费账号。待核实：当前开放获取标识与价格,,否
+jstor,JSTOR,research,论文,人文社科期刊与图书档案。,https://www.jstor.org,免费+付费,英文,全球,否,,2026-12-25,注册个人账号后每30天可免费在线读10篇文章，开放免费内容不计额度；更多阅读/PDF下载需学校图书馆账号或付费JPASS,,否
+r48,中国知网,research,论文,中文学术期刊、学位论文数据库。,https://www.cnki.net,付费,中文,中国,否,,2026-12-22,访客可检索知网题录摘要；全文下载通常需机构账号或个人付费，校外访问取决于学校开通。待核实：个人付费与校外访问当前规则,,否
+r49,万方数据,research,论文,中文学术与学位论文数据库。,https://www.wanfangdata.com.cn,付费,中文,中国,否,,2026-12-22,访客可检索万方题录摘要；全文需机构账号或个人付费。待核实：当前个人付费与机构访问规则,,否
+github,GitHub,developer,开发者工具,全球最大的代码托管与协作平台。,https://github.com,免费+付费,英文,全球,否,,2026-12-25,访客可浏览公开仓库；注册免费账号可建不限公开/私有仓库，私有仓库功能受限，含500MB Packages、每月120 Codespaces核心小时与15GB存储、每月12美元Actions计算额度；高级私有功能需付费,,否
+gitlab,GitLab,developer,开发者工具,DevOps 与代码托管平台。,https://gitlab.com,免费+付费,英文,全球,否,,2026-12-22,注册账号可免费使用基础仓库与CI额度；高级安全、合规与更大CI额度需付费，SaaS与自托管规则不同。待核实：当前免费CI分钟与用户上限,,否
+stack-overflow,Stack Overflow,developer,开发者工具,程序员问答社区。,https://stackoverflow.com,完全免费,英文,全球,否,,2026-12-22,所有访客可免费浏览问答；提问、回答、投票需注册账号并受声望权限限制。待核实：当前新用户权限边界,,否
+mdn-web-docs,MDN Web Docs,developer,开发者工具,Mozilla 的 Web 开发权威文档。,https://developer.mozilla.org,完全免费,多语言,全球,否,,2026-12-22,所有访客可免费查阅Web文档，无需账号；贡献编辑需账号。待核实：当前贡献账号要求,,否
+w3schools,W3Schools,developer,开发者工具,入门友好的 Web 技术教程。,https://www.w3schools.com,免费+付费,英文,全球,否,,2026-12-22,所有访客可免费学习教程；证书、付费课程与无广告等需付费账号。待核实：当前免费与付费课程边界,,否
+vercel,Vercel,developer,开发者工具,前端部署与托管平台。,https://vercel.com,免费+付费,英文,全球,否,,2026-12-22,注册账号可用免费Hobby部署个人非商业项目，有月度流量/函数额度，超限暂停；商业用途与团队协作需付费Pro。待核实：当前Hobby具体额度数值,,否
+cloudflare,Cloudflare,developer,开发者工具,CDN、DNS 与边缘计算平台。,https://www.cloudflare.com,免费+付费,多语言,全球,否,,2026-12-22,注册账号并接入自有域名可用免费版DNS/CDN/SSL/DDoS防护；高级WAF、图片优化与开发者产品超额需付费。待核实：当前免费版规则数与Workers额度,,否
+docker,Docker,developer,开发者工具,容器化开发与部署工具。,https://www.docker.com,免费+付费,英文,全球,否,,2026-12-25,个人开发者注册账号可用免费Personal：1用户、含Docker Desktop/Engine/Hub、1个私有Hub仓库、每小时100次Hub拉取；无限拉取与团队治理需付费Pro/Team/Business,,否
+npm,npm,developer,开发者工具,JavaScript 包注册表。,https://www.npmjs.com,免费+付费,英文,全球,否,,2026-12-22,所有用户可免费下载公开包无需账号；发布包需注册npm账号，私有包与组织功能需付费。待核实：当前私有包免费边界,,否
+pypi,PyPI,developer,开发者工具,Python 包索引。,https://pypi.org,完全免费,英文,全球,否,,2026-12-22,所有用户可免费下载公开Python包无需账号；发布项目需注册账号并遵守命名与文件大小限制。待核实：当前上传大小限制,,否
+coursera,Coursera,courses,公开课,大学与企业在线课程平台。,https://www.coursera.org,免费+付费,多语言,全球,否,,2026-12-22,任何人注册账号学习，部分课程可免费旁听但作业与证书受限；专项课程与证书多为订阅付费，部分课程可申请助学金；待核实：各课程旁听与助学金资格,,否
+edx,edX,courses,公开课,哈佛、MIT 等高校在线课程。,https://www.edx.org,免费+付费,英文,全球,否,,2026-12-22,任何人注册账号，部分课程免费旁听，验证证书与部分作业需付费升级；学校学分项目另有入学与地区要求；待核实：各课程旁听范围与证书价,,否
+mit-opencourseware,MIT OpenCourseWare,courses,公开课,MIT 全部课程资料免费公开。,https://ocw.mit.edu,完全免费,英文,全球,否,,2026-12-25,全球任何人免费在线学习课程材料，无需MIT学生身份、不发学分；以自学材料为主，不等同于MIT正式课程或学位,,否
+khan-academy,Khan Academy,courses,公开课,免费基础教育与练习。,https://www.khanacademy.org,完全免费,多语言,全球,否,,2026-12-22,全球学习者免费使用课程，注册账号可保存进度，教师与家长账号可管理班级/孩子；无证书付费墙；待核实：部分地区内容与语言可用性,,否
+freecodecamp,freeCodeCamp,courses,编程课程,免费编程课程与认证。,https://www.freecodecamp.org,完全免费,英文,全球,否,,2026-12-25,全球任何人免费学习，注册账号保存进度；课程、项目、考试与可验证证书均免费，无学生身份要求,,否
+mooc,中国大学 MOOC,courses,公开课,国内高校慕课平台。,https://www.icourse163.org,免费+付费,中文,中国,否,,2026-12-22,面向中国学习者，注册账号选课，多数课程免费学习；认证证书、部分专栏或服务付费，高校学分认定由学校决定；待核实：证书收费范围,,否
+r66,国家智慧教育公共服务平台,courses,公开课,教育部官方教育资源平台。,https://www.smartedu.cn,完全免费,中文,中国,否,,2026-12-22,面向中国师生与公众免费使用国家智慧教育资源，部分功能需注册账号，学校应用可能需学校统一开通；不直接授予学分或学历；待核实：个人账号可访问范围,,否
+deepl,DeepL,utilities,在线服务,高质量机器翻译。,https://www.deepl.com/translator,免费+付费,多语言,全球,否,,2026-12-22,访客可免费翻译短文本，注册免费账号有月度字符与文件翻译额度；更大字符量、文件数与术语表需付费Pro，地区可用性受限。待核实：当前免费字符/文件额度数值,,否
+google,Google 翻译,utilities,在线服务,多语言翻译与图片翻译。,https://translate.google.com,完全免费,多语言,全球,否,,2026-12-22,所有访客可免费使用Google翻译网页文本翻译，无需账号；文档翻译有大小限制，Google服务地区可用性受限。待核实：当前文档大小与地区限制,,否
+tinypng,TinyPNG,utilities,在线服务,图片压缩，保真度高。,https://tinypng.com,免费+付费,英文,全球,否,,2026-12-25,所有访客可免费在线压缩，无需账号，每次最多20张、每张最大5MB，图片上传服务器处理；更大文件与批量需付费,,否
+squoosh,Squoosh,utilities,在线服务,Google 的本地图片压缩与格式转换。,https://squoosh.app,完全免费,英文,全球,否,,2026-12-25,所有访客可免费使用，无需账号，图片在本地浏览器处理不离开设备,,否
+ilovepdf,iLovePDF,utilities,在线服务,PDF 合并、拆分、转换工具集。,https://www.ilovepdf.com,免费+付费,多语言,全球,否,,2026-12-22,访客可免费使用基础PDF工具，每任务有文件数与大小上限，文件上传服务器处理；OCR、更大文件与批量需付费Premium。待核实：当前各工具免费上限,,否
+time-is,time.is,utilities,在线服务,精确时间与时区对照。,https://time.is,完全免费,多语言,全球,否,,2026-12-22,所有访客可免费查看准确时间与时区，无需账号。待核实：当前广告与地区显示规则,,否
+wolframalpha,WolframAlpha,utilities,在线服务,计算知识引擎，数学与科学。,https://www.wolframalpha.com,免费+付费,英文,全球,否,,2026-12-22,访客可免费查询基础计算结果；分步解答、更多计算时间与下载需付费Pro账号。待核实：当前免费查询边界,,否
+coolors,Coolors,utilities,在线服务,配色方案生成器。,https://coolors.co,免费+付费,英文,全球,否,,2026-12-22,访客可免费生成配色；保存色板、导出与高级功能部分需注册账号或付费。待核实：当前免费保存/导出边界,,否
+harvard-online,Harvard Online,courses,公开课,哈佛大学在线课程入口，含免费与付费课程，证书条件以课程页为准。,https://online-learning.harvard.edu,免费学习，证书/考试付费,英文,全球,否,,2026-12-22,全球公众可报名，部分课程免费、多数证书与职业课程付费，无需哈佛在读身份；正式学分项目另有申请条件；待核实：各课程免费/付费边界,,否
+stanford-online,Stanford Online,courses,公开课,斯坦福大学在线学习平台，课程与专业证书项目。,https://online.stanford.edu,免费+付费,英文,全球,否,,2026-12-22,全球公众可报名，部分公开课程免费，证书、职业与学分项目多付费且可能有先修或申请要求；待核实：各项目资格与费用,,否
+yale-open-courses,Yale Open Courses,courses,公开课,耶鲁大学开放课程，免费观看完整课程材料。,https://oyc.yale.edu,完全免费,英文,全球,否,,2026-12-22,全球任何人免费观看开放课程材料，无需耶鲁学生身份；不提供学分、作业批改或正式证书；待核实：是否需账号下载材料,,否
+openlearn,OpenLearn,courses,公开课,英国开放大学免费学习平台，含免费课程与结业声明。,https://www.open.edu/openlearn,完全免费,英文,全球,否,,2026-12-22,全球任何人免费学习开放课程，注册账号可记录进度并获取部分结业声明；不授予英国开放大学正式学分；待核实：结业声明条件,,否
+google-career-certificates,Google Career Certificates,certificates,证书项目,Google 职业证书项目，面向数据、IT、项目管理等方向，费用与助学金以官网为准。,https://grow.google/certificates,付费,多语言,全球,否,,2026-12-25,无经验要求，全球多国可通过Coursera账号在线学习；美加为7天免费试用后每月49美元订阅，其他国家价格以Coursera当地页为准，部分项目可申请助学金,,否
+microsoft-learn,Microsoft Learn,certificates,证书项目,微软官方学习平台，免费学习路径与付费认证考试。,https://learn.microsoft.com/training,免费学习，证书/考试付费,多语言,全球,否,,2026-12-22,任何人注册Microsoft账号免费学习模块与路径；正式认证考试通常单独付费，学生或活动优惠须按考试页验证；待核实：各认证考试费与免费考试券资格,,否
+aws-skill-builder,AWS Skill Builder,certificates,证书项目,亚马逊云官方培训，含免费数字课程与付费订阅。,https://skillbuilder.aws,免费+付费,多语言,全球,否,,2026-12-25,注册账号可使用1000+免费学习资源、无经验要求；团队订阅与高级实验等功能付费，AWS认证考试另行报名；待核实：个人付费层与考试费用,,否
+cisco-networking-academy,Cisco Networking Academy,certificates,证书项目,思科网络学院，网络、网络安全与编程课程。,https://www.netacad.com,免费+付费,多语言,全球,否,,2026-12-25,公众可注册学习免费自学在线课程，部分课程须通过合作院校或机构开设；行业认证考试通常另行付费；待核实：各课程开设方式与考试费,,否
+ibm-skillsbuild,IBM SkillsBuild,certificates,证书项目,IBM 免费技能学习平台，含 AI、数据与网络安全课程。,https://skillsbuild.org,完全免费,多语言,全球,否,,2026-12-25,成人学习者、高校与高中学生等均可注册，课程100%免费在线学习并可获行业认可凭证；无需付费订阅,,否
+hubspot-academy,HubSpot Academy,certificates,证书项目,HubSpot 免费营销与销售课程及证书。,https://academy.hubspot.com,完全免费,多语言,全球,否,,2026-12-25,任何人注册HubSpot账号免费学习，课程与认证100%免费在线完成；无学生身份要求,,否
+github-student-developer-pack,GitHub Student Developer Pack,benefits,学生福利,学生开发者福利包，含多家开发工具权益，需学生身份认证。,https://education.github.com/pack,学生/教育免费,英文,全球,是,,2026-12-25,限经GitHub验证的在读学生，需GitHub账号并通过学生身份验证；在读期间免费使用GitHub Pro及合作伙伴优惠，各优惠期限与额度不同,,否
+jetbrains,JetBrains 学生计划,benefits,学生福利,JetBrains IDE 学生免费授权，需学生身份或学校邮箱认证。,https://www.jetbrains.com/community/education,学生/教育免费,多语言,全球,是,,2026-12-22,限一年以上全日制项目在读学生，用大学邮箱、ISIC/ITIC卡或GitHub学生包验证；免费学生订阅每年续验、仅限非商用教育用途；待核实：官网页正文未抓取到，需复核当前验证方式,,否
+microsoft,Microsoft 教育优惠,benefits,学生福利,微软教育产品与优惠入口，资格与地区以官网为准。,https://www.microsoft.com/education,学生/教育优惠,多语言,全球,是,,2026-12-25,合格教育机构的学生与教师用学校邮箱可免费获取Office 365 A1，资格可被复验、离校后失效；机构版高级计划与学生折扣商品另行付费,,否
+autodesk,Autodesk 教育计划,benefits,学生福利,Autodesk 软件教育授权，面向符合条件的学生与教师。,https://www.autodesk.com/education,学生/教育免费,多语言,全球,是,,2026-12-25,合格学生与教师经教育身份验证后免费使用教育版软件1年，符合资格可逐年续期；仅限学习、培训与研究，禁止商用,,否
+model-context-protocol,Model Context Protocol,ai,开源模型,MCP 开放协议官方站，连接 AI 应用与外部工具和数据。,https://modelcontextprotocol.io,开源,英文,全球,否,,2026-12-25,开源协议，任何开发者免费使用，无需账号、无地区与学生限制；实际调用的AI模型、数据源和工具可能另行收费,,否
+ollama,Ollama,ai,开源模型,本地运行开源大模型的工具，官方下载与模型库。,https://ollama.com,完全免费,英文,全球,否,,2026-12-25,任何人可免费下载并在本地运行开源模型，无需订阅；云端模型为按量付费或Pro/Max订阅，本地运行受自己电脑硬件限制,,否
+libreoffice,LibreOffice,software,官方软件下载,免费开源办公套件，官方下载。,https://www.libreoffice.org,完全免费,多语言,全球,否,,2026-12-25,所有用户可免费下载本地使用开源办公套件，无需账号，无强制AI，文档本地处理,,否
+blender,Blender,software,官方软件下载,免费开源 3D 创作套件，官方下载。,https://www.blender.org,完全免费,多语言,全球,否,,2026-12-25,所有用户可免费下载本地使用开源3D软件，无需账号，GPL授权,,否
+obs-studio,OBS Studio,software,官方软件下载,免费开源直播与录屏软件，官方下载。,https://obsproject.com,完全免费,多语言,全球,否,,2026-12-22,所有用户可免费下载本地录制直播，无需账号；推流到平台需对应平台账号。待核实：当前系统支持,,否
+tool-json,JSON 格式化,tools,在线工具,站内格式化、压缩与校验 JSON。,tools.html#json,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-markdown,Markdown 预览,tools,在线工具,站内编辑并预览 Markdown。,tools.html#markdown,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-html,HTML 预览,tools,在线工具,站内预览 HTML 代码效果。,tools.html#html,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-gradient,CSS 渐变生成器,tools,在线工具,生成 CSS 渐变代码。,tools.html#gradient,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-image,图片压缩与转换,tools,在线工具,浏览器本地压缩并转换图片格式，不上传服务器。,tools.html#image,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-password,密码强度检测,tools,在线工具,本地检测密码强度，不保存密码。,tools.html#password,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-timestamp,时间戳转换,tools,在线工具,Unix 时间戳与日期互转。,tools.html#timestamp,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-unit,单位换算,tools,在线工具,长度、重量与温度换算。,tools.html#unit,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-base,进制转换,tools,在线工具,二进制、八进制、十进制、十六进制互转。,tools.html#base,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-diff,文本比较,tools,在线工具,逐行比较两段文本差异。,tools.html#diff,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-count,字数统计,tools,在线工具,统计字数、字符与行数。,tools.html#count,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-regex,正则表达式测试,tools,在线工具,本地测试正则匹配。,tools.html#regex,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-base64,Base64 编解码,tools,在线工具,Base64 编码与解码。,tools.html#base64,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-url,URL 编解码,tools,在线工具,URL 编码与解码。,tools.html#url,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-color,颜色选择器,tools,在线工具,取色并转换 HEX/RGB。,tools.html#color,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-calc,在线计算器,tools,在线工具,基础四则运算计算器。,tools.html#calc,完全免费,中文,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+resource-index-csv,PIKERTY 资源索引 CSV,developer,开发者工具,本站资源目录的可下载 CSV 索引，便于离线查阅与二次整理。,,完全免费,中文,全球,否,,2026-12-25,站内本地资源，所有访客可免费下载使用，无需账号，本地打开处理,,否
+figma-education,Figma 教育计划,benefits,学生福利,Figma 教育版计划，需符合教育资格。,https://www.figma.com/education,学生/教育免费,多语言,全球,是,,2026-12-25,13岁以上结构化课堂的学生与教师（含高校、职业学校、训练营）注册并验证教育身份，免费使用Professional层；13岁以下须学校签约开通,,否
+cloudflare-free,Cloudflare 免费计划,benefits,学生福利,Cloudflare 免费 CDN、DNS 与安全服务层。,https://www.cloudflare.com/plans/free,免费+付费,多语言,全球,否,,2026-12-25,任何网站所有者注册账号可使用免费计划，含基础DDoS防护、DNS、CDN与共享SSL；高级安全、负载均衡等附加功能付费,,否
+tool-hash,文本哈希 SHA-256,tools,在线工具,本地计算文本 SHA-256，不上传。,tools.html#hash,完全免费,多语言,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+elevenlabs,ElevenLabs,ai,语音,AI 语音合成与配音，文本转自然语音。,https://elevenlabs.io,免费+付费,多语言,全球,否,,2026-12-24,注册账号使用；免费层每月语音生成额度有限且商用权限受限，付费计划提高字符额度与商用权限；待核实：当前免费字符数与商用条款,,否
+runway,Runway,ai,视频,AI 视频生成与编辑，文本/图片生成视频。,https://runwayml.com,免费+付费,多语言,全球,否,,2026-12-24,注册账号使用；免费层视频生成积分有限，付费计划增加积分、分辨率与商用权限；待核实：当前免费积分、是否带水印及中国大陆可用性,,否
+suno,Suno,ai,语音,AI 音乐生成，用文字描述创作歌曲。,https://suno.com,免费+付费,多语言,全球,否,,2026-12-24,注册账号使用；免费层每日生成次数有限且通常限非商用，付费计划增加次数与商用权利；待核实：当前免费次数与商用条款,,否
+leonardo,Leonardo.Ai,ai,图像,AI 图片生成与素材创作平台。,https://leonardo.ai,免费+付费,多语言,全球,否,,2026-12-24,注册账号使用；免费层每日图片生成额度有限，付费计划提高额度与功能；待核实：当前免费额度、商用权限与中国大陆可用性,,否
+mistral,Mistral AI,ai,开源模型,欧洲 AI 公司，对话助手与开源模型。,https://mistral.ai,免费+付费,多语言,全球,否,,2026-12-24,注册账号使用Le Chat免费层，功能与次数受限；付费计划与API按量收费分开计算；待核实：当前免费层限制及中国大陆可用性,,否
+kimi,Kimi,ai,对话,月之暗面 AI 助手，长文本阅读与分析。,https://www.kimi.com,完全免费,多语言,中国,否,,2026-12-24,面向中国用户，注册账号后免费对话与文档处理，长文本与高峰期使用可能受限；待核实：注册验证方式、是否有付费会员及免费额度边界,,否
+cs50,Harvard CS50,courses,编程课程,哈佛计算机科学入门课，免费旁听。,https://cs50.harvard.edu,免费学习，证书/考试付费,多语言,全球,否,,2026-12-25,全球任何人通过edX账号免费旁听，含讲座、阅读与多数作业；验证证书需付费升级并完成计分作业，官网称通常每课50–300美元,,否
+duolingo,Duolingo,courses,语言,游戏化语言学习，免费学外语。,https://www.duolingo.com,免费+付费,多语言,全球,否,,2026-12-24,任何人注册账号免费学语言，免费层有练习次数与广告等限制，Super等付费去广告并解锁功能；待核实：当前免费限制与中国大陆可用性,,否
+openstax,OpenStax,courses,免费教材,免费开放教材，大学与高中学科。,https://openstax.org,完全免费,多语言,全球,否,,2026-12-24,全球任何人免费在线阅读或下载开放教材，教师使用配套资源可能需账号；纸质书付费，教材采用遵循其开放许可证,,否
+gutenberg,Project Gutenberg,courses,免费教材,免费公版电子书图书馆。,https://www.gutenberg.org,完全免费,多语言,全球,否,,2026-12-24,任何人免费下载公版电子书、无需账号；版权状态以美国法为准，其他国家读者须确认当地版权是否已过期,,否
+3blue1brown,3Blue1Brown,courses,公开课,可视化数学讲解，线性代数与微积分。,https://www.3blue1brown.com,完全免费,多语言,全球,否,,2026-12-24,任何人免费观看数学视频与文章，无需学生身份，不提供学分或正式证书；部分互动课程可能跳转第三方平台并另有收费；待核实：站内课程收费情况,,否
+databricks-academy,Databricks Academy,certificates,证书项目,数据与 AI 免费课程与认证学习路径。,https://www.databricks.com/learn/training,免费学习，证书/考试付费,多语言,全球,否,,2026-12-25,注册账号学习，Databricks Fundamentals、AI Agent Fundamentals、Generative AI Fundamentals等入门培训免费并有徽章；多数讲师授课付费，正式认证考试另行收费；待核实：各考试费用,,否
+trailhead,Salesforce Trailhead,certificates,证书项目,免费学习 Salesforce 与职业技能徽章。,https://trailhead.salesforce.com,完全免费,多语言,全球,否,,2026-12-25,任何人注册账号免费学习Trailhead模块并获得徽章，可备考Salesforce认证；正式认证考试通过Trailhead Academy另行报名付费；待核实：各认证考试费,,否
+oracle-university,Oracle University,certificates,证书项目,Oracle 云与数据库培训与认证。,https://education.oracle.com,免费+付费,多语言,全球,否,,2026-12-24,注册账号可学习部分免费课程，完整学习订阅与认证考试多付费；学生或合作院校优惠须按项目验证；待核实：免费课程范围与考试费,,否
+google-digital-garage,Google 数字人才培养计划,certificates,证书项目,免费数字营销与职业技能课程。,https://grow.google/,完全免费,多语言,全球,否,,2026-12-25,公众注册Google账号免费学习数字技能课程，课程与证书可用性因国家/地区而异；待核实：中国大陆可学课程及是否发证书,,否
+notion-education,Notion 教育计划,benefits,学生福利,学生与教师免费使用 Notion Plus。,https://www.notion.com/product/notion-for-education,学生/教育免费,多语言,全球,是,,2026-12-25,限认证学院/大学的学生与教师，须以学校邮箱为Notion账号主邮箱验证（不接受学生证替代），每年复验；个人教育版为单人工作区免费，K-12不适用,,否
+canva-education,Canva 教育版,benefits,学生福利,师生免费使用 Canva 设计工具。,https://www.canva.com/education/,学生/教育免费,多语言,全球,是,,2026-12-25,主要面向K-12教师、其学生及合格学校/学区，教师用教育邮箱或任职证明验证后免费，K-12学生由教师邀请加入；高校以校园整体开通为主，大学生个人未必可直接申请,,否
+azure-students,Microsoft Azure 学生计划,benefits,学生福利,学生免费云额度，无需信用卡。,https://azure.microsoft.com/free/students,学生/教育免费,多语言,全球,是,,2026-12-25,限学生注册Azure学生账号，无需信用卡，含12个月内可用的100美元额度与免费服务，每人限一个账号；额度用完或到期后不转付费则订阅停用,,否
+adobe-students,Adobe 学生计划,benefits,学生福利,Creative Cloud 学生优惠订阅。,https://www.adobe.com/creativecloud/buy/students.html,学生/教育优惠,多语言,全球,是,,2026-12-24,13岁以上在读学生与教师可享Creative Cloud付费折扣（非免费），用学校邮箱或在读证明验证、定期复验；待核实：中国大陆价格、验证方式与首年优惠,,否
+codepen,CodePen,developer,开发者工具,在线前端代码编辑与分享。,https://codepen.io,免费+付费,多语言,全球,否,,2026-12-24,访客可浏览公开作品；创建保存Pen需注册账号，免费版有私有Pen/协作等限制，Pro付费解锁。待核实：当前免费版限制,,否
+replit,Replit,developer,开发者工具,浏览器里写代码、运行与部署应用。,https://replit.com,免费+付费,多语言,全球,否,,2026-12-24,注册账号可用免费版在线编程与部署，有计算/存储额度；更大资源与私有部署需付费。待核实：当前免费额度与部署边界,,否
+supabase,Supabase,developer,开发者工具,开源后端平台：数据库、认证与存储。,https://supabase.com,免费+付费,多语言,全球,否,,2026-12-25,注册账号可用免费版：最多2个活跃项目、每项目500MB数据库、5GB出站流量、1GB文件存储、5万月活用户，1周不活跃项目暂停；更大资源与不暂停需付费Pro起,,否
+shadcn,shadcn/ui,developer,开发者工具,可复制的 React UI 组件集合。,https://ui.shadcn.com,开源,多语言,全球,否,,2026-12-24,所有开发者可免费复制使用开源UI组件代码，无需账号，本地集成到自己项目；需自备React/Tailwind等技术栈。待核实：当前组件许可证表述,,否
+zotero,Zotero,research,文献管理,免费文献管理与引用工具。,https://www.zotero.org,完全免费,多语言,全球,否,,2026-12-25,所有用户可免费下载本地使用文献管理，Mac/Windows/Linux/iOS/Android，无需账号即可本地整理引用；跨设备同步为可选功能，云存储额度待核实,,否
+kaggle-datasets,Kaggle Datasets,research,数据集,公开数据集与数据科学竞赛。,https://www.kaggle.com/datasets,完全免费,多语言,全球,否,,2026-12-24,访客可浏览数据集，下载通常需注册Kaggle账号并遵守各数据集许可证；竞赛数据另有规则。待核实：当前下载账号与许可证提示,,否
+core,CORE,research,论文,全球开放获取论文聚合搜索。,https://core.ac.uk,完全免费,多语言,全球,否,,2026-12-24,所有访客可免费检索开放获取论文全文；API使用需注册Key并受额度限制。待核实：当前API免费额度,,否
+photopea,Photopea,utilities,在线服务,浏览器里的免费图片编辑器，兼容 PSD。,https://www.photopea.com,免费+付费,多语言,全球,否,,2026-12-24,所有访客可在浏览器免费编辑图片，本地处理为主，含广告；去广告与更多存储/功能需付费Premium账号。待核实：当前免费版广告与功能边界,,否
+excalidraw,Excalidraw,utilities,在线服务,手绘风在线白板与流程图。,https://excalidraw.com,完全免费,多语言,全球,否,,2026-12-24,访客可在浏览器免费绘图，作品保存在浏览器本地存储；协作与云保存需注册账号，付费版提供团队功能。待核实：当前免费协作边界,,否
+tool-qr,二维码生成器,tools,在线工具,本地生成二维码，文本不上传。,tools.html#qr,完全免费,多语言,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-pwgen,密码生成器,tools,在线工具,本地随机生成强密码。,tools.html#pwgen,完全免费,多语言,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+tool-case,大小写转换,tools,在线工具,大写、小写、标题式、camelCase、snake_case。,tools.html#case,完全免费,多语言,全球,否,,2026-12-25,站内工具，所有访客免费使用，无需账号，本地浏览器处理不上传,,否
+12306,中国铁路 12306,life,出行,官方火车票预订、改签与退票入口，无服务费。,https://www.12306.cn,完全免费,中文,中国,否,,2026-12-25,查询时刻/余票无需购票账号；购票、改签、退票须实名注册并通过身份核验，乘车人须添加有效身份证件且核验通过。平台本身免费、无购票服务费，车票按票价支付；主要服务中国铁路客运。,,否
+gjzwfw,国家政务服务平台,life,优惠活动,国务院官方政务服务总入口，社保、公积金、证件等一网通办。,https://gjzwfw.www.gov.cn,完全免费,中文,中国,否,,2026-12-25,公众可免费浏览办事指南；办理社保、公积金、证件、电子证照等个人事项须注册个人账号并实名/实人认证（部分事项需人脸识别），法人事项须单位账号。平台不收服务费，具体资格与属地限制以办事指南为准。,,否
+nhsa,国家医保服务平台,life,优惠活动,医保参保、异地就医备案、医保码等官方服务。,https://fuwu.nhsa.gov.cn,完全免费,中文,中国,否,,2026-12-25,面向中国基本医保参保人及参保单位；查询参保、医保码激活、异地就医备案等须注册并实名/实人认证，未参保者不能使用参保待遇相关功能。平台免费，医保缴费/就医费用按参保地政策另计。,,否
+12315,全国 12315 平台,life,购物,市场监管总局官方消费投诉举报入口，网购维权先走这里。,https://www.12315.cn,完全免费,中文,中国,否,,2026-12-25,面向在中国境内发生消费争议的消费者及举报人；投诉须注册账号并提供姓名、电话、通讯地址和被投诉经营者信息。平台投诉、举报、咨询全程免费，凡收费代办均非官方。待核实：举报匿名范围以平台当前规则为准。,,否
+weather-cn,中国天气网,life,出行,中国气象局官方天气预报与预警信息。,https://www.weather.com.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费查看中国及部分国外城市天气预报、实况和灾害预警，无需账号或实名；中国气象局公共气象服务中心主办。个性化/行业气象服务可能另行收费。,,否
+nlc,国家图书馆,humanities,图书馆,馆藏检索、数字资源与古籍在线阅读官方入口。,https://www.nlc.cn,完全免费,中文,中国,否,,2026-12-25,馆藏检索和部分数字资源可在线免费使用；远程使用部分数字资源需注册互联网用户，实名注册权限高于非实名。16周岁以上可持有效证件到馆办读者卡，首次办卡免工本费，外借功能可能需押金。,,否
+dpm,故宫博物院,humanities,博物馆,故宫官方门票预约、数字文物库与展览信息。,https://www.dpm.org.cn,完全免费,中文,中国,否,,2026-12-25,数字文物库等线上内容免费浏览、无需实名；线下参观须提前实名网上预约，成人门票淡季40元、旺季60元，优惠及免费人群以官网票务规则为准，周一闭馆（法定节假日除外）。,,否
+chnmuseum,中国国家博物馆,humanities,博物馆,国博官方预约、展览与馆藏信息。,https://www.chnmuseum.cn,完全免费,中文,中国,否,,2026-12-25,线上展览/馆藏信息免费浏览；线下参观免费但须提前实名预约，14周岁及以下须由成人预约并陪同入馆；周一闭馆（国家法定节假日除外），特展/讲解等可能收费。,,否
+british-museum,大英博物馆,humanities,博物馆,大英博物馆官方馆藏在线检索与参观信息，免费参观。,https://www.britishmuseum.org,完全免费,英文,全球,否,,2026-12-25,全球访客可免费在线检索馆藏；伦敦馆内常设展免费参观，建议提前预约免费分时票；特展、导览等收费。无需实名，预约需提供邮箱接收票据。,,否
+metmuseum,大都会艺术博物馆,humanities,艺术,大都会艺术博物馆官方开放获取馆藏图片与参观信息。,https://www.metmuseum.org,完全免费,英文,全球,否,,2026-12-25,开放获取馆藏图片免费下载，标CC0者可自由使用；线下参观成人30美元、65岁以上22美元、学生17美元、12岁及以下免费，纽约州居民及纽约/新泽西/康涅狄格州学生可凭证明任意金额付费。,,否
+louvre,卢浮宫博物馆,humanities,博物馆,卢浮宫官方门票、馆藏与参观信息。,https://www.louvre.fr,完全免费,多语言,全球,否,,2026-12-25,线上馆藏信息免费浏览；线下参观欧洲经济区公民/居民22欧元、非欧洲经济区访客32欧元，18岁以下免费、欧洲经济区26岁以下凭证明免费；优惠须带身份/居留证明。,,否
+archive-org,Internet Archive,humanities,图书馆,非营利数字图书馆，免费借阅电子书、音视频与网页存档。,https://archive.org,完全免费,多语言,全球,否,,2026-12-25,全球访客可免费浏览和下载公共领域等开放内容，无需账号；借阅受版权保护电子书、上传、评论须注册免费账号，借阅有期限和册数限制。,,否
+wikisource,维基文库,humanities,文学,自由的公共领域文献图书馆，古籍与经典原文免费阅读。,https://zh.wikisource.org,完全免费,中文,全球,否,,2026-12-25,全球访客免费在线阅读公共领域及自由许可文献，无需账号或实名；参与编辑/校对需注册维基媒体账号。转载须按各页面标注的许可署名。,,否
+pbc,中国人民银行,finance,官方数据,央行官方货币政策、利率与金融统计数据。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.pbc.gov.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费浏览货币政策、利率、金融统计等公开信息，无需账号或实名；本站不提供个人开户/交易服务。仅供学习与信息查询，不构成投资建议、不荐股；投资有风险，决策需谨慎。,,否
+stats-gov,国家统计局,finance,官方数据,GDP、CPI、就业等官方统计数据与发布。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.stats.gov.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费查询GDP、CPI、就业等公开统计数据，无需账号；微观数据实验室面向高校及科研机构研究人员，须申请审核。仅供学习与信息查询，不构成投资建议、不荐股；投资有风险，决策需谨慎。,,否
+csrc,中国证监会,finance,理财知识,证券期货监管官方信息与投资者保护。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.csrc.gov.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费浏览证券期货监管规则、处罚、合法机构名录和投资者保护信息，无需账号。本站不荐股、不代客理财。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,,否
+nfra,国家金融监督管理总局,finance,理财知识,银行保险监管官方信息与消费者权益保护。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.nfra.gov.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费查询银行保险机构许可、处罚、消费者权益保护和风险提示，无需注册。本站不销售金融产品、不荐股。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,,否
+sse,上海证券交易所,finance,官方数据,上交所官方行情、公告与投资者教育。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.sse.com.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费浏览上交所行情、公告、规则和投资者教育，无需账号；实际买卖证券须另行在持牌证券公司实名开户并满足适当性要求。本站不荐股。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,,否
+szse,深圳证券交易所,finance,官方数据,深交所官方行情、公告与投资者教育。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.szse.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费浏览深交所行情、公告、规则和投资者教育，无需账号；实际买卖证券须另行在持牌证券公司实名开户并满足适当性要求。本站不荐股。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,,否
+investor-org,中国投资者网,finance,理财知识,证监会投资者保护官方投教平台，防诈骗与维权指引。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://www.investor.org.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费使用证监会系统投资者教育、风险警示和维权指引，多数内容无需注册；纠纷调解/维权申请须提供本人身份及纠纷材料。本站为公益投教平台，不荐股、不承诺收益；投资有风险，决策需谨慎。,,否
+fred,FRED 经济数据,finance,官方数据,圣路易斯联储免费经济数据库，全球宏观指标。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,https://fred.stlouisfed.org,完全免费,英文,全球,否,,2026-12-25,全球访客免费浏览和下载经济数据序列，无需账号；使用API须注册免费FRED账号并申请API密钥。本站不荐股。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,,否
+cs-mfa,中国领事服务网,abroad,领事服务,外交部官方领事保护、护照签证与海外安全提醒。,https://cs.mfa.gov.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费查看外交部领事保护、安全提醒和证件服务信息，无需账号；领事保护主要面向海外中国公民和机构。签证及入境规定以目的地政府官网最新规定为准。,,否
+nia,国家移民管理局,abroad,出入境证件,护照、往来港澳台证件与出入境官方办理入口。,https://www.nia.gov.cn,完全免费,中文,中国,否,,2026-12-25,信息查询免费；普通护照、往来港澳/台湾通行证等主要面向中国公民，须本人实名申请，内地居民可全国通办。证件并非免费：护照120元/本、港澳及台湾通行证60元/本，签注另计，以官方最新规定为准。,,否
+us-visa,美国签证官方信息,abroad,签证,美国国务院官方签证类型、申请流程与费用说明。,https://travel.state.gov,完全免费,英文,全球,否,,2026-12-25,美国国务院政府官网，签证信息免费查询、无需账号；正式申请须在线填表、预约并到使领馆面谈/提交材料，多数非移民签证申请费185美元起且不退。只以travel.state.gov及美国驻华使领馆官方最新规定为准。,,否
+uk-visa,英国签证与移民,abroad,签证,英国政府官方签证、移民与入籍入口。,https://www.gov.uk/browse/visas-immigration,完全免费,英文,全球,否,,2026-12-25,英国政府GOV.UK官网，签证信息免费查询；正式申请多数在线提交并创建UKVI账号、录生物信息，申请费及医疗附加费因类别和时长而异。只以gov.uk官方最新规定为准。,,否
+canada-ircc,加拿大移民与签证,abroad,签证,加拿大政府官方移民、签证与公民服务入口。,https://www.canada.ca/en/immigration-refugees-citizenship.html,完全免费,英文/法文,全球,否,,2026-12-25,加拿大政府官网，移民签证信息免费查询；正式申请多数须通过IRCC账户在线提交、上传材料并付费，生物识别等可能另收费。只以canada.ca官方最新规定为准。,,否
+au-immi,澳大利亚签证与移民,abroad,签证,澳大利亚内政部官方签证与移民入口。,https://immi.homeaffairs.gov.au,完全免费,英文,全球,否,,2026-12-25,澳大利亚内政部政府官网，签证信息免费查询；多数签证须注册ImmiAccount在线申请并支付签证申请费，费用因子类而异。只以immi.homeaffairs.gov.au官方最新规定为准。,,否
+jp-visa,日本签证官方信息,abroad,签证,日本外务省官方签证类型与申请说明。,https://www.mofa.go.jp/j_info/visit/visa/index.html,完全免费,英文,全球,否,,2026-12-25,日本外务省政府官网，签证信息免费查询；是否免签取决于国籍和停留目的，需签证者向日本使领馆、指定代办机构或符合条件时经JAPAN eVISA申请。只以mofa.go.jp及日本驻华使领馆官方最新规定为准。,,否
+sg-ica,新加坡移民与关卡局,abroad,签证,新加坡官方签证、入境与证件服务入口。,https://www.ica.gov.sg,完全免费,英文,全球,否,,2026-12-25,新加坡移民与关卡局政府官网，入境信息免费查询；SG Arrival Card免费且不是签证，需入境签证者经本地联系人、驻外机构或授权代理申请，处理费30新元且不退。只以ica.gov.sg官方最新规定为准。,,否
+gsxt,国家企业信用信息公示系统,life,购物,市场监管总局官方企业登记、年报、经营异常和行政处罚查询。,https://www.gsxt.gov.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费查询，无需注册；企业年报填报等业务须企业实名登录。,,否
+creditchina,信用中国,life,购物,国家发展改革委牵头的信用信息平台，查行政处罚、严重失信主体等名单。,https://www.creditchina.gov.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费查询公开信用信息，无需账号；信用修复等办理事项须按页面要求实名申请。,,否
+wenshu,中国裁判文书网,life,出行,最高人民法院全国法院裁判文书公开平台，按案号、案由、法院等检索。,https://wenshu.court.gov.cn,完全免费,中文,中国,否,,2026-12-25,公众免费查询依法公开的裁判文书；检索/下载全文通常须注册并完成手机号验证，依法不公开文书查不到。,,否
+zxgk,中国执行信息公开网,life,购物,最高人民法院被执行人、失信被执行人、限制消费人员等执行信息查询。,https://zxgk.court.gov.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费查询公开执行信息，无需登录，可能需验证码；结果以法院实时数据为准。,,否
+smithsonian-openaccess,史密森尼开放获取,humanities,博物馆,史密森尼学会数百万馆藏图片、3D模型和数据开放下载。,https://www.si.edu/openaccess/faq,完全免费,多语言,全球,否,,2026-12-25,全球访客免费浏览下载，无需账号；标CC0的资产可免费用于任何目的（含商业），未标CC0者须按其使用条件。,,否
+europeana,Europeana,humanities,图书馆,欧盟数字文化遗产平台，聚合欧洲数千家图书馆、博物馆和档案馆藏品。,https://www.europeana.eu,完全免费,多语言,全球,否,,2026-12-25,所有访客免费检索浏览，无需注册；每件藏品许可不同，再利用前须看单件权利标注。,,否
+namoc,中国美术馆,humanities,艺术,国家级美术馆官方展览、馆藏与参观预约入口。,https://www.namoc.cn,完全免费,中文,中国,否,,2026-12-25,线上展览信息免费浏览；线下常规展免费但须提前实名预约，不接受现场预约，少数特展收费，周一闭馆（法定节假日除外）。,,否
+bse,北京证券交易所,finance,官方数据,北交所官方行情、上市公司公告、规则与投资者教育。,http://www.bse.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费浏览，无需账号；实际交易须在持牌证券公司实名开户。本站不荐股。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,,否
+cninfo,巨潮资讯网,finance,官方数据,证监会指定上市公司信息披露网站，年报、季报和临时公告原文检索下载。,http://www.cninfo.com.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费检索下载公告原文，无需账号。本站不荐股。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,,否
+worldbank-data,世界银行公开数据,finance,官方数据,世界银行全球发展指标数据库，GDP、人口、教育、健康等跨国数据。,https://data.worldbank.org/,完全免费,多语言,全球,否,,2026-12-25,全球访客免费查询下载，API无需密钥；多数数据集CC BY 4.0，引用须注明来源。本站不荐股；投资有风险，决策需谨慎。,,否
+safe-gov,国家外汇管理局,finance,官方数据,外汇管理官方政策、外汇储备、国际收支和外汇市场统计数据。,https://www.safe.gov.cn,完全免费,中文,中国,否,,2026-12-25,所有访客免费浏览公开政策和统计数据，无需账号。本站不荐股。仅供学习与信息查询，不构成投资建议；投资有风险，决策需谨慎。,,否
+france-visas,法国签证官方门户 France-Visas,abroad,签证,法国政府官方签证信息、签证助手和在线申请入口。,https://france-visas.gouv.fr/en/,完全免费,多语言,全球,否,,2026-12-25,信息查询和签证助手免费；正式申请须创建账号填表、预约递交材料并支付签证费。只以france-visas.gouv.fr官方最新规定为准。,,否
+de-visa,德国外交部签证服务,abroad,签证,德国联邦外交部官方入境与签证信息入口。,https://www.auswaertiges-amt.de/en/visa-service,完全免费,多语言,全球,否,,2026-12-25,信息查询免费、无需账号；正式申请按居住地向德国使领馆或指定渠道提交并支付签证费。只以auswaertiges-amt.de及德国驻华使领馆官方最新规定为准。,,否
+nz-immigration,新西兰移民局,abroad,签证,新西兰政府官方访问、签证和入境要求入口。,https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/,完全免费,多语言,全球,否,,2026-12-25,信息查询免费；正式签证/NZeTA申请须在线提交并付费。只以immigration.govt.nz官方最新规定为准。,,否
+kr-visa,韩国签证门户,abroad,签证,韩国政府官方签证类型查询、申请进度和签证信息入口。,https://visa.go.kr/openPage.do?LLANG=EN&MENU_ID=10201,完全免费,多语言,全球,否,,2026-12-25,信息查询免费；正式申请按居住地向韩国使领馆或指定渠道提交材料并支付签证费。只以visa.go.kr及韩国驻华使领馆官方最新规定为准。,,否
+offer-tencent-tokenhub,腾讯云 TokenHub 新人免费体验包,ai,限时优惠,语言/多模态模型各100万Tokens免费额度（有效期1年），另含生视频、混元生3D积分。,https://cloud.tencent.com/document/product/1823/130053,完全免费,中文,中国,否,2026-12-31,2026-12-25,每个腾讯云主账号每个模型仅可领取一次；额度主账号共享、不可转让/叠加/兑现；用尽后未开启后付费则自动停止，不会自动扣费。,1. 登录TokenHub控制台进入模型广场；2. 点击右上角「新用户福利免费体验」；3. 勾选模型后点击「立即领取」。官方文档注明本期活动截至2026年12月31日。,是
+offer-qiniu-conatus,七牛云 Conatus Free 每日1亿Token,ai,限时优惠,限时免费融合模型qiniu/conatus-free（1M上下文），适合对话、内容生成、代码辅助。,https://www.qiniu.com/ai/free-models/conatus-2026,完全免费,中文,中国,否,2026-12-31,2026-12-25,须登录并完成实名认证且未受风控限制；每日1亿Token、北京时间00:00重置不结转；额度用尽直接停止、不扣余额不自动转付费。,1. 登录七牛云并完成实名认证；2. 在控制台模型页创建API Key；3. 用模型ID qiniu/conatus-free调用。活动期至2026年12月31日23:59。,是
+offer-huawei-codearts-student,华为云码道CodeArts学生认证4000积分,benefits,限时优惠,代码智能体积分，用于AI编程辅助；积分自发放起90天有效。,https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html,完全免费,中文,中国,是,2026-12-30,2026-12-25,须完成学生认证；个人体验版单月价格为0元；新用户注册另有300积分（30天有效）。,1. 注册/登录华为云码道CodeArts；2. 按页面指引完成学生认证；3. 4000积分自动发放，90天内使用。官方注明至2026年12月31日00:00，实际须在30日内完成。,是
+offer-google-ai-plus-student-uk,Google AI Plus学生免费一年（英国）,ai,限时优惠,一年Google AI Plus：2倍Gemini用量、400GB云存储、Gemini Omni等。,https://gemini.google/gb/students/?hl=en-GB,完全免费,多语言,全球,是,2026-12-31,2026-12-25,限英国18岁以上符合资格的大学生，须通过学生资格验证（每年复核）；注册须绑定有效付款方式，免费期结束后自动按£4.49/月收费，须提前取消。其他地区以当地官方页为准。,1. 打开官方学生页点击Claim your free student offer；2. 用个人Google账号完成学生资格验证；3. 绑定付款方式激活后立即关闭自动续费。官方注明2026年12月31日前兑换。,是
+offer-sap-joule-exam,SAP Joule Studio Developer免费认证考试,certificates,限时优惠,一次免费认证考试机会+24小时练习系统，考SAP智能体开发实操认证。,https://learning.sap.com/joule-studio-certification,完全免费,多语言,全球,否,2026-12-31,2026-12-25,须有有效SAP Universal ID（可免费注册）；每人仅一次免费尝试；不需SAP Learning Hub订阅；练习系统任务为必做。,1. 进入SAP Learning活动页用Universal ID登录；2. 接受条款，免费考试次数自动分配；3. 完成练习后在认证页点击Start exam。官方注明2026年12月31日前领取、2027年1月31日前完成认证。,是
+offer-google-vids,Google Vids免费生成25条AI视频,ai,限时优惠,季节限定额度：在Google Vids免费生成最多25条AI视频。,https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/,完全免费,多语言,全球,否,2027-01-31,2026-12-25,拥有个人Google账号或Google Workspace账号者可用；额度上限25条；官方页未提绑卡或自动续费。,1. 用个人Google或Workspace账号打开vids.new；2. 在创建菜单选择AI视频生成；3. 在2027年1月31日前完成生成。,是
+offer-kaggle-ai-eval,Google × Kaggle 5-Day AI Evaluation Intensive免费课,courses,限时优惠,5天线上强化课：AI Agent评估方法，面向已上线过Agent的开发者/AI工程师。,https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/,完全免费,多语言,全球,否,2027-01-29,2026-12-25,须注册Kaggle课程页；课程本身无费用；官方未公布报名截止日，到期日为课程结束日。,1. 打开官方博客中的课程链接进入Kaggle课程页；2. 登录Kaggle账号完成报名；3. 2027年1月25至29日按日跟课。,是
+offer-aliyun-student-300,阿里云「云工开物」高校计划学生300元抵扣金,benefits,限时优惠,300元抵扣金可抵百炼大模型推理（部分模型）/训练/部署费用，自领取起一年有效。,https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu,完全免费,中文,中国,是,2027-03-31,2026-12-25,限中国高校学生（含港澳台地区，专科/本科/硕士/博士/在职研究生），须完成学生实名认证；抵扣范围有限制，超出部分按标准资费自付。,1. 访问阿里云官网完成学生实名认证；2. 登录云工开物页面进入「高校学生通用权益」；3. 点击领取300元无门槛抵扣金。活动至2027年3月31日。,是
+offer-chengdu-museum-exhibition,成都博物馆特展《珠玑玉佩的时光叙事》免费开放,life,限时优惠,中国国家博物馆620件（套）珠玉珍品特展，成都博物馆3楼特展厅免费参观。,https://cdmuseum.com/bixuan/202611/4591.html,完全免费,中文,中国,否,2027-04-05,2026-12-25,免费开放，门票免费需预约入馆（成都博物馆官方展讯口径），线下成都参观。,1. 通过成都博物馆官方渠道预约入馆；2. 按预约时段到馆；3. 前往3楼特展厅观展。展期至2027年4月5日。,是
+offer-nps-free-days-2027,美国国家公园2027免费入园日,life,限时优惠,2027年5个指定日期免入园费：02-15、06-14、08-25、10-27、11-11。,https://www.nps.gov/grsa/planyourvisit/fees.htm,完全免费,多语言,全球,否,2027-11-11,2026-12-25,面向所有人，仅免入园费；定时入园/预约等其他费用可能仍收取；美国线下。,1. 选定5个免费日之一并查目标公园开放情况；2. 当日直接前往收费NPS站点入园；3. 如需定时预约，提前在官方渠道预约。到期日取最后一日2027年11月11日。,是
+brave,Brave 浏览器,browser,浏览器,开源隐私浏览器，默认拦截广告与追踪器，官方免费下载。,https://brave.com,完全免费,多语言,全球,否,,2026-12-26,所有用户可免费下载使用，无需账号；高级服务另行付费，以官网为准。,,否
+vivaldi,Vivaldi 浏览器,browser,浏览器,高度可定制的免费浏览器，标签页与侧边栏功能丰富。,https://vivaldi.com,完全免费,多语言,全球,否,,2026-12-26,所有用户可免费下载使用，无需账号。,,否
+mozilla-addons,Mozilla 附加组件,browser,扩展,Firefox 官方扩展与主题商店，安装前看权限与评分。,https://addons.mozilla.org,完全免费,多语言,全球,否,,2026-12-26,所有用户可免费浏览安装；个别扩展可能收费，以页面标注为准。,,否
+gimp,GIMP,software,图像,开源免费图像编辑软件，修图与合成的 Photoshop 替代。,https://www.gimp.org,开源,多语言,全球,否,,2026-12-26,所有用户可免费下载使用，开源免费，无需账号。,,否
+krita,Krita,software,绘画,开源免费数字绘画软件，适合插画与概念设计。,https://krita.org,开源,多语言,全球,否,,2026-12-26,所有用户可免费下载使用，开源免费；商店版为付费支持渠道。,,否
+vlc,VLC 媒体播放器,software,影音,开源免费全格式音视频播放器，官方下载。,https://www.videolan.org,开源,多语言,全球,否,,2026-12-26,所有用户可免费下载使用，开源免费，无需账号。,,否
+virustotal,VirusTotal,utilities,安全,在线文件与网址安全检测，多引擎扫描结果汇总。,https://www.virustotal.com,免费+付费,多语言,全球,否,,2026-12-26,所有用户可免费检测文件与网址；上传内容会共享给安全社区，勿传隐私文件；高级功能付费。,,否
+google-fonts,Google Fonts,utilities,设计,免费开源字体库，可在线预览并下载或嵌入网页。,https://fonts.google.com,完全免费,多语言,全球,否,,2026-12-26,所有用户可免费下载与商用（按各字体开源许可），无需账号。,,否
+gov-cn,中国政府网,life,政务,国务院门户，政策文件、政务服务与便民查询官方入口。,https://www.gov.cn,完全免费,简体中文,中国,否,,2026-12-26,所有访客可免费浏览查询；具体办事需跳转对应部门并按要求登录。,,否
+chinatax,国家税务总局,life,政务,税务政策、办税服务与发票查验的官方入口。,https://www.chinatax.gov.cn,完全免费,简体中文,中国,否,,2026-12-26,所有访客可免费查询政策；办税业务需实名登录电子税务局。,,否
+gallica,Gallica 法国国家图书馆数字馆,humanities,图书馆,法国国家图书馆免费数字馆藏，古籍、图片与报刊在线看。,https://gallica.bnf.fr,完全免费,法语/多语言,全球,否,,2026-12-26,所有访客可免费在线浏览与下载公版馆藏；待核实：部分内容下载限制。,,否
+british-library,大英图书馆,humanities,图书馆,英国国家图书馆，馆藏目录与免费数字资源入口。,https://www.bl.uk,免费+付费,英语,全球,否,,2026-12-26,所有访客可免费查目录与部分数字资源；订购与部分服务收费。,,否
+e-dunhuang,数字敦煌,humanities,博物馆,敦煌研究院官方数字洞窟，免费在线游览莫高窟壁画。,https://www.e-dunhuang.com,完全免费,简体中文,全球,否,,2026-12-26,所有访客可免费在线游览；高清素材授权以官网说明为准。,,否
+huawei-talent,华为人才在线,certificates,职业技能,华为官方 ICT 培训与认证入口，部分课程免费。,https://e.huawei.com/cn/talent,免费学习，证书/考试付费,简体中文,中国,否,,2026-12-26,注册账号后可学免费课程；认证考试收费，价格与免费活动以官网为准；待核实：当前免费课程清单。,,否
+tencent-cloud-edu,腾讯云培训,certificates,职业技能,腾讯云官方培训与认证，含免费公开课。,https://cloud.tencent.com/edu,免费学习，证书/考试付费,简体中文,中国,否,,2026-12-26,注册腾讯云账号后可学免费课程；认证考试收费，以官网为准。,,否
+aliyun-edu,阿里云培训中心,certificates,职业技能,阿里云官方培训与认证，含免费课程与实验。,https://edu.aliyun.com,免费学习，证书/考试付费,简体中文,中国,否,,2026-12-26,注册阿里云账号后可学免费课程；认证考试收费，学生权益见福利中心云工开物。,,否
+aws-educate,AWS Educate,benefits,学生福利,亚马逊官方学生云学习计划，免费课程与实验额度。,https://aws.amazon.com/education/awseducate/,学生/教育免费,多语言,全球,是,,2026-12-26,学生与教育工作者注册可参加；额度与资格以官网为准，待核实：中国大陆学生申请路径。,,否
