@@ -108,6 +108,6 @@ s = re.sub(r'(<div id="catGrid" class="catgrid">).*?(</div></section>)', lambda 
 feat = [r for r in RES if r.get('featured') and not (r.get('expires_at') and r['expires_at']<TODAY)][:6]
 latest = sorted(RES, key=lambda r: r.get('updated_at') or '', reverse=True)[:6]
 for mode, items in [('featured',feat),('latest',latest),('offers',offers[:6])]:
-    s = re.sub(r'(<div class="grid" data-render="'+mode+r'">).*?(</div>)',
+    s = re.sub(r'(<div class="grid" data-render="'+mode+r'">).*?(</div></section>)',
                lambda m, it=items: m.group(1)+''.join(card(r) for r in it)+m.group(2), s, count=1, flags=re.S)
 write('index.html', s); print('index.html refreshed', len(RES))

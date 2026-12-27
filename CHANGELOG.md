@@ -2,6 +2,17 @@
 
 PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时间倒序。每次改动与日志同批提交。
 
+## 2026-12-28
+
+### v19.1 到期优惠复核 + 待核实清理第一批 + 首页静态重复修复
+- 原因：按长期管理总指令先做 P0；5 项限时优惠 2026-12-30/31 到期，须复核官方页；待核实 93 项逐批清理。
+- 到期优惠复核（官方页实查 2026-12-28）：腾讯云 TokenHub（截至 12-31，语言/多模态各 100 万 Tokens/1 年）、七牛云 Conatus（12-31 23:59 结束、每日 1 亿 Token）、华为云码道学生 4000 积分（12-31 00:00 前完成、90 天有效）、Google AI Plus 学生英国版（12-31 前兑换、绑卡自动续费 £4.49/月）、SAP Joule 免费考试券（12-31 前领取、2027-01-31 前完成考试）均仍有效，资格细节与核对日期已更新，未过期下架。
+- 待核实清理：Firefox、Bitwarden、GitHub Desktop、Audacity、OBS Studio、Zotero、Excalidraw、Photopea、MDN、PubMed、Khan Academy、DeepL 共 12 项按官方页更新资格（免费边界/账号/系统/存储），其中 9 项去掉待核实，Firefox/Photopea/DeepL 保留具体待核实点；待核实总数 93 → 84。Excalidraw、MDN、Zotero 费用口径由「完全免费」修正为「免费+付费」。
+- 顺修真 bug：scripts/generate-static.py 首页正则只匹配到第一个 </div>，每次重跑精选/最新/限时优惠卡片重复累积（首页 83KB/73 卡）；改为匹配到 </div></section> 后重跑，首页 46KB/33 卡，内容不丢。
+- 数据同步：resources.json、resources.js、CSV 索引三处一致；分类页/限时优惠页/首页静态内容重跑刷新。
+- 验证：本地 JSON 解析、hub.js/resources.js 语法检查通过；生成脚本输出各分类计数正确（215 项）。推送与线上验证待审批通过后进行，如实说明；真机/Safari/线上 Lighthouse 未测。
+- 未解决：PNG 分享封面仍待手动上传 assets/poster-cover.png；待核实剩余 84 项继续逐批清。
+
 ## 2026-12-26
 
 ### v19.0 资源扩充 +17（198 → 215）
