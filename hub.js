@@ -1,6 +1,8 @@
 (function(){
 'use strict';
 var I=window.PIKERTY_I18N||{langs:['zh-CN'],ui:{},cat:{},enum:{}};
+/* v20 fix: PIKERTY_CATEGORIES was never defined (stats showed 0, category grid/filter empty) */
+if(!window.PIKERTY_CATEGORIES){window.PIKERTY_CATEGORIES=['ai','courses','certificates','benefits','developer','research','tools','software','browser','utilities','life','humanities','finance','abroad','news'].map(function(id){return{id:id,title:id}})}
 var params=new URLSearchParams(location.search);
 var lang=params.get('lang')||'';
 try{if(!lang)lang=localStorage.getItem('pikerty-lang')||''}catch(e){}
