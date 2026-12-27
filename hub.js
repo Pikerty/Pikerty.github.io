@@ -107,7 +107,7 @@ var sub=document.querySelector('[data-page-sub]');if(sub)sub.textContent=cat==='
 document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(h&&!/^(https?:|mailto:|#)/.test(h)&&h.indexOf('.html')>-1)a.setAttribute('href',withLang(h))});
 document.querySelectorAll('form[action]').forEach(function(f){var inp=document.createElement('input');inp.type='hidden';inp.name='lang';inp.value=lang;f.appendChild(inp)});
 /* favorites */
-var favs=[];try{favs=JSON.parse(localStorage.getItem('pikerty-favs')||'[]')}catch(e){}
+var favs=[];try{favs=JSON.parse(localStorage.getItem('pikerty-favs')||'[]')}catch(e){}if(!Array.isArray(favs))favs=[];
 function saveFavs(){try{localStorage.setItem('pikerty-favs',JSON.stringify(favs))}catch(e){}}
 var R=window.PIKERTY_RESOURCES||[];
 function domainOf(r){try{return new URL(r.official_url).hostname.replace(/^www\./,'')}catch(e){return 'pikerty.github.io'}}
@@ -127,9 +127,9 @@ function expiryBadge(r){
 }
 function card(r){
  var on=favs.indexOf(r.id)>-1;
- var main=r.resource_type==='local'?'<a href="'+esc(r.local_file)+'" download data-visit="'+r.id+'">'+t('download')+' <span class="arrow">↓</span></a>':r.resource_type==='tool'?'<a href="'+esc(withLang(r.official_url))+'" data-visit="'+r.id+'">'+t('use_tool')+' <span class="arrow">→</span></a>':'<a href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer" data-visit="'+r.id+'">'+t('visit')+' <span class="arrow">↗</span></a>';
- var dl=dlAccess(r).filter(function(a){return /^https?:/.test(a.url)}).map(function(a){return '<a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer" data-visit="'+r.id+'">'+(isZh()?'官方下载':'Download')+' <span class="arrow">↓</span></a>'}).join('');
- return '<article class="card reveal'+(isExpired(r)?' card-expired':'')+'">'+coverHTML(r)+'<div class="row"><div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><button class="fav'+(on?' on':'')+'" data-fav="'+r.id+'" aria-pressed="'+on+'" aria-label="'+esc(t('fav')+' '+rName(r))+'">'+(on?'★':'☆')+'</button></div><h3><a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+esc(rName(r))+'</a></h3><p>'+esc(rDesc(r))+'</p>'+(r.limited_offer?'<p class="offer-line"><strong>'+L2('谁能领：','Who: ')+'</strong>'+esc(r.eligibility)+'<br><strong>'+L2('何时截止：','Deadline: ')+'</strong>'+esc(r.expires_at?fmtDate(r.expires_at):L2('以官网为准','Per official site'))+'</p>':'')+'<div class="spacer"></div><div class="tags">'+r.tags.slice(0,3).map(function(x){return '#'+esc(enVal(x))}).join(' ')+'</div><div class="meta">'+esc(catTitle(r.category))+' <span class="ptag">'+esc(enVal(r.pricing))+'</span> <span class="vdate">'+esc(r.platform)+' · '+esc(fmtDate(r.updated_at))+'</span>'+expiryBadge(r)+(r.region?' <span class="ptag">'+esc(r.region)+'</span>':'')+(r.student_required?' <span class="ptag">'+L2('需学生身份','Student status')+'</span>':'')+'</div><div class="actions">'+main+dl+'<a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+t('details')+'</a></div></article>';
+ var main=r.resource_type==='local'?'<a href="'+esc(r.local_file)+'" download data-visit="'+esc(r.id)+'">'+t('download')+' <span class="arrow">↓</span></a>':r.resource_type==='tool'?'<a href="'+esc(withLang(r.official_url))+'" data-visit="'+esc(r.id)+'">'+t('use_tool')+' <span class="arrow">→</span></a>':'<a href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer" data-visit="'+esc(r.id)+'">'+t('visit')+' <span class="arrow">↗</span></a>';
+ var dl=dlAccess(r).filter(function(a){return /^https?:/.test(a.url)}).map(function(a){return '<a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer" data-visit="'+esc(r.id)+'">'+(isZh()?'官方下载':'Download')+' <span class="arrow">↓</span></a>'}).join('');
+ return '<article class="card reveal'+(isExpired(r)?' card-expired':'')+'">'+coverHTML(r)+'<div class="row"><div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><button class="fav'+(on?' on':'')+'" data-fav="'+esc(r.id)+'" aria-pressed="'+on+'" aria-label="'+esc(t('fav')+' '+rName(r))+'">'+(on?'★':'☆')+'</button></div><h3><a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+esc(rName(r))+'</a></h3><p>'+esc(rDesc(r))+'</p>'+(r.limited_offer?'<p class="offer-line"><strong>'+L2('谁能领：','Who: ')+'</strong>'+esc(r.eligibility)+'<br><strong>'+L2('何时截止：','Deadline: ')+'</strong>'+esc(r.expires_at?fmtDate(r.expires_at):L2('以官网为准','Per official site'))+'</p>':'')+'<div class="spacer"></div><div class="tags">'+r.tags.slice(0,3).map(function(x){return '#'+esc(enVal(x))}).join(' ')+'</div><div class="meta">'+esc(catTitle(r.category))+' <span class="ptag">'+esc(enVal(r.pricing))+'</span> <span class="vdate">'+esc(r.platform)+' · '+esc(fmtDate(r.updated_at))+'</span>'+expiryBadge(r)+(r.region?' <span class="ptag">'+esc(r.region)+'</span>':'')+(r.student_required?' <span class="ptag">'+L2('需学生身份','Student status')+'</span>':'')+'</div><div class="actions">'+main+dl+'<a href="'+esc(withLang('resource.html?id='+encodeURIComponent(r.id)))+'">'+t('details')+'</a></div></article>';
 }
 function bind(root){
  root.querySelectorAll('[data-fav]').forEach(function(b){b.onclick=function(){
@@ -213,7 +213,7 @@ if(grid){
   chips.innerHTML='<button class="chip'+(activeTag?'':' active')+'" data-tag="">'+t('all_tags')+'</button>'+tags.slice(0,18).map(function(x){return '<button class="chip'+(x===activeTag?' active':'')+'" data-tag="'+esc(x)+'">'+esc(enVal(x))+'</button>'}).join('');
   chips.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){activeTag=b.dataset.tag;chips.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('active',x===b)});render()}});
  }
- if(search)search.addEventListener('input',render);fbar.querySelectorAll('select').forEach(function(x){x.onchange=render});var fc=document.getElementById('fClear');if(fc)fc.onclick=function(){if(search)search.value='';activeTag='';fbar.querySelectorAll('select').forEach(function(x){x.selectedIndex=0});if(chips)chips.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('active',!x.dataset.tag)});render()};
+ if(search){var deb=null;search.addEventListener('input',function(){grid.setAttribute('aria-busy','true');clearTimeout(deb);deb=setTimeout(function(){render();grid.removeAttribute('aria-busy')},120)});}fbar.querySelectorAll('select').forEach(function(x){x.onchange=render});var fc=document.getElementById('fClear');if(fc)fc.onclick=function(){if(search)search.value='';activeTag='';fbar.querySelectorAll('select').forEach(function(x){x.selectedIndex=0});if(chips)chips.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('active',!x.dataset.tag)});render()};
  render();
 }
 /* detail */
@@ -228,8 +228,8 @@ if(detail){
   var main=r.resource_type==='local'?'<a class="btn" href="'+esc(r.local_file)+'" download>'+t('download')+'</a>':r.resource_type==='tool'?'<a class="btn" href="'+esc(withLang(r.official_url))+'">'+t('use_tool')+'</a>':'<a class="btn" href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer">'+t('visit')+' ↗</a>';
   var source=r.official_url?'<a href="'+esc(r.official_url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.official_url)+'</a>':esc(r.local_file);
   detail.innerHTML=
-  '<div class="detail-hero reveal">'+coverHTML(r,true)+'<div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><p class="eyebrow">'+esc(catTitle(r.category))+' · '+esc(typeName(r))+'</p><h1>'+esc(rName(r))+'</h1><p class="sub">'+esc(rDesc(r))+'</p><div class="detail-actions">'+main+'<button class="btn ghost" data-fav="'+r.id+'" aria-pressed="'+on+'">'+(on?'★ '+t('faved'):'☆ '+t('fav'))+'</button></div></div>'+
-  '<div class="detail-grid"><div class="detail-card reveal"><h2>'+t('overview')+'</h2><p>'+esc(rDesc(r))+'</p><h3>'+(isZh()?'核心价值':'Highlights')+'</h3><p>'+(r.highlights||r.tags).map(function(x){return esc(enVal(x))}).join(' · ')+'</p><h3>'+(isZh()?'适用人群':'Who it is for')+'</h3><p>'+esc(isZh()?r.audience:r.audience_en)+'</p><h3>'+(isZh()?'如何开始':'How to start')+'</h3><p>'+esc(isZh()?r.how_to_start:r.how_to_start_en)+'</p>'+(r.claim_steps?'<h3>'+L2('领取步骤','How to claim')+'</h3><p>'+esc(r.claim_steps)+'</p>':'')+'<h3>'+(isZh()?'访问方式':'Access')+'</h3><p class="detail-actions">'+(r.access||[]).map(function(a){var lab={website:isZh()?'官方网站':'Official site',webapp:isZh()?'在线使用':'Use online',download:isZh()?'官方下载':'Official download',docs:isZh()?'官方文档':'Docs',apply:isZh()?'官方申请':'Apply',catalog:isZh()?'课程/产品目录':'Catalog',local:isZh()?'立即使用':'Use now'}[a.type]||a.type;var ext=/^https?:/.test(a.url);return '<a class="btn ghost" href="'+esc(ext?a.url:withLang(a.url))+'"'+(ext?' target="_blank" rel="noopener noreferrer"':'')+'>'+lab+'</a>'}).join('')+(function(){var m=/^https:\/\/github\.com\/([\w.-]+)\/([\w.-]+)\/?$/.exec(r.official_url||'');if(m)return '<a class="btn ghost" href="https://github.com/'+m[1]+'/'+m[2]+'/releases" target="_blank" rel="noopener noreferrer">GitHub Releases ↗</a>';if(r.resource_type==='external'&&!dlAccess(r).length)return '<span class="muted">'+(isZh()?'在线使用 · 本站未收录官方桌面客户端下载':'Use online · no official desktop download listed here')+'</span>';return ''})()+'<button class="btn ghost" id="shareBtn">'+(isZh()?'分享':'Share')+'</button></p><h3>FAQ</h3><p><strong>'+(isZh()?'免费吗？':'Is it free?')+'</strong> '+esc(enVal(r.pricing))+' — '+t('disclaimer')+'</p><p><strong>'+(isZh()?'谁能用？':'Who can use it?')+'</strong> '+esc(enVal(r.eligibility))+'</p></div>'+
+  '<div class="detail-hero reveal">'+coverHTML(r,true)+'<div class="icon" aria-hidden="true">'+esc(r.icon)+'</div><p class="eyebrow">'+esc(catTitle(r.category))+' · '+esc(typeName(r))+'</p><h1>'+esc(rName(r))+'</h1><p class="sub">'+esc(rDesc(r))+'</p><div class="detail-actions">'+main+'<button class="btn ghost" data-fav="'+esc(r.id)+'" aria-pressed="'+on+'">'+(on?'★ '+t('faved'):'☆ '+t('fav'))+'</button></div></div>'+
+  '<div class="detail-grid"><div class="detail-card reveal"><h2>'+t('overview')+'</h2><p>'+esc(rDesc(r))+'</p><h3>'+(isZh()?'核心价值':'Highlights')+'</h3><p>'+(r.highlights||r.tags).map(function(x){return esc(enVal(x))}).join(' · ')+'</p><h3>'+(isZh()?'适用人群':'Who it is for')+'</h3><p>'+esc(isZh()?r.audience:r.audience_en)+'</p><h3>'+(isZh()?'如何开始':'How to start')+'</h3><p>'+esc(isZh()?r.how_to_start:r.how_to_start_en)+'</p>'+(r.claim_steps?'<h3>'+L2('领取步骤','How to claim')+'</h3><p>'+esc(r.claim_steps)+'</p>':'')+'<h3>'+(isZh()?'访问方式':'Access')+'</h3><p class="detail-actions">'+(r.access||[]).map(function(a){var lab={website:isZh()?'官方网站':'Official site',webapp:isZh()?'在线使用':'Use online',download:isZh()?'官方下载':'Official download',docs:isZh()?'官方文档':'Docs',apply:isZh()?'官方申请':'Apply',catalog:isZh()?'课程/产品目录':'Catalog',local:isZh()?'立即使用':'Use now'}[a.type]||esc(a.type);var ext=/^https?:/.test(a.url);return '<a class="btn ghost" href="'+esc(ext?a.url:withLang(a.url))+'"'+(ext?' target="_blank" rel="noopener noreferrer"':'')+'>'+lab+'</a>'}).join('')+(function(){var m=/^https:\/\/github\.com\/([\w.-]+)\/([\w.-]+)\/?$/.exec(r.official_url||'');if(m)return '<a class="btn ghost" href="https://github.com/'+m[1]+'/'+m[2]+'/releases" target="_blank" rel="noopener noreferrer">GitHub Releases ↗</a>';if(r.resource_type==='external'&&!dlAccess(r).length)return '<span class="muted">'+(isZh()?'在线使用 · 本站未收录官方桌面客户端下载':'Use online · no official desktop download listed here')+'</span>';return ''})()+'<button class="btn ghost" id="shareBtn">'+(isZh()?'分享':'Share')+'</button></p><h3>FAQ</h3><p><strong>'+(isZh()?'免费吗？':'Is it free?')+'</strong> '+esc(enVal(r.pricing))+' — '+t('disclaimer')+'</p><p><strong>'+(isZh()?'谁能用？':'Who can use it?')+'</strong> '+esc(enVal(r.eligibility))+'</p></div>'+
   '<div class="detail-card reveal"><h2>'+t('meta')+'</h2><dl class="meta-list">'+
   '<div><dt>'+t('pricing')+'</dt><dd>'+esc(enVal(r.pricing))+'</dd></div>'+
   '<div><dt>'+t('eligibility')+'</dt><dd>'+esc(enVal(r.eligibility))+'</dd></div>'+
@@ -254,19 +254,20 @@ if(al)al.innerHTML=t('about_list').split('|').map(function(x){return '<li>'+esc(
 /* tools headings from resource names */
 document.querySelectorAll('[data-tool-name]').forEach(function(el){var r=R.find(function(x){return x.id===el.dataset.toolName});if(r)el.textContent=rName(r)});
 /* scroll reveal */
+var revealIO=null;
 function initReveal(root){
  var els=(root||document).querySelectorAll('.reveal:not(.in)');
  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return}
  document.documentElement.classList.add('js-reveal');
- var io=new IntersectionObserver(function(entries){
+ var io=revealIO||(revealIO=new IntersectionObserver(function(entries){
   entries.forEach(function(en){
    if(en.isIntersecting||en.boundingClientRect.top<0){
     var sibs=en.target.parentElement?Array.prototype.indexOf.call(en.target.parentElement.children,en.target):0;
     en.target.style.setProperty('--reveal-delay',Math.min(sibs%6,5)*60+'ms');
-    en.target.classList.add('in');io.unobserve(en.target);
+    en.target.classList.add('in');revealIO.unobserve(en.target);
    }
   });
- },{threshold:0,rootMargin:'0px 0px -6% 0px'});
+ },{threshold:0,rootMargin:'0px 0px -6% 0px'}));
  els.forEach(function(e){if(e.getBoundingClientRect().height>window.innerHeight*1.4)e.classList.add('in');else io.observe(e)});
 }
 document.querySelectorAll('main section, .panel').forEach(function(s){if(!s.querySelector('.reveal'))s.classList.add('reveal')});
@@ -416,6 +417,7 @@ if(!reduced){
   if(href.indexOf('.html')<0)return;
   var dest=new URL(href,location.href);
   if(dest.pathname===location.pathname&&dest.search===location.search)return;
+  if('onpageswap' in window)return; /* v21: native cross-document view transition */
   e.preventDefault();
   document.body.classList.add('leaving');
   setTimeout(function(){location.href=dest.toString()},185);
@@ -434,7 +436,7 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){retur
 function name(r){return zh?r.name:(r.name_en||r.name)}
 function desc(r){return zh?r.description:(r.description_en||r.description)}
 function byId(id){return R.find(function(r){return r.id===id})}
-function get(k,d){try{return JSON.parse(localStorage.getItem(k)||JSON.stringify(d))}catch(e){return d}}
+function get(k,d){try{var v=JSON.parse(localStorage.getItem(k)||JSON.stringify(d));if(Array.isArray(d))return Array.isArray(v)?v:d;if(!v||typeof v!=='object'||Array.isArray(v))return d;var o={};Object.keys(v).forEach(function(key){if(Array.isArray(v[key]))o[key]=v[key].filter(function(x){return typeof x==='string'})});return o}catch(e){return d}}
 function set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 function priceGroup(r){var p=r.pricing||'';if(/学生|教育/.test(p))return'student';if(p==='完全免费'||p==='开源')return'free';if(/免费/.test(p))return'freemium';return'paid'}
 /* v15: nav is static 5-item (AI/学习/福利/工具/更多), no appended entries */
@@ -451,7 +453,7 @@ function enhance(root){
   b2.textContent=(later.indexOf(id)>-1?'✓ ':'')+L('稍后','Later');act.appendChild(b2);
  });
 }
-new MutationObserver(function(){enhance(document)}).observe(document.body,{childList:true,subtree:true});
+var enhQueued=false;new MutationObserver(function(){if(enhQueued)return;enhQueued=true;requestAnimationFrame(function(){enhQueued=false;enhance(document)})}).observe(document.body,{childList:true,subtree:true});
 enhance(document);
 function tray(){
  var cmp=get('pikerty-compare',[]);var el=document.getElementById('cmpTray');
@@ -504,7 +506,7 @@ if(detail){
  }
 }
 function miniCard(r){
- return '<article class="card">'+(window.__pikertyCover?window.__pikertyCover(r):'')+'<div class="row"><div class="icon">'+esc(r.icon)+'</div><button class="fav" data-fav="'+r.id+'" aria-label="fav">'+(get('pikerty-favs',[]).indexOf(r.id)>-1?'★':'☆')+'</button></div><h3><a href="resource.html?id='+encodeURIComponent(r.id)+'">'+esc(name(r))+'</a></h3><p>'+esc(desc(r))+'</p><div class="tags">'+r.tags.slice(0,3).map(function(t){return'#'+esc(t)}).join(' ')+'</div><div class="meta">'+esc(r.category)+' · '+esc(r.pricing)+(r.expires_at&&r.expires_at<new Date().toISOString().slice(0,10)?' <span class="xbadge x-expired">'+L('已过期','Expired')+'</span>':'')+'</div><div class="actions"><a href="resource.html?id='+encodeURIComponent(r.id)+'">'+L('详情','Details')+'</a></div></article>';
+ return '<article class="card">'+(window.__pikertyCover?window.__pikertyCover(r):'')+'<div class="row"><div class="icon">'+esc(r.icon)+'</div><button class="fav" data-fav="'+esc(r.id)+'" aria-label="fav">'+(get('pikerty-favs',[]).indexOf(r.id)>-1?'★':'☆')+'</button></div><h3><a href="resource.html?id='+encodeURIComponent(r.id)+'">'+esc(name(r))+'</a></h3><p>'+esc(desc(r))+'</p><div class="tags">'+r.tags.slice(0,3).map(function(t){return'#'+esc(t)}).join(' ')+'</div><div class="meta">'+esc(r.category)+' · '+esc(r.pricing)+(r.expires_at&&r.expires_at<new Date().toISOString().slice(0,10)?' <span class="xbadge x-expired">'+L('已过期','Expired')+'</span>':'')+'</div><div class="actions"><a href="resource.html?id='+encodeURIComponent(r.id)+'">'+L('详情','Details')+'</a></div></article>';
 }
 /* fav toggle for dynamically added cards */
 document.addEventListener('click',function(e){
@@ -596,8 +598,8 @@ if(lib){
   document.getElementById('clearRecent').onclick=function(){set('pikerty-recent',[]);renderLib()};
   document.getElementById('impFile').onchange=function(){
    var f=this.files[0];if(!f)return;f.text().then(function(t){try{var d=JSON.parse(t);
-    if(Array.isArray(d.favs))set('pikerty-favs',d.favs);if(Array.isArray(d.recent))set('pikerty-recent',d.recent);
-    if(Array.isArray(d.later))set('pikerty-later',d.later);if(d.collections)set('pikerty-collections',d.collections);
+    function ids(a){return Array.isArray(a)?a.filter(function(x){return typeof x==='string'}).slice(0,500):null}var _f=ids(d.favs),_r=ids(d.recent),_l=ids(d.later);if(_f)set('pikerty-favs',_f);if(_r)set('pikerty-recent',_r);
+    if(_l)set('pikerty-later',_l);if(d.collections&&typeof d.collections==='object'&&!Array.isArray(d.collections)){var cols={};Object.keys(d.collections).slice(0,100).forEach(function(k){var v=ids(d.collections[k]);if(v)cols[String(k).slice(0,80)]=v});set('pikerty-collections',cols)}
     renderLib();alert(L('导入完成','Imported'));}catch(e){alert(L('备份文件格式不正确','Invalid backup file'))}})};
   document.getElementById('colAdd').onclick=function(){
    var n=document.getElementById('colName').value.trim();if(!n)return;
@@ -725,7 +727,7 @@ if(grid){
   el.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')});
  }
  var inp=document.getElementById('dlq');
- if(inp)inp.addEventListener('input',function(){render(inp.value)});
+ if(inp){var deb2=null;inp.addEventListener('input',function(){clearTimeout(deb2);deb2=setTimeout(function(){render(inp.value)},100)})}
  render('');
 })();
 
@@ -824,5 +826,130 @@ document.addEventListener('click',function(e){
 document.addEventListener('submit',function(e){
  var f=e.target;
  if(f&&(f.id==='subForm'||f.id==='repForm'))toast(L('已生成提交链接，请在 GitHub 页面完成提交','Opening GitHub — finish the submission there'));
+});
+})();
+
+/* v21.0 audit layer (2026-12-28): link-scheme hardening, navigation progress,
+   hover prefetch, loading/empty/error/offline states, compare-modal Esc/focus.
+   Additive only; no data or routing change. */
+(function(){
+"use strict";
+var zh=(document.documentElement.lang||'').indexOf('zh')===0;
+function L(z,e){return zh?z:e}
+var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* --- XSS defense-in-depth: esc() covers text/attrs, but not URL schemes.
+   Neutralise javascript:/vbscript:/data:text/html hrefs (incl. control-char
+   obfuscation) and enforce rel on target=_blank, for current + future nodes. */
+function safeLink(a){
+ var href=a.getAttribute('href');if(!href)return;
+ var clean=href.replace(/[\u0000-\u0020\u007f]/g,'').toLowerCase();
+ if(/^(javascript|vbscript):/.test(clean)||clean.indexOf('data:text/html')===0){
+  a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.dataset.blocked='1';return;}
+ if(a.target==='_blank'){
+  var rel=(a.getAttribute('rel')||'').split(/\s+/).filter(Boolean);
+  ['noopener','noreferrer'].forEach(function(t){if(rel.indexOf(t)<0)rel.push(t)});
+  a.setAttribute('rel',rel.join(' '));}
+}
+function scanLinks(root){
+ if(root.querySelectorAll)root.querySelectorAll('a[href]').forEach(safeLink);
+ if(root.tagName==='A')safeLink(root);
+}
+scanLinks(document);
+var linkQueued=false,pendingRoots=[];
+new MutationObserver(function(muts){
+ muts.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1)pendingRoots.push(n)})});
+ if(linkQueued||!pendingRoots.length)return;linkQueued=true;
+ requestAnimationFrame(function(){linkQueued=false;pendingRoots.splice(0).forEach(scanLinks);markStates();});
+}).observe(document.body,{childList:true,subtree:true});
+/* --- empty / error state marking (visual panel via CSS classes) --- */
+function markStates(){
+ document.querySelectorAll('p.muted').forEach(function(p){
+  if(/^(暂无。|Empty\.|没有匹配项。|No matches\.)$/.test((p.textContent||'').trim()))
+   p.classList.add('state-empty');});
+ var detail=document.getElementById('detail');
+ if(detail&&detail.querySelector('h1')&&!detail.querySelector('.cover'))
+  detail.classList.add('state-error');
+}
+markStates();
+var empty=document.getElementById('empty');
+if(empty)empty.setAttribute('role','status');
+var count=document.getElementById('count');
+if(count){count.setAttribute('aria-live','polite');count.setAttribute('aria-atomic','true');}
+/* --- navigation loading bar for the JS fade path + cancelled-nav recovery.
+   Where native view transitions run, the browser animates instead. --- */
+var bar=document.createElement('div');bar.className='nav-progress';
+bar.setAttribute('aria-hidden','true');document.body.appendChild(bar);
+var navTimer=null;
+document.addEventListener('click',function(){
+ requestAnimationFrame(function(){
+  if(!document.body.classList.contains('leaving'))return;
+  bar.classList.add('on');
+  clearTimeout(navTimer);
+  navTimer=setTimeout(function(){ /* navigation cancelled / stalled: recover */
+   document.body.classList.remove('leaving');bar.classList.remove('on');},4000);
+ });
+});
+window.addEventListener('pageshow',function(){
+ document.body.classList.remove('leaving');bar.classList.remove('on');clearTimeout(navTimer);});
+/* --- hover/focus prefetch of internal pages (skips save-data / 2G) --- */
+var conn=navigator.connection||{};
+if(!conn.saveData&&!/^(slow-)?2g$/.test(conn.effectiveType||'')){
+ var prefetched={};
+ var prefetch=function(e){
+  var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target==='_blank')return;
+  var href=a.getAttribute('href');
+  if(!href||href.indexOf('.html')<0||/^(https?:|mailto:|tel:|#)/.test(href))return;
+  var url=new URL(href,location.href);
+  if(url.origin!==location.origin||url.pathname===location.pathname)return;
+  var key=url.pathname+url.search;if(prefetched[key])return;prefetched[key]=1;
+  var link=document.createElement('link');link.rel='prefetch';link.href=url.toString();
+  document.head.appendChild(link);
+ };
+ document.addEventListener('pointerover',prefetch,{passive:true});
+ document.addEventListener('focusin',prefetch);
+}
+/* --- offline / online banner --- */
+var banner=document.createElement('div');banner.className='state-banner';banner.hidden=true;
+banner.setAttribute('role','alert');
+banner.textContent=L('当前离线，页面内容可能不是最新；恢复网络后会自动更新提示。',
+ 'You are offline — content may be stale. This notice clears when you reconnect.');
+document.body.appendChild(banner);
+function netState(off){
+ banner.hidden=!off;
+ if(!off&&window.__pikertyToast&&banner.dataset.wasOff)window.__pikertyToast(L('网络已恢复','Back online'));
+ banner.dataset.wasOff=off?'1':'';
+}
+window.addEventListener('offline',function(){netState(true)});
+window.addEventListener('online',function(){netState(false)});
+netState(!navigator.onLine);
+/* --- compare modal: Esc to close, focus the close button on open --- */
+document.addEventListener('keydown',function(e){
+ if(e.key!=='Escape')return;
+ var modal=document.querySelector('.modal');if(!modal)return;
+ modal.remove();
+ var back=document.getElementById('cmpOpen');if(back)back.focus({preventScroll:true});
+});
+new MutationObserver(function(){
+ var x=document.querySelector('.modal .modal-x');
+ if(x&&!x.dataset.focused){x.dataset.focused='1';x.focus({preventScroll:true});}
+}).observe(document.body,{childList:true});
+/* --- submit forms: busy state while the GitHub issue tab opens --- */
+document.addEventListener('submit',function(e){
+ var f=e.target;if(!f||(f.id!=='subForm'&&f.id!=='repForm'))return;
+ var btn=f.querySelector('button[type="submit"]');if(!btn)return;
+ btn.setAttribute('aria-busy','true');
+ setTimeout(function(){btn.removeAttribute('aria-busy')},1400);
+});
+/* --- images (future-proof; site is currently image-free): lazy + error state --- */
+document.querySelectorAll('img').forEach(function(img){
+ if(!img.hasAttribute('loading'))img.loading='lazy';
+ img.decoding='async';
+ img.addEventListener('error',function(){img.classList.add('img-error')},{once:true});
+});
+/* --- one generic error toast per page (details stay in console) --- */
+var errorShown=false;
+window.addEventListener('error',function(e){
+ if(errorShown||!e.message||!window.__pikertyToast)return;errorShown=true;
+ window.__pikertyToast(L('页面有个小问题，刷新试试','Something went wrong — try refreshing'));
 });
 })();

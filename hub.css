@@ -1044,3 +1044,91 @@ footer{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--foo
  .card,.cat,.hotkeys a,.cover::after,.hero .searchbar input{transition:none}
  .card:hover,.cat:hover,.hotkeys a:hover{transform:none}
 }
+
+/* v21.0 audit layer (2026-12-28): cross-document view transitions with the
+   existing JS fade as fallback, navigation progress, micro-interactions,
+   loading/empty/error/offline states, rendering performance.
+   Transform/opacity only; both themes; reduced-motion safe. */
+/* page transition: native where supported (JS fade path skips itself there) */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:v21-page-out .16s ease-in both}
+::view-transition-new(root){animation:v21-page-in .3s cubic-bezier(.22,1,.36,1) both}
+@keyframes v21-page-out{to{opacity:0}}
+@keyframes v21-page-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* navigation loading bar (JS fade path) */
+.nav-progress{position:fixed;top:0;left:0;z-index:90;height:3px;width:100%;
+ background:var(--text);transform:scaleX(0);transform-origin:0 50%;
+ opacity:0;pointer-events:none}
+.nav-progress.on{opacity:1;animation:v21-nav 1.4s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes v21-nav{0%{transform:scaleX(0)}55%{transform:scaleX(.62)}100%{transform:scaleX(.86)}}
+body.leaving{cursor:progress}
+body.leaving .top{opacity:.55;transition:opacity .18s ease}
+/* micro-interactions */
+*{-webkit-tap-highlight-color:transparent}
+::selection{background:var(--text);color:var(--bg)}
+.top nav a{position:relative}
+.top nav a::after{content:"";position:absolute;left:2px;right:2px;bottom:0;height:2px;
+ border-radius:2px;background:currentColor;transform:scaleX(0);transform-origin:0 50%;
+ transition:transform .28s var(--ease)}
+.top nav a:hover::after,.top nav a:focus-visible::after,
+.top nav a[aria-current="page"]::after{transform:scaleX(1)}
+html[dir="rtl"] .top nav a::after{transform-origin:100% 50%}
+.actions a{background-image:linear-gradient(currentColor,currentColor);
+ background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;
+ transition:background-size .3s var(--ease),opacity .18s var(--ease),color .2s}
+.actions a:hover{background-size:100% 1px}
+.card:focus-within{border-color:var(--hoverborder);box-shadow:var(--tile-shadow-hover)}
+.fav[aria-pressed="true"]{transform:scale(1.06)}
+.chip{transition:color .2s,background-color .25s,border-color .2s,transform .16s var(--spring)}
+.chip:active{transform:scale(.94)}
+.pal-item{transition:background-color .15s,transform .15s var(--ease)}
+.pal-item.sel{transform:translateX(3px)}
+html[dir="rtl"] .pal-item.sel{transform:translateX(-3px)}
+.modal-box,.palette-box{animation:v21-pop .32s var(--spring) both}
+@keyframes v21-pop{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
+.langmenu.open,.moremenu:not([hidden]){animation:v21-menu .24s var(--ease) both;transform-origin:top right}
+@keyframes v21-menu{from{opacity:0;transform:translateY(-6px) scale(.98)}to{opacity:1;transform:none}}
+input,select,textarea{transition:border-color .2s,box-shadow .2s}
+input:focus-visible,select:focus-visible,textarea:focus-visible{
+ outline:none;border-color:var(--focusborder);
+ box-shadow:0 0 0 3px color-mix(in srgb,var(--text) 14%,transparent)}
+input:user-invalid,textarea:user-invalid{border-color:#b3261e}
+html[data-theme="dark"] input:user-invalid,html[data-theme="dark"] textarea:user-invalid{border-color:#f2b8b5}
+button:disabled,.btn[aria-disabled="true"],a[aria-disabled="true"]{
+ opacity:.45;cursor:not-allowed;pointer-events:none}
+/* loading state: listing grid dims while a debounced search is pending */
+#grid[aria-busy="true"]{opacity:.5;pointer-events:none;transition:opacity .15s ease}
+#grid{transition:opacity .2s ease}
+/* empty / error / offline states */
+#empty:not([hidden]){border:1px dashed var(--border);border-radius:24px;
+ padding:36px 28px;margin-top:28px;background:color-mix(in srgb,var(--surface) 72%,transparent)}
+#empty>p:first-child{text-align:center;font-size:17px;color:var(--muted)}
+#empty>p:nth-child(2){text-align:center}
+.state-empty{border:1px dashed var(--border);border-radius:20px;padding:34px 24px;
+ text-align:center;color:var(--muted);
+ background:color-mix(in srgb,var(--surface) 72%,transparent)}
+.state-error .detail-hero{text-align:center;padding:72px 24px;border:1px dashed var(--border);
+ border-radius:28px;background:color-mix(in srgb,var(--surface) 72%,transparent)}
+.state-banner{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));
+ transform:translateX(-50%);z-index:210;max-width:min(92vw,560px);text-align:center;
+ padding:12px 22px;border-radius:999px;font-size:14.5px;line-height:1.5;
+ background:#7a4d00;color:#fff;box-shadow:0 10px 32px rgba(0,0,0,.28);
+ animation:v21-pop .3s var(--spring) both}
+.state-banner[hidden]{display:none}
+img.img-error{opacity:.35;filter:grayscale(1)}
+/* performance: skip off-screen card rendering on long listing pages;
+   fixed-attachment gradients + heavy blur are repaint-costly on touch */
+#grid .card{content-visibility:auto;contain-intrinsic-size:auto 460px}
+@media(max-width:760px),(pointer:coarse){
+ body{background-attachment:scroll}
+ .top{backdrop-filter:saturate(150%) blur(12px);-webkit-backdrop-filter:saturate(150%) blur(12px)}
+}
+@media(prefers-reduced-motion:reduce){
+ ::view-transition-old(root),::view-transition-new(root){animation:none}
+ .nav-progress.on{animation:none;transform:scaleX(.86)}
+ .modal-box,.palette-box,.langmenu.open,.moremenu:not([hidden]),.state-banner{animation:none}
+ .top nav a::after,.actions a,.pal-item{transition:none}
+ .pal-item.sel{transform:none}
+}
+@media(forced-colors:active){.nav-progress{background:Highlight}}
+@media print{.nav-progress,.state-banner{display:none!important}}
