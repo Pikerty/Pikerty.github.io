@@ -986,4 +986,23 @@ window.addEventListener('error',function(e){
  if(errorShown||!e.message||!window.__pikertyToast)return;errorShown=true;
  window.__pikertyToast(L('页面有个小问题，刷新试试','Something went wrong — try refreshing'));
 });
+
+/* --- v23 floating actions: back / share / top on every page --- */
+(function(){
+ var bar=document.createElement('div');bar.className='fab-bar';bar.setAttribute('role','navigation');
+ var zh=(document.documentElement.lang||'zh').indexOf('zh')===0;
+ function mk(label,aria,fn){var b=document.createElement('button');b.type='button';b.className='fab';
+  b.textContent=label;b.setAttribute('aria-label',aria);b.title=aria;b.onclick=fn;bar.appendChild(b);return b}
+ mk('‹',zh?'返回上一页':'Back',function(){
+  if(history.length>1&&document.referrer&&new URL(document.referrer).origin===location.origin)history.back();
+  else location.href='index.html'});
+ var shareBtn=mk('↗',zh?'分享本页':'Share this page',function(){
+  var u=location.href,title=document.title;
+  if(navigator.share){navigator.share({title:title,url:u}).catch(function(){})}
+  else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){
+   shareBtn.textContent='✓';setTimeout(function(){shareBtn.textContent='↗'},1500)})}});
+ mk('↑',zh?'回到顶部':'Back to top',function(){
+  window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+ document.body.appendChild(bar);
+})();
 })();
