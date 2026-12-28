@@ -4,6 +4,12 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-28
 
+### React 预览版配色修正（黑白灰昼夜）
+- 去掉每页不同的彩色渐变背景（红橙黄绿青蓝紫），恢复以前界面的黑白灰配色与海报感单色氛围光；默认黑色深色（#050505），右上角 ☀/☾ 切换浅色模式（#f5f5f7），偏好存 localStorage pikerty-theme（与正式站同键），首屏内联脚本防闪。
+- 只保留液态玻璃质感：底部真 Liquid Glass 导航与全站玻璃卡片不变，深浅两套玻璃材质；旧写死的 white 工具类统一映射到昼夜变量，选中态/按钮自动反色。
+- 验证：tsc 与 vite build 通过；本地 Chromium 390px 深/浅 × 首页/工具/福利，背景色实测 rgb(5,5,5)/rgb(245,245,247)，无横向溢出、零页面错误、2 个 WebGL canvas 渲染。真机/Safari 未测。
+- 说明：旧哈希 assets 文件留在仓库未删（新版 index 不再引用），不影响运行。
+
 ### React Liquid Glass 预览版部署（/preview/ 子路径）
 - React 19 + Tailwind CSS v4 版部署到 https://Pikerty.github.io/preview/ 子路径预览，正式站根路径不变、不覆盖。
 - 内容：首页/资源（215 项）/工具（33 个）/福利/我的五页，资源详情、全站搜索（Ctrl/⌘K）、中英切换；底部真 Liquid Glass 导航（WebGL2 折射透镜 + 弹簧液滴，官方组件原样使用），底栏宽 min(400px, 100vw-20px)、高 62px，适配 320px 窄屏至桌面、安全区与减少动态/透明度降级。
