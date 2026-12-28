@@ -800,7 +800,7 @@ if(grid){
 (function(){
 "use strict";
 var zh=(document.documentElement.lang||'').indexOf('zh')===0;
-var labels={ai:'AI',learn:zh?'学习':'Learn',benefits:zh?'福利':'Benefits',tools:zh?'工具':'Tools',more:zh?'更多':'More'};
+var labels={home:zh?'首页':'Home',categories:zh?'分类':'Categories',back:zh?'返回':'Back',ai:'AI',learn:zh?'学习':'Learn',benefits:zh?'福利':'Benefits',tools:zh?'工具':'Tools',more:zh?'更多':'More'};
 document.querySelectorAll('[data-nav]').forEach(function(el){
  if(labels[el.dataset.nav])el.textContent=labels[el.dataset.nav];});
 var menuNames={'life.html':['生活','Life'],'humanities.html':['人文','Humanities'],'finance.html':['金融','Finance'],
@@ -987,15 +987,38 @@ window.addEventListener('error',function(e){
  window.__pikertyToast(L('页面有个小问题，刷新试试','Something went wrong — try refreshing'));
 });
 
-/* --- v23 floating actions: back / share / top on every page --- */
+/* --- v24 navigation: back wiring (top + bottom tab bar) + tab labels --- */
+(function(){
+ var zh=(document.documentElement.lang||'').indexOf('zh')===0;
+ var page=(location.pathname.split('/').pop()||'index.html').toLowerCase();
+ var tabLabels={back:['返回','Back'],home:['首页','Home'],resources:['资源','Resources'],
+  tools:['工具','Tools'],benefits:['福利','Benefits'],mine:['我的','Library']};
+ document.querySelectorAll('.tab[data-tab]').forEach(function(a){
+  var l=tabLabels[a.dataset.tab];if(!l)return;
+  var span=a.querySelector('span');if(span)span.textContent=l[zh?0:1];
+  if(a.dataset.tab==='back'){
+   a.setAttribute('aria-label',zh?'返回上一页':'Back');
+   if(page==='index.html'||page==='')a.classList.add('dim');
+  }
+ });
+ var topBack=document.querySelector('.top-back');
+ if(topBack)topBack.setAttribute('aria-label',zh?'返回上一页':'Back');
+ document.querySelectorAll('.js-back').forEach(function(a){
+  a.addEventListener('click',function(e){
+   e.preventDefault();
+   if(page==='index.html'||page===''){window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}
+   var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(err){}
+   if(history.length>1&&same)history.back();else location.href='index.html';
+  });
+ });
+})();
+
+/* --- v23 floating actions: share / top (back lives in v24 nav) on every page --- */
 (function(){
  var bar=document.createElement('div');bar.className='fab-bar';bar.setAttribute('role','navigation');
- var zh=(document.documentElement.lang||'zh').indexOf('zh')===0;
+ var zh=(document.documentElement.lang||'').indexOf('zh')===0;
  function mk(label,aria,fn){var b=document.createElement('button');b.type='button';b.className='fab';
   b.textContent=label;b.setAttribute('aria-label',aria);b.title=aria;b.onclick=fn;bar.appendChild(b);return b}
- mk('‹',zh?'返回上一页':'Back',function(){
-  if(history.length>1&&document.referrer&&new URL(document.referrer).origin===location.origin)history.back();
-  else location.href='index.html'});
  var shareBtn=mk('↗',zh?'分享本页':'Share this page',function(){
   var u=location.href,title=document.title;
   if(navigator.share){navigator.share({title:title,url:u}).catch(function(){})}
