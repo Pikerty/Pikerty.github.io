@@ -4,6 +4,12 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-28
 
+### React Liquid Glass 预览版部署（/preview/ 子路径）
+- React 19 + Tailwind CSS v4 版部署到 https://Pikerty.github.io/preview/ 子路径预览，正式站根路径不变、不覆盖。
+- 内容：首页/资源（215 项）/工具（33 个）/福利/我的五页，资源详情、全站搜索（Ctrl/⌘K）、中英切换；底部真 Liquid Glass 导航（WebGL2 折射透镜 + 弹簧液滴，官方组件原样使用），底栏宽 min(400px, 100vw-20px)、高 62px，适配 320px 窄屏至桌面、安全区与减少动态/透明度降级。
+- 验证：tsc 与 vite build 通过，相对路径资源（base './'）保证子路径加载；真机手感/Safari 未测，视觉待用户确认，确认后再决定正式切换。
+- 未解决：Threads 主页链接待确认；QQ/微信/Google 真实 OAuth 需注册开放平台应用与后端；PNG 分享封面仍待手动上传；待核实剩余 72 项。
+
 ### v27.0 底部导航真玻璃（按用户 v27 包）
 - 按用户提供的 Pikerty-glass-v27.zip 替换 30 个文件：底栏玻璃移到 ::before（液滴仍能透视页面），Chromium 边缘折射透镜（canvas 位移图 + SVG feDisplacementMap），Safari/Firefox 降级模糊玻璃；按下放大 1.22、液滴纵向挤压；移除 View Transition（会切断 backdrop-filter），跨页改 sessionStorage 滑动；页面加 translate=no/notranslate。
 - 桌面 ≥768px 隐藏底栏（顶部导航承担），手机顶栏只留「更多」；删底栏死代码（VT 命名/动画残留），资源哈希更新。
