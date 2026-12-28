@@ -1030,97 +1030,12 @@ window.addEventListener('error',function(e){
 })();
 })();
 
-/* v25 liquid glass tab bar: sliding capsule, drag-to-slide, sheen follows
-   pointer; the bar itself never hides on scroll or click. */
+/* v26: bottom tab bar moved to tabbar.js; top sheen kept here. */
 (function(){
-'use strict';
-var bar=document.querySelector('.tabbar');if(!bar)return;
-var inner=bar.querySelector('.tabbar-in');
-var tabs=Array.prototype.slice.call(bar.querySelectorAll('.tab'));
-if(!inner||!tabs.length)return;
-var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-var pill=document.createElement('span');pill.className='tab-glass';
-pill.setAttribute('aria-hidden','true');inner.insertBefore(pill,inner.firstChild);
-var current=tabs.filter(function(t){return t.classList.contains('on')})[0]||tabs[1]||tabs[0];
-function place(tab,stretch){
- if(!tab)return;
- var x=tab.offsetLeft,w=tab.offsetWidth;
- pill.style.width=w+'px';
- pill.style.transform='translateX('+x+'px) scaleX('+(stretch||1)+')';
- pill.classList.add('live');
-}
-function settle(){pill.classList.remove('drag');place(current,1)}
-requestAnimationFrame(settle);
-window.addEventListener('resize',settle,{passive:true});
-window.addEventListener('orientationchange',function(){setTimeout(settle,80)},{passive:true});
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(settle);
-/* sheen follows pointer/finger across the glass */
-bar.addEventListener('pointermove',function(e){
- var r=bar.getBoundingClientRect();
- bar.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
-},{passive:true});
-document.querySelectorAll('.top nav a,.morebtn,.top-back').forEach(function(a){
- a.addEventListener('pointermove',function(e){
-  var r=a.getBoundingClientRect();
-  a.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
- },{passive:true});
-});
-/* hover (fine pointers): capsule glides to hovered tab, returns on leave */
-if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!reduced){
- tabs.forEach(function(t){t.addEventListener('pointerenter',function(){place(t,1.04)})});
- bar.addEventListener('pointerleave',settle);
-}
-/* press + drag across tabs: capsule stretches with velocity like liquid,
-   release on a different tab navigates there; a plain tap keeps the
-   normal link behaviour. */
-bar.addEventListener('dragstart',function(e){e.preventDefault()});
-var drag=null;
-inner.addEventListener('pointerdown',function(e){
- var t=e.target.closest&&e.target.closest('.tab');if(!t)return;
- drag={x0:e.clientX,lastX:e.clientX,lastT:performance.now(),tab:t,moved:false};
- pill.classList.add('drag');place(t,1.06);
-},{passive:true});
-inner.addEventListener('pointermove',function(e){
- if(!drag)return;
- var dx=e.clientX-drag.x0;
- if(Math.abs(dx)>8)drag.moved=true;
- if(!drag.moved)return;
- var now=performance.now(),dt=Math.max(1,now-drag.lastT);
- var vel=(e.clientX-drag.lastX)/dt;drag.lastX=e.clientX;drag.lastT=now;
- var r=inner.getBoundingClientRect();
- var rel=Math.min(Math.max(e.clientX-r.left,0),r.width);
- var w=current.offsetWidth;
- var stretch=reduced?1:1+Math.min(.38,Math.abs(vel)*.16);
- pill.style.width=w+'px';
- pill.style.transform='translateX('+(rel-w/2)+'px) scaleX('+stretch+')';
- var hit=tabs.filter(function(t){return rel>=t.offsetLeft&&rel<t.offsetLeft+t.offsetWidth})[0];
- if(hit)drag.tab=hit;
-},{passive:true});
-function endDrag(e){
- if(!drag)return;
- var d=drag;drag=null;
- if(d.moved)inner.dataset.dragged='1';
- if(d.moved&&d.tab&&d.tab!==current&&!d.tab.classList.contains('js-back')){
-  place(d.tab,1.05);
-  setTimeout(function(){location.href=d.tab.href},reduced?0:170);
- }else if(d.moved&&d.tab&&d.tab.classList.contains('js-back')){
-  settle();d.tab.click();
- }else settle();
-}
-inner.addEventListener('pointerup',endDrag,{passive:true});
-inner.addEventListener('pointercancel',function(){drag=null;settle()},{passive:true});
-/* suppress the click that follows a real drag so it cannot double-navigate */
-inner.addEventListener('click',function(e){
- if(inner.dataset.dragged){e.preventDefault();e.stopPropagation();delete inner.dataset.dragged}
-},true);
-/* scroll: sheen drifts with scroll, bar stays put — never translates away */
-var ticking=false;
-window.addEventListener('scroll',function(){
- if(ticking||reduced)return;ticking=true;
- requestAnimationFrame(function(){
-  ticking=false;
-  var p=(window.scrollY%600)/600;
-  bar.style.setProperty('--mx',(18+p*64)+'%');
+ document.querySelectorAll('.top nav a,.morebtn,.top-back').forEach(function(a){
+  a.addEventListener('pointermove',function(e){
+   var r=a.getBoundingClientRect();
+   a.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+  },{passive:true});
  });
-},{passive:true});
 })();
