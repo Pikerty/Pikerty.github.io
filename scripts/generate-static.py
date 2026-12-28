@@ -3,6 +3,7 @@
 无 JS、爬虫、微信内置浏览器也能看到资源列表；JS 加载后同内容接管筛选搜索。
 数据变更后重跑本脚本即可，不要手改生成区。"""
 import json, re, html, os, datetime
+from urllib.parse import quote as urlquote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = json.load(open(os.path.join(ROOT, 'data/resources.json'), encoding='utf-8'))
 CATS = [
@@ -23,7 +24,18 @@ CATS = [
  ('news','全球新闻与媒体','国内外新闻媒体官方入口。'),
 ]
 CAT_TITLE = {c[0]: c[1] for c in CATS}
-TODAY = datetime.date.today().isoformat()
+# Expiry is an Asia/Shanghai calendar date, matching hub.js shDate();
+# date.today() would follow the build machine's timezone instead.
+try:
+    from zoneinfo import ZoneInfo
+    TODAY = datetime.datetime.now(ZoneInfo('Asia/Shanghai')).date().isoformat()
+except Exception:
+    TODAY = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=8)).date().isoformat()
+def is_expired(r): return bool(r.get('expires_at') and r['expires_at'] < TODAY)
+def safe_url(u):
+    # esc() stops attribute breakout, not javascript:/data: schemes.
+    u = str(u or '').strip()
+    return u if re.match(r'(https?://|mailto:|#|downloads/[\w./-]+$|[\w-]+\.html([?#].*)?$)', u, re.I) else '#'
 def esc(s): return html.escape(str(s or ''), quote=True)
 def domain(r):
     m = re.match(r'https?://([^/]+)', r.get('official_url') or '')
@@ -35,24 +47,26 @@ def cover_v(r):
 def card(r):
     exp = ''
     if r.get('expires_at'):
-        exp = f' <span class="ptag">截止 {esc(r["expires_at"])}</span>'
+        exp = (f' <span class="xbadge x-expired">已过期 {esc(r["expires_at"])}</span>' if is_expired(r)
+               else f' <span class="ptag">截止 {esc(r["expires_at"])}</span>')
     offer = ''
     if r.get('limited_offer'):
         offer = f'<p class="offer-line"><strong>能得到什么：</strong>{esc(r["description"])}<br><strong>谁能领：</strong>{esc(r.get("eligibility",""))}<br><strong>何时截止：</strong>{esc(r.get("expires_at") or "以官网为准")}</p>'
     main = ''
     if r.get('official_url'):
-        main = f'<a href="{esc(r["official_url"])}" target="_blank" rel="noopener noreferrer">访问官网 <span class="arrow">↗</span></a>'
-    return (f'<article class="card"><a class="cover cover-v{cover_v(r)}" href="resource.html?id={esc(r["id"])}">'
+        main = f'<a href="{esc(safe_url(r["official_url"]))}" target="_blank" rel="noopener noreferrer">访问官网 <span class="arrow">↗</span></a>'
+    rid = urlquote(str(r['id']), safe='')
+    return (f'<article class="card{" card-expired" if is_expired(r) else ""}"><a class="cover cover-v{cover_v(r)}" href="resource.html?id={rid}">'
       f'<span class="cover-mono" aria-hidden="true">{esc(r.get("icon",""))}</span><span class="cover-meta"><span class="cover-name">{esc(r["name"])}</span>'
       f'<span class="cover-dom">{esc(domain(r))}</span></span><span class="cover-cat">{esc(CAT_TITLE.get(r["category"],r["category"]))}</span></a>'
       f'<div class="row"><div class="icon" aria-hidden="true">{esc(r.get("icon",""))}</div></div>'
-      f'<h3><a href="resource.html?id={esc(r["id"])}">{esc(r["name"])}</a></h3><p>{esc(r["description"])}</p>{offer}<div class="spacer"></div>'
+      f'<h3><a href="resource.html?id={rid}">{esc(r["name"])}</a></h3><p>{esc(r["description"])}</p>{offer}<div class="spacer"></div>'
       f'<div class="tags">{" ".join("#"+esc(t) for t in r.get("tags",[])[:3])}</div>'
       f'<div class="meta">{esc(CAT_TITLE.get(r["category"],r["category"]))} <span class="ptag">{esc(r.get("pricing",""))}</span> '
       f'<span class="vdate">{esc(r.get("platform",""))} · {esc(r.get("updated_at",""))}</span>{exp}'
       f'{" <span class=ptag>"+esc(r["region"])+"</span>" if r.get("region") else ""}'
       f'{" <span class=ptag>需学生身份</span>" if r.get("student_required") else ""}</div>'
-      f'<div class="actions">{main}<a href="resource.html?id={esc(r["id"])}">详情</a></div></article>')
+      f'<div class="actions">{main}<a href="resource.html?id={rid}">详情</a></div></article>')
 def read(p): return open(os.path.join(ROOT,p), encoding='utf-8').read()
 def write(p,s): open(os.path.join(ROOT,p),'w',encoding='utf-8').write(s)
 def set_meta(s, desc):
@@ -63,7 +77,7 @@ def set_meta(s, desc):
 for cid, title, desc in CATS:
     page = 'tools.html' if cid=='tools' else cid+'.html'
     items = [r for r in RES if r['category']==cid]
-    items.sort(key=lambda r: (bool(r.get('expires_at') and r['expires_at']<TODAY), not r.get('featured')))
+    items.sort(key=lambda r: (is_expired(r), not r.get('featured')))
     s = read(page)
     full_desc = f'{desc} 共 {len(items)} 项，含费用、地区、领取条件与官方链接，核对日期见详情。'
     s = set_meta(s, full_desc)
@@ -83,7 +97,7 @@ for cid, title, desc in CATS:
     print(page, len(items))
 # 限时优惠页（由 benefits.html 模板生成）
 offers = [r for r in RES if r.get('limited_offer')]
-offers.sort(key=lambda r: r.get('expires_at') or '9999')
+offers.sort(key=lambda r: (is_expired(r), r.get('expires_at') or '9999'))  # expired sink last
 s = read('benefits.html')
 s = s.replace('福利中心 — PIKERTY 公益数字资源库', '限时优惠 — PIKERTY 公益数字资源库')
 s = s.replace('canonical" href="https://Pikerty.github.io/benefits.html"', 'canonical" href="https://Pikerty.github.io/offers.html"')
@@ -105,8 +119,8 @@ s = re.sub(r'(<p class="hero-stats" id="heroStats">)[^<]*(</p>)',
            r'\g<1>'+f'{len(RES)} 项资源 · {len(CATS)} 个分类 · {free_n} 项含免费额度 · 官方入口逐项核对'+r'\g<2>', s, count=1)
 catgrid = ''.join(f'<a class="cat" href="{"tools.html" if c[0]=="tools" else c[0]+".html"}"><strong>{esc(c[1])}</strong><span class="muted">{sum(1 for r in RES if r["category"]==c[0])} 项资源 →</span></a>' for c in CATS)
 s = re.sub(r'(<div id="catGrid" class="catgrid">).*?(</div></section>)', lambda m: m.group(1)+catgrid+m.group(2), s, count=1, flags=re.S)
-feat = [r for r in RES if r.get('featured') and not (r.get('expires_at') and r['expires_at']<TODAY)][:6]
-latest = sorted(RES, key=lambda r: r.get('updated_at') or '', reverse=True)[:6]
+feat = [r for r in RES if r.get('featured') and not is_expired(r)][:6]
+latest = sorted(sorted(RES, key=lambda r: r.get('updated_at') or '', reverse=True), key=is_expired)[:6]  # stable: expired sink, as in hub.js
 for mode, items in [('featured',feat),('latest',latest),('offers',offers[:6])]:
     s = re.sub(r'(<div class="grid" data-render="'+mode+r'">).*?(</div></section>)',
                lambda m, it=items: m.group(1)+''.join(card(r) for r in it)+m.group(2), s, count=1, flags=re.S)
