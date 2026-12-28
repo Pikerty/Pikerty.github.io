@@ -30,27 +30,15 @@ var droplet=document.createElement('span');droplet.className='lg-droplet';
 droplet.setAttribute('aria-hidden','true');capsule.appendChild(droplet);
 tabs.forEach(function(t){capsule.appendChild(t)});
 inner.textContent='';inner.appendChild(back);inner.appendChild(capsule);
-/* SVG refraction enhancement (Chromium backdrop-filter:url); others keep blur */
-try{
- if(window.CSS&&CSS.supports('backdrop-filter','url(#lg-refract)')){
-  var svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
-  svg.setAttribute('aria-hidden','true');
-  svg.style.cssText='position:absolute;width:0;height:0;overflow:hidden';
-  svg.innerHTML='<filter id="lg-refract"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="10"/></filter>';
-  document.body.appendChild(svg);
-  capsule.style.backdropFilter='url(#lg-refract) blur(16px) saturate(180%)';
-  back.style.backdropFilter='url(#lg-refract) blur(16px) saturate(180%)';
- }
-}catch(e){}
 var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-var vt=('startViewTransition' in document);
+var vt=false;
 /* spring state */
 var x=0,w=0,vx=0,vw=0,tx=0,tw=0,raf=0,pressScale=1,targetScale=1;
 function geom(tab){return{x:tab.offsetLeft,w:tab.offsetWidth}}
 function render(){
  var stretch=reduced?1:1+Math.min(.22,Math.abs(vx)*.0009);
  droplet.style.width=w+'px';
- droplet.style.transform='translateX('+x+'px) scale('+(stretch*pressScale)+','+pressScale+')';
+ droplet.style.transform='translateX('+x+'px) scale('+(stretch*pressScale)+','+(pressScale/Math.sqrt(stretch))+')';
 }
 function tick(){
  var k=reduced?1:.16,d=reduced?0:.72;
@@ -76,6 +64,26 @@ requestAnimationFrame(function(){
 window.addEventListener('resize',function(){place(current)},{passive:true});
 window.addEventListener('orientationchange',function(){setTimeout(function(){place(current)},80)},{passive:true});
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){place(current)});
+/* edge refraction (Chromium only; Safari/Firefox keep the CSS glass) */
+function lens(el,id){
+ var W=el.offsetWidth,H=el.offsetHeight;if(!W||!H)return;
+ var c=document.createElement('canvas');c.width=W;c.height=H;
+ var g=c.getContext('2d'),im=g.createImageData(W,H),R=H/2,B=Math.min(22,R);
+ for(var y=0;y<H;y++)for(var x=0;x<W;x++){
+  var px=x+.5,dx=px-Math.min(Math.max(px,R),W-R),dy=y+.5-R,l=Math.sqrt(dx*dx+dy*dy)||1;
+  var k=Math.max(0,Math.min(1,1-(R-l)/B)),m=k*k,i=(y*W+x)*4;
+  im.data[i]=128-dx/l*m*127;im.data[i+1]=128-dy/l*m*127;im.data[i+2]=128;im.data[i+3]=255}
+ g.putImageData(im,0,0);
+ var f=document.getElementById(id);
+ if(!f){var s=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  s.setAttribute('aria-hidden','true');s.style.cssText='position:absolute;width:0;height:0';
+  s.innerHTML='<filter id="'+id+'" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feImage result="m" x="0" y="0" preserveAspectRatio="none"/><feDisplacementMap in="SourceGraphic" in2="m" scale="36" xChannelSelector="R" yChannelSelector="G"/></filter>';
+  document.body.appendChild(s);f=s.firstChild}
+ var fi=f.querySelector('feImage');fi.setAttribute('href',c.toDataURL());
+ fi.setAttribute('width',W);fi.setAttribute('height',H);
+ el.style.setProperty('--lg-f','url(#'+id+') blur(2px) saturate(180%)')}
+function lenses(){if(!navigator.userAgentData||!capsule.offsetWidth)return;lens(capsule,'lg-a');lens(back,'lg-b')}
+requestAnimationFrame(lenses);window.addEventListener('resize',lenses,{passive:true});
 function remember(tab){try{sessionStorage.setItem('lg-tab',tab.dataset.tab)}catch(e){}}
 /* sheen follows pointer */
 capsule.addEventListener('pointermove',function(e){
@@ -89,7 +97,7 @@ var drag=null,suppress=false;
 capsule.addEventListener('pointerdown',function(e){
  var t=e.target.closest&&e.target.closest('.tab');if(!t)return;
  drag={x0:e.clientX,tab:t,moved:false};
- targetScale=1.08;droplet.classList.add('press');
+ targetScale=1.22;droplet.classList.add('press');
  glide(t);if(!raf&&!reduced)raf=requestAnimationFrame(tick);
  try{capsule.setPointerCapture(e.pointerId)}catch(err){}
 },{passive:true});

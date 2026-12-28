@@ -24,7 +24,7 @@ html[data-theme="light"]{--lg-tint:rgba(255,255,255,.46);
   inset 0 -1px 1px color-mix(in srgb,var(--lg-edge) 60%,transparent),
   inset 1px 0 0 color-mix(in srgb,var(--lg-edge) 45%,transparent),
   inset -1px 0 0 color-mix(in srgb,var(--lg-edge) 45%,transparent)}
-.lg-back{view-transition-name:lg-back;flex:0 0 64px;width:64px;height:64px;border-radius:50%;
+.lg-back{flex:0 0 64px;width:64px;height:64px;border-radius:50%;
  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
  color:var(--text);font-size:10px;line-height:1.15;font-weight:550;text-decoration:none;
  -webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;
@@ -32,7 +32,7 @@ html[data-theme="light"]{--lg-tint:rgba(255,255,255,.46);
 .lg-back svg{width:22px;height:22px}
 .lg-back:active{transform:scale(1.07)}
 .lg-back.dim{opacity:.55}
-.lg-capsule{view-transition-name:lg-capsule;flex:1;min-width:0;border-radius:999px;
+.lg-capsule{flex:1;min-width:0;border-radius:999px;
  display:flex;gap:2px;padding:5px;overflow:hidden;touch-action:pan-y}
 .lg-capsule::before{content:"";position:absolute;inset:1px;border-radius:inherit;pointer-events:none;z-index:0;
  background:radial-gradient(240px 60px at var(--mx,50%) -12%,var(--lg-spec),transparent 68%),
@@ -40,7 +40,7 @@ html[data-theme="light"]{--lg-tint:rgba(255,255,255,.46);
 .lg-capsule::after{content:"";position:absolute;left:8%;right:8%;bottom:2px;height:10px;border-radius:999px;
  pointer-events:none;filter:blur(5px);z-index:0;
  background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--lg-spec) 55%,transparent),transparent)}
-.lg-droplet{view-transition-name:lg-droplet;position:absolute;z-index:1;top:5px;left:0;height:54px;
+.lg-droplet{position:absolute;z-index:1;top:5px;left:0;height:54px;
  border-radius:999px;pointer-events:none;opacity:0;transform-origin:center;will-change:transform,opacity;
  background:linear-gradient(180deg,var(--lg-drop),color-mix(in srgb,var(--lg-drop) 48%,transparent));
  border:1px solid color-mix(in srgb,var(--lg-edge) 85%,transparent);
@@ -57,11 +57,6 @@ html[data-theme="light"]{--lg-tint:rgba(255,255,255,.46);
 .lg-capsule .tab.on{color:var(--text);background:transparent;box-shadow:none}
 .lg-capsule .tab:active{transform:scale(1.06)}
 .lg-capsule .tab:focus-visible,.lg-back:focus-visible{outline:2px solid var(--focus-ring,#c7c7cc);outline-offset:2px}
-::view-transition-old(lg-back),::view-transition-new(lg-back),
-::view-transition-old(lg-capsule),::view-transition-new(lg-capsule){animation:none;mix-blend-mode:normal}
-::view-transition-group(lg-back),::view-transition-group(lg-capsule){animation:none;z-index:90}
-::view-transition-group(lg-droplet){animation-duration:.55s;animation-timing-function:cubic-bezier(.3,1.35,.32,1);z-index:91}
-::view-transition-old(lg-droplet),::view-transition-new(lg-droplet){animation:none;mix-blend-mode:normal;height:100%}
 body{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
 .fab-bar{bottom:calc(104px + env(safe-area-inset-bottom))}
 .toast{bottom:calc(110px + env(safe-area-inset-bottom))}
@@ -80,3 +75,22 @@ body{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
  .lg-back:active,.lg-capsule .tab:active{transform:none}
  ::view-transition-group(lg-droplet){animation:none}}
 @media print{.tabbar{display:none!important}body{padding-bottom:0}}
+
+/* v27: real glass. Filters live on ::before so the droplet can still see the page;
+   view-transition-name is removed because it cuts off backdrop-filter. */
+.lg-back,.lg-capsule{isolation:isolate;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;overflow:visible;
+ border:0;box-shadow:var(--lg-shadow)}
+.lg-back::before,.lg-capsule::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;opacity:1;pointer-events:none;
+ background:radial-gradient(160px 50px at var(--mx,30%) 0,rgba(255,255,255,.14),transparent 70%),rgba(70,70,80,.22);
+ -webkit-backdrop-filter:blur(7px) saturate(190%) brightness(1.12);
+ backdrop-filter:var(--lg-f,blur(7px) saturate(190%) brightness(1.12));
+ box-shadow:inset 1px 1.5px 1px -.5px rgba(255,255,255,.65),inset -1px -1.5px 1px -.5px rgba(255,255,255,.4),inset 0 0 14px rgba(255,255,255,.1)}
+html[data-theme="light"] .lg-back::before,html[data-theme="light"] .lg-capsule::before{background:rgba(255,255,255,.34)}
+.lg-capsule::after,.lg-capsule .tab::before,.lg-capsule .tab::after{display:none}
+.lg-droplet{background:rgba(255,255,255,.13);border:0;backdrop-filter:brightness(1.18) saturate(160%);-webkit-backdrop-filter:brightness(1.18) saturate(160%);
+ box-shadow:inset 1px 1px 1px rgba(255,255,255,.55),inset -1px -1px 1px rgba(255,255,255,.3)}
+.lg-droplet.press{background:rgba(255,255,255,.05);box-shadow:inset 0 0 10px rgba(255,255,255,.35),inset 1px 1px 1px rgba(255,255,255,.8),0 8px 24px rgba(0,0,0,.3)}
+html[data-theme="light"] .lg-droplet{background:rgba(255,255,255,.6)}
+@media(prefers-reduced-transparency:reduce){.lg-back::before,.lg-capsule::before{background:var(--surface);backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media(min-width:768px){.tabbar{display:none}body{padding-bottom:0}.fab-bar{bottom:24px}.toast{bottom:30px}}
+@media(max-width:767px){.top nav>a{display:none}}

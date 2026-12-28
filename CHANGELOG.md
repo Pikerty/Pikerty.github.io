@@ -4,6 +4,12 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-28
 
+### v27.0 底部导航真玻璃（按用户 v27 包）
+- 按用户提供的 Pikerty-glass-v27.zip 替换 30 个文件：底栏玻璃移到 ::before（液滴仍能透视页面），Chromium 边缘折射透镜（canvas 位移图 + SVG feDisplacementMap），Safari/Firefox 降级模糊玻璃；按下放大 1.22、液滴纵向挤压；移除 View Transition（会切断 backdrop-filter），跨页改 sessionStorage 滑动；页面加 translate=no/notranslate。
+- 桌面 ≥768px 隐藏底栏（顶部导航承担），手机顶栏只留「更多」；删底栏死代码（VT 命名/动画残留），资源哈希更新。
+- 验证：本地 Chromium 390/1440 截图，215 资源内容无丢失。真机/Safari 未测，待用户确认后发布。
+- 未解决：PNG 分享封面仍待手动上传；待核实剩余 72 项。
+
 ### v26.0 底部导航 Liquid Glass（圆形返回 + 右侧胶囊）
 - 底部导航按规格重做且只改底栏：左侧「返回」独立圆形玻璃按钮（无站内历史回首页），右侧悬浮胶囊含首页/资源/工具/福利/我的；距底 12px+安全区，320px 窄屏适配，页面底部留白防遮挡。公共样式/脚本抽为独立文件 tabbar.css / tabbar.js，24 个使用底栏的页面统一生效；顶部导航与页面内容不动。
 - 玻璃质感：backdrop-filter blur(16px) saturate(180%)（含 -webkit- 前缀）、1px 高光描边、内侧反光、柔和阴影，深浅主题适配；SVG 折射仅 Chromium 增强，Safari/Firefox 自动降级模糊玻璃。

@@ -1050,9 +1050,7 @@ footer{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--foo
    loading/empty/error/offline states, rendering performance.
    Transform/opacity only; both themes; reduced-motion safe. */
 /* page transition: native where supported (JS fade path skips itself there) */
-@view-transition{navigation:auto}
-::view-transition-old(root){animation:v21-page-out .16s ease-in both}
-::view-transition-new(root){animation:v21-page-in .3s cubic-bezier(.22,1,.36,1) both}
+
 @keyframes v21-page-out{to{opacity:0}}
 @keyframes v21-page-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 /* navigation loading bar (JS fade path) */
@@ -1124,8 +1122,7 @@ img.img-error{opacity:.35;filter:grayscale(1)}
  .top{backdrop-filter:saturate(150%) blur(12px);-webkit-backdrop-filter:saturate(150%) blur(12px)}
 }
 @media(prefers-reduced-motion:reduce){
- ::view-transition-old(root),::view-transition-new(root){animation:none}
- .nav-progress.on{animation:none;transform:scaleX(.86)}
+ ::view-transition-old(root), .nav-progress.on{animation:none;transform:scaleX(.86)}
  .modal-box,.palette-box,.langmenu.open,.moremenu:not([hidden]),.state-banner{animation:none}
  .top nav a::after,.actions a,.pal-item{transition:none}
  .pal-item.sel{transform:none}
@@ -1223,11 +1220,10 @@ body.leaving .top{opacity:1}
 .top nav a:active,.morebtn:active,.top-back:active{transform:scale(.93,.9)}
 .top nav a[aria-current="page"]{background:linear-gradient(180deg,var(--glass-pill),color-mix(in srgb,var(--glass-pill) 55%,transparent));
  box-shadow:inset 0 1px 0 var(--glass-spec),inset 0 -1px 0 color-mix(in srgb,var(--glass-edge) 55%,transparent),0 4px 14px rgba(0,0,0,.16)}
-::view-transition-old(pikerty-top),::view-transition-new(pikerty-top),
-::view-transition-old(pikerty-tabbar),::view-transition-new(pikerty-tabbar){animation:none;mix-blend-mode:normal}
-::view-transition-group(pikerty-top),::view-transition-group(pikerty-tabbar){animation:none;z-index:90}
+::view-transition-old(pikerty-top),::view-transition-new(pikerty-top){animation:none;mix-blend-mode:normal}
+::view-transition-group(pikerty-top){animation:none;z-index:90}
 /* bottom: floating liquid-glass pill on every size, always visible */
-.tabbar{view-transition-name:pikerty-tabbar;position:fixed;z-index:85;
+.tabbar{position:fixed;z-index:85;
  left:50%;right:auto;transform:translateX(-50%);
  bottom:calc(12px + env(safe-area-inset-bottom));
  width:min(620px,calc(100vw - 24px));padding:0;border-radius:999px;
