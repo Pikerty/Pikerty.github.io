@@ -4,6 +4,12 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-29
 
+### 视觉二阶段：12 栏对称网格 + Editorial Poster Gallery（预览 /preview/，正式站未动）
+- 设计系统新增 12 栏响应式网格（.ds-grid12，minmax(0,1fr) 防窄屏溢出）与海报卡材质（边缘高光/悬停上浮/按下回弹，减少动态效果自动简化）；液态玻璃仍只用于导航/搜索/登录面板/浮动入口等关键交互，主体保留清晰排版。
+- 新增海报画廊 #/posters 与首页精选海报区：9 张极简编辑海报（Swiss/Minimalist Editorial/Typography/Architecture/Geometric/Monochrome/Museum/Tech Editorial/Minimal Photography），3:4/2:3/4:5 混合比例、错落轴线布局，点击玻璃灯箱预览、ESC/点击外部关闭。
+- 版权：全部为 PIKERTY 原创 SVG 排版作品（本站代码生成），未使用 Behance/Dribbble/设计师或图库作品；来源与授权记录 docs/POSTER-LICENSES.md（本地源码仓）。
+- 验证：tsc + vite build 通过；自动化全过（7 宽度×5 路由 + 12 语/RTL + Cookie/登录/账户面板/法律页，含 320 首页无溢出修复）；Chromium 390/1440 海报画廊与灯箱截图 shots/poster-*.png，无溢出零页面错误。真机 Safari/Android、线上 Lighthouse 未测。
+
 ### 前端库应用：cmdk 命令面板 + react-dropzone 拖拽（预览 /preview/，正式站未动）
 - X 帖 @jackluos3lpo 2137803210048110672 的 8 个前端仓库筛选：装 cmdk 1.1.1（全站搜索升级为命令面板，键盘上下/回车/循环选择，自有模糊匹配与筛选保留）+ react-dropzone 20.2.3（图片工具支持拖拽/点击选图，本地处理不上传），均 MIT、--ignore-scripts 安装；Radix 原语经 cmdk 依赖引入。
 - 未装：Motion 已有、Magic UI 已收录不混搭、ECharts 体积大无图表刚需、Anime.js 与 Motion 重复、react-toggle-dark-mode 已有自有深浅切换。ui-libraries-reference 补录二。
