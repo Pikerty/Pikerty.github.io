@@ -4,6 +4,12 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-29
 
+### 登录六选项齐全 + 后端同步接通（预览 /preview/，正式站未动）
+- 登录页 #/login 与「我的」登录卡选项齐全：游客浏览（本机可用）、匿名登录、Google、Apple、GitHub、邮箱免密（另 QQ/微信）；未开通渠道禁用并标「待开通」，不假装能登。Apple 走 Supabase Apple Provider（需 $99/年开发者账号配置，未办保持待开通）。
+- 后端同步真正接通：收藏/最近变更防抖 800ms 推 Supabase user_lists（RLS 仅本人），登录（含匿名）后拉云端与本机合并再回推；修复 schema kind 约束与前端键名不一致（原会同步失败）。未配置/未登录静默本机，收藏不丢。
+- 启用清单更新 docs/OAUTH-SETUP.md：Supabase 开 Email/Anonymous/Google/GitHub + 跑 schema.sql 后，匿名/邮箱/Google/GitHub 自动启用；Apple/QQ/微信门槛如实标注。密钥只进服务端 Secrets，不进前端/仓库。
+- 验证：tsc + vite build 通过；自动化全过（7 宽度×5 路由 + 12 语 + RTL + Cookie/登录六选项断言/用户中心/法律页，零控制台错误）。真登录待用户注册 Supabase/OAuth 后实测；真机 Safari/Android 未测。
+
 ### 全球平台阶段四+七框架：12 语 RTL + 托管下载权限（预览 /preview/，正式站未动）
 - 多语言补齐 12 种：新增繁體中文、Русский、العربية、Italiano，连同简中/英/法/西/德/葡/日/韩；界面/导航/分类/大类/工具组/AI 子类/费用地区语言标签全译，语言菜单与「我的」/用户中心均可切换，浏览器语言自动匹配（zh-TW/HK→繁體），html lang/title 同步。
 - 阿拉伯语 RTL：html dir=rtl，物理边距镜像、文本起始对齐，390px 实测无溢出、底栏与四入口镜像正常。资源名/简介与工具界面只有中英数据，非中文回退英文并标注；法律页中英完整、其余回退英文标注，不伪造译文。
