@@ -4,6 +4,12 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-29
 
+### 全球平台阶段四+七框架：12 语 RTL + 托管下载权限（预览 /preview/，正式站未动）
+- 多语言补齐 12 种：新增繁體中文、Русский、العربية、Italiano，连同简中/英/法/西/德/葡/日/韩；界面/导航/分类/大类/工具组/AI 子类/费用地区语言标签全译，语言菜单与「我的」/用户中心均可切换，浏览器语言自动匹配（zh-TW/HK→繁體），html lang/title 同步。
+- 阿拉伯语 RTL：html dir=rtl，物理边距镜像、文本起始对齐，390px 实测无溢出、底栏与四入口镜像正常。资源名/简介与工具界面只有中英数据，非中文回退英文并标注；法律页中英完整、其余回退英文标注，不伪造译文。
+- 后端下载权限框架（本地完成、未部署）：Supabase schema 新增 profiles/hosted_files/download_entitlements/download_logs/consent_records + RLS + 私有桶 pikerty-downloads（无公开读）；Cloudflare Worker 新增 GET /downloads 目录、POST /download/:id（验 Supabase JWT→查权限 members/entitled→限流 20 次/小时→5 分钟签名 URL→写下载日志，未配置返回 501、未登录 401、无权限 403）；前端「我的」新增 PIKERTY 托管下载卡，未配置/未登录如实提示。真启用待注册 Supabase+Cloudflare 并注入 secret（Secure Vault）。
+- 验证：tsc + vite build 通过，Worker node --check 通过；自动化全过（7 宽度×5 路由 + 12 语断言 + RTL dir/lang/无溢出 + 托管下载未配置诚实提示 + Cookie/登录/用户中心/法律页）。截图 shots/i18n-ar-390.png、i18n-ru-390.png。真机 Safari/Android、线上 Lighthouse 未测；12 语字典使入口 chunk 增至约 224KB，后续可按语言懒加载拆分。
+
 ### 全球平台阶段二三：Design System + 玻璃新页（预览 /preview/，正式站未动）
 - Design System 组件层扩展：玻璃面板/输入框/开关/弹窗入场/头像令牌，深浅色与减少动态/透明度适配。
 - 新增独立登录页 #/login（游客浏览、协议/隐私链接；云端登录未开通如实标注，未开通渠道不显示，开通后自动出现 Google/GitHub/QQ/微信/邮箱官方入口）、用户中心 #/account（头像/昵称本机保存、收藏/最近/工具统计、语言、Cookie 设置、下载历史与删除账户说明）、隐私政策 #/privacy、用户协议 #/terms、Cookie 政策 #/cookies（中英完整，其余语言回退英文标注，阶段四补 12 语）。
