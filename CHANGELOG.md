@@ -4,6 +4,12 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-29
 
+### 前端库应用：cmdk 命令面板 + react-dropzone 拖拽（预览 /preview/，正式站未动）
+- X 帖 @jackluos3lpo 2137803210048110672 的 8 个前端仓库筛选：装 cmdk 1.1.1（全站搜索升级为命令面板，键盘上下/回车/循环选择，自有模糊匹配与筛选保留）+ react-dropzone 20.2.3（图片工具支持拖拽/点击选图，本地处理不上传），均 MIT、--ignore-scripts 安装；Radix 原语经 cmdk 依赖引入。
+- 未装：Motion 已有、Magic UI 已收录不混搭、ECharts 体积大无图表刚需、Anime.js 与 Motion 重复、react-toggle-dark-mode 已有自有深浅切换。ui-libraries-reference 补录二。
+- 本构建同时包含 Meta 登录选项（Supabase Facebook Login provider，未配置标待开通）。
+- 验证：tsc + vite build 通过；自动化全过（7 宽度×5 路由 + 12 语/RTL + Cookie/登录/账户面板/法律页，零控制台错误）；技能一致性全绿 240（A98/B111/C31）。真机 Safari/Android 未测。
+
 ### 悬浮账户入口：右下角 Liquid Glass 登录面板（预览 /preview/，正式站未动）
 - 全站右下角固定悬浮账户入口（src/components/AccountFab.tsx，懒加载独立 chunk）：未登录显示「登录 / 注册」，点击展开深色 Liquid Glass 玻璃面板（透明磨砂、边缘高光、入场动画）；手机端位于底部导航上方不遮挡，桌面端右下角。
 - 面板提供 Google、Apple、Email 三种真实登录（Supabase OAuth / 邮箱 Magic Link，支持全球主流及企业/学校邮箱）+ Continue as Guest 游客入口；未配置渠道标「待开通」并给出明确错误，绝不模拟登录。登录中显示加载状态，失败显示明确错误；支持关闭按钮、点击外部、ESC 关闭。
