@@ -2,6 +2,13 @@
 
 PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时间倒序。每次改动与日志同批提交。
 
+## 2026-12-30
+
+### 顶部浏览器式导航栏：地址式搜索 + 标签页 + 语言/深浅/登录（预览 /preview/，正式站未动）
+- 全端顶部统一为 Chrome/Edge 式浏览器工具栏（液态玻璃、高光跟随指针、滚动加深阴影）：后退/前进/刷新（手机保留后退）、地址式搜索框（pikerty.github.io + 全站搜索提示，点击开 cmdk 命令面板，⌘K 保留）、语言菜单（12 语、当前项打勾、外部/ESC 关闭）、深浅切换（图标弹簧旋转）、登录/注册入口（打开同一玻璃账户面板，Google/Apple/Meta/Email/Guest，未开通如实标注）。
+- 导航改为浏览器标签页行（首页/资源/工具/福利/我的），选中胶囊用 Motion layoutId 弹簧滑动、按下回弹；手机保留底部液态玻璃栏，电脑隐藏底部栏。账户面板改为从顶栏下方展开，入口不再悬浮右下角；内容顶部留白同步加大不被遮挡。
+- 验证：tsc + vite build 通过；Chromium 320/390/1440 截图 shots/topbar-home-*.png、topbar-login-390.png、topbar-lang-390.png，无横向溢出零页面错误，登录面板打开/外部关闭、搜索打开、语言菜单实测通过。真机 Safari/Android 未测。
+
 ## 2026-12-29
 
 ### 视觉二阶段：12 栏对称网格 + Editorial Poster Gallery（预览 /preview/，正式站未动）
