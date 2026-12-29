@@ -4,6 +4,13 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-29
 
+### 悬浮账户入口：右下角 Liquid Glass 登录面板（预览 /preview/，正式站未动）
+- 全站右下角固定悬浮账户入口（src/components/AccountFab.tsx，懒加载独立 chunk）：未登录显示「登录 / 注册」，点击展开深色 Liquid Glass 玻璃面板（透明磨砂、边缘高光、入场动画）；手机端位于底部导航上方不遮挡，桌面端右下角。
+- 面板提供 Google、Apple、Email 三种真实登录（Supabase OAuth / 邮箱 Magic Link，支持全球主流及企业/学校邮箱）+ Continue as Guest 游客入口；未配置渠道标「待开通」并给出明确错误，绝不模拟登录。登录中显示加载状态，失败显示明确错误；支持关闭按钮、点击外部、ESC 关闭。
+- 登录成功后自动关闭面板，右下角切换为用户头像；点击头像显示 My Account / My Favorites / Download History / Settings / Security / Sign Out。
+- 游客访问本站托管下载时弹出同一登录面板，登录回调后自动返回原页面（pikerty-auth-return 回跳）；公开资源游客浏览不受限制。
+- 验证：tsc + vite build 通过；自动化新增账户面板断言（入口位置避让底栏、Google/Apple/Email/Guest 选项、ESC/外部关闭、未开通诚实报错、游客关闭、托管下载弹窗、中英文案）全过，截图 shots/account-fab-390.png、account-fab-1440.png。真登录待注册 Supabase 并配置 Google/Apple OAuth 后实测（Apple 需 $99/年开发者账号）；真机 Safari/Android 未测。
+
 ### UI 精简：去框线大留白 + 核心大数字 + 折叠分组（预览 /preview/，正式站未动）
 - 删死板分割线与框线：页脚/详情/法律页分割线移除，玻璃卡片与软面板边框透明、阴影收轻；页面上下留白、卡片内边距与网格间距全面拉大，卡片等宽等高对齐（auto-rows-fr）。
 - 砍杂乱小字与大色标签：资源卡去掉分类/地区/核实日期小字行与图标底框，工具卡去掉分类眉题，选中态由实心蓝改为淡蓝底蓝字；首页 218 资源/33 工具与福利/即将截止剩余天数改为核心大数字（NumberFlow 滚动）。
