@@ -4,6 +4,14 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-30
 
+### 账户主页：原「我的」全改一页 + 免费登录即将开放（预览 /preview/，正式站未动）
+- 导航「我的」改为「账户主页」#/account（旧 #/mine、#/creator 兼容落到本页），一页顺序固定：账户登录 → 关于创作者 → 收藏 → 最近 → 社交 → 下载 → 语言；重复入口已删（登录/语言/社交各只一处，统计数与多余跳转移除）。
+- 关于创作者：头像用 Pikerty 的 X 头像（@PikertyLvery，经 FxEmbed 核实后自托管 data URI，不外链），简介只写中性一句「PIKERTY 的创作者。」，不编造；社交链接沿用现有 X/Telegram/Instagram/Facebook。
+- 登录只保留免费渠道：Google / Meta（Facebook Login）/ GitHub / 邮箱免密 / 匿名 / 游客；Apple 付费不办、QQ/微信资格门槛暂不开，按钮已移除。未配置按钮禁用标「即将开放」，不假装能登；账户主页内附逐步开通清单（Supabase 注册→开免费渠道→跑 schema→各 OAuth 回调→回传公开配置→Cloudflare 托管下载），配置后自动启用并云同步收藏。Cookie 同意已开通（首次弹窗、账户主页/页脚可改、登录后同步 consent_records）。
+- 界面：按钮触摸目标 ≥44px + 按压/焦点反馈；海报统一 3:4、去掉错落下移、预留比例防布局跳动。
+- 构建清旧 assets：本地 dist 与预览包只含本构建 19 个 assets；仓库 preview/assets 仍有历史哈希文件未被引用（connector 删除只能逐个文件审批，未批量清理）。
+- 验证：tsc + vite build 通过；自动化 ALL PASS（7 宽度×5 路由顺序/去重断言 + 12 语/RTL + Cookie/登录/账户面板/法律页 + 44px 按钮 + 海报 3:4 无下移 + 旧路由兼容，零控制台错误）；截图 shots/account-home-390.png、account-creator-390.png。真登录待注册 Supabase/OAuth 后实测；真机 Safari/Android 未测。
+
 ### 顶部浏览器式导航栏：地址式搜索 + 标签页 + 语言/深浅/登录（预览 /preview/，正式站未动）
 - 全端顶部统一为 Chrome/Edge 式浏览器工具栏（液态玻璃、高光跟随指针、滚动加深阴影）：后退/前进/刷新（手机保留后退）、地址式搜索框（pikerty.github.io + 全站搜索提示，点击开 cmdk 命令面板，⌘K 保留）、语言菜单（12 语、当前项打勾、外部/ESC 关闭）、深浅切换（图标弹簧旋转）、登录/注册入口（打开同一玻璃账户面板，Google/Apple/Meta/Email/Guest，未开通如实标注）。
 - 导航改为浏览器标签页行（首页/资源/工具/福利/我的），选中胶囊用 Motion layoutId 弹簧滑动、按下回弹；手机保留底部液态玻璃栏，电脑隐藏底部栏。账户面板改为从顶栏下方展开，入口不再悬浮右下角；内容顶部留白同步加大不被遮挡。
