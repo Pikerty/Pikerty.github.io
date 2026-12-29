@@ -4,6 +4,13 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-30
 
+### 单导航：手机只留底部、电脑只留顶部 + 搜索流畅弹出（预览 /preview/，正式站未动）
+- 手机（<768px）删除顶部导航标签行，只保留底部液态玻璃导航；顶部改为四角分散控件：左上角 PIKERTY 字标，右上角搜索圆钮/语言/深浅/登录玻璃胶囊，顶栏本身透明无底无阴影，排版对称不紧凑；手机去掉后退键（滑动返回）。内容顶部留白同步收紧。
+- 电脑（≥768px）只保留顶部浏览器式导航栏（搜索框+标签行+语言/深浅/登录），底部栏不渲染。
+- 搜索键点击后搜索框流畅弹出：背景淡入、面板缩放+上移+去模糊弹簧展开（减少动态效果自动关闭）。
+- 免费登录开通准备：CSP connect-src 放行 https://*.supabase.co（此前配好也会被拦）、img-src 放行 Google/GitHub/Facebook 头像域名；Google/Meta/GitHub/邮箱/匿名/游客框架与逐步清单已在账户主页，未注册 Supabase 前如实标「即将开放」，不假装能登；Apple 付费不办。
+- 验证：tsc + vite build 通过；自动化 ALL PASS（nav-form 断言改为手机无顶部标签+有底栏、电脑有顶部标签+无底栏，7 宽度×5 路由+12 语/RTL+Cookie/登录/账户/法律页，零控制台错误）；Chromium 390/1440 截图 shots/single-nav-*.png、search-pop-390.png，手机顶栏透明/搜索弹出实测，无横向溢出。真登录待注册 Supabase/OAuth；真机 Safari/Android 未测。
+
 ### 账户主页：原「我的」全改一页 + 免费登录即将开放（预览 /preview/，正式站未动）
 - 导航「我的」改为「账户主页」#/account（旧 #/mine、#/creator 兼容落到本页），一页顺序固定：账户登录 → 关于创作者 → 收藏 → 最近 → 社交 → 下载 → 语言；重复入口已删（登录/语言/社交各只一处，统计数与多余跳转移除）。
 - 关于创作者：头像用 Pikerty 的 X 头像（@PikertyLvery，经 FxEmbed 核实后自托管 data URI，不外链），简介只写中性一句「PIKERTY 的创作者。」，不编造；社交链接沿用现有 X/Telegram/Instagram/Facebook。
