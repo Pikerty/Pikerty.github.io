@@ -4,6 +4,11 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-29
 
+### NumberFlow 数字滚动（预览 /preview/，正式站未动）
+- 按 X 帖 @Miduowa 8 个 UI 动效库筛选，用户放行后装 NumberFlow 0.6.2 + Bézier Easing 3.2.0（均 MIT）：首页 218 项资源/33 个工具计数与即将截止、福利页剩余天数逐位滚动，苹果式缓出曲线驱动；懒加载独立 chunk 18KB，不拖首屏；减少动态效果时直接到位，剩余天数带无障碍标签。
+- dnd kit（无排序需求）、Magic UI（与现有 Motion/React Bits 参照重复）未装，避免包体积与混搭。
+- 验证：tsc+build 通过，自动化全过（7 宽度×5 路由），Chromium 390 截图计数正常。真机/Safari 未测。
+
 ### Motion 动效（预览 /preview/，正式站未动）
 - 按 X 帖 15 个动画库筛选，只装 Motion 15.0.3（MIT）：首页四入口弹簧入场+悬停上浮/按下回弹、标题模糊浮现、资源卡片滚动浮现；尊重减少动态效果。修英文入口标题溢出。
 - 验证：tsc+build 通过，自动化全过，Chromium 390 截图无报错。
