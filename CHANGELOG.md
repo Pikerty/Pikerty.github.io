@@ -4,6 +4,12 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-30
 
+### PIKERTY 自有邮箱账户系统（预览 /preview/，正式站未动）
+- 新增邮箱+用户名+密码注册、邮箱密码登录、验证邮件重发（60 秒冷却）、找回/重置密码；密码由 Supabase Auth 安全哈希，前端不存明文，验证/重置令牌由 Supabase 限时一次性处理。
+- 登录页以自有账户为优先，Google/GitHub/Meta/匿名/免密/游客保留；未验证邮箱不能密码登录受保护功能。
+- 邮件真实限制：Supabase 默认 SMTP 仅团队收件人、2 封/小时，非生产用途；全量发送需配置免费自定义 SMTP（Brevo 300 封/天或 Resend 3000 封/月）并验证发件人/域名，未配置前不宣称全量邮件开通。Cloudflare Email Routing 不是发信服务。
+- 验证：tsc + vite build 通过；Supabase Auth settings 实查 email=true、mailer_autoconfirm=false（需邮箱验证）。
+
 ### GitHub 登录开通（预览 /preview/，正式站未动）
 - Supabase GitHub provider 已启用（Auth settings 实查 github=true），前端打开 VITE_AUTH_GITHUB_ENABLED=1 并重新构建部署；GitHub 登录按钮由「即将开放」变为可用，跳转 Supabase 托管 OAuth。
 - Google/Meta 仍未配置，继续标「即将开放」；邮箱免密、匿名、游客照常可用。
