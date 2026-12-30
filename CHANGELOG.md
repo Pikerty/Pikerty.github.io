@@ -4,6 +4,12 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-30
 
+### 全站综合重构（预览 /preview/，正式站未动）
+- 删除桌面/手机主导航中的独立「账户主页」栏目，账户入口统一右上角；手机底栏改四项（首页/资源/工具/福利）。
+- 删除账户页内重复语言设置与开通清单，语言只保留顶部全局入口；账户面板与账户页标题补齐 12 语（含阿拉伯语 RTL）。
+- 桌面不对称编辑排版（标题左对齐、入口卡错位），玻璃集中于导航/面板；移动端输入框 16px 防缩放、安全区与减少动态适配。
+- 验证：tsc + vite build 通过；自动化测试见报告。真机 Safari/Android 未测，视觉待确认。
+
 ### Google 登录开通 + 隐私政策静态页（预览 /preview/，正式站未动）
 - Supabase Google provider 已启用（Auth settings 实查 google=true），前端打开 VITE_AUTH_GOOGLE_ENABLED=1 并重新构建部署；Google 登录按钮由「即将开放」变为可用，跳转 Supabase 托管 OAuth。Meta 仍未配置，继续标「即将开放」；Apple 付费不办。
 - 新增静态隐私政策 /preview/privacy.html 与用户协议 /preview/terms.html（中英双语、无 hash、免登录可达），供 Google OAuth 同意屏幕发布填写：主页 https://Pikerty.github.io/preview/ 、隐私 https://Pikerty.github.io/preview/privacy.html 、条款 https://Pikerty.github.io/preview/terms.html 、授权域名 pikerty.github.io。仅默认非敏感范围（openid/email/profile），发布一般免审核；Testing 状态下仅测试用户可登录，发布动作须用户本人在 Google Cloud Console 完成。
