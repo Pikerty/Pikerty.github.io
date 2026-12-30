@@ -4,6 +4,13 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-30
 
+### Supabase 登录开通：邮箱免密 + 匿名登录启用（预览 /preview/，正式站未动）
+- 用户已注册 Supabase 项目并提供 Project URL 与 publishable key（公开值、受 RLS 约束），已填入前端公开配置 .env.production 并重新构建部署预览；密钥类凭证未进前端/仓库。
+- 实查 Supabase Auth settings：email=true、anonymous_users=true，Google/GitHub/Facebook(Meta)/Apple 均为 false；据此邮箱免密与匿名登录按钮启用，Google/Meta/GitHub 继续标「即将开放」禁用（新增 VITE_AUTH_<渠道>_ENABLED 开关，逐个配置 OAuth 后再打开，不假装能登），Apple 付费不办。
+- 实测：匿名 signup 接口成功返回 is_anonymous=true 的会话；邮箱 OTP 端点已启用（无效邮箱返回格式校验错误，未向真实邮箱发信）。登录页与账户主页文案同步更新为邮箱/匿名已开通。
+- 未解决：收藏云同步表 user_lists 尚未建（REST 返回 PGRST205），需在 Supabase SQL Editor 运行 backend/schema.sql 一次；OAuth 渠道待逐个建应用配置；真机 Safari/Android 未测。
+- 验证：tsc + vite build 通过；自动化 npm test ALL PASS。
+
 ### 液态玻璃 v3：仿苹果镜面高光与边缘折射（预览 /preview/，正式站未动）
 - 玻璃材质升级：顶部镜面高光线、左上光源漫射、右下冷色折射晕、上下内侧 rim 光与柔和外投影分层；blur 20px + saturate 195% + brightness 微提，顶栏 26px 更透，手机四角控件与底栏同步；保持无边框、黑白灰+蓝强调、深浅两套。
 - 无 backdrop-filter 与减少透明度时降级不透明底；减少动态效果不受影响。
