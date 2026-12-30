@@ -4,6 +4,11 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-30
 
+### GitHub 登录开通（预览 /preview/，正式站未动）
+- Supabase GitHub provider 已启用（Auth settings 实查 github=true），前端打开 VITE_AUTH_GITHUB_ENABLED=1 并重新构建部署；GitHub 登录按钮由「即将开放」变为可用，跳转 Supabase 托管 OAuth。
+- Google/Meta 仍未配置，继续标「即将开放」；邮箱免密、匿名、游客照常可用。
+- 验证：tsc + vite build 通过；自动化 npm test ALL PASS。真人 GitHub 登录回调待用户实测。
+
 ### Supabase 登录开通：邮箱免密 + 匿名登录启用（预览 /preview/，正式站未动）
 - 用户已注册 Supabase 项目并提供 Project URL 与 publishable key（公开值、受 RLS 约束），已填入前端公开配置 .env.production 并重新构建部署预览；密钥类凭证未进前端/仓库。
 - 实查 Supabase Auth settings：email=true、anonymous_users=true，Google/GitHub/Facebook(Meta)/Apple 均为 false；据此邮箱免密与匿名登录按钮启用，Google/Meta/GitHub 继续标「即将开放」禁用（新增 VITE_AUTH_<渠道>_ENABLED 开关，逐个配置 OAuth 后再打开，不假装能登），Apple 付费不办。
