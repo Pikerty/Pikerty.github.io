@@ -4,6 +4,11 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-30
 
+### 实测问题修复 + 前后端核查（预览 /preview/，正式站未动）
+- 语言菜单层级修复不再被遮挡；工具页去掉「界面为中文」提示；英文 1 day 单数；登录抽屉紧凑化访客按钮免滚动；Meta 按钮隐藏（验证码收不到已跳过）；账户页删重复保存表单；分类 chip 不再截断；数字改普通计数去重影。
+- 后端：schema.sql 策略幂等化、user_lists update 加 with check；实查 Supabase email/anonymous/google/github 开启、facebook/apple/azure 关闭，六表匿名访问 401（RLS 生效）。
+- 验证：tsc + vite build + Worker 语法检查通过，自动化 171 项 ALL PASS。
+
 ### 全站综合重构（预览 /preview/，正式站未动）
 - 删除桌面/手机主导航中的独立「账户主页」栏目，账户入口统一右上角；手机底栏改四项（首页/资源/工具/福利）。
 - 删除账户页内重复语言设置与开通清单，语言只保留顶部全局入口；账户面板与账户页标题补齐 12 语（含阿拉伯语 RTL）。
