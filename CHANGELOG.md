@@ -4,6 +4,12 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-30
 
+### Google 登录开通 + 隐私政策静态页（预览 /preview/，正式站未动）
+- Supabase Google provider 已启用（Auth settings 实查 google=true），前端打开 VITE_AUTH_GOOGLE_ENABLED=1 并重新构建部署；Google 登录按钮由「即将开放」变为可用，跳转 Supabase 托管 OAuth。Meta 仍未配置，继续标「即将开放」；Apple 付费不办。
+- 新增静态隐私政策 /preview/privacy.html 与用户协议 /preview/terms.html（中英双语、无 hash、免登录可达），供 Google OAuth 同意屏幕发布填写：主页 https://Pikerty.github.io/preview/ 、隐私 https://Pikerty.github.io/preview/privacy.html 、条款 https://Pikerty.github.io/preview/terms.html 、授权域名 pikerty.github.io。仅默认非敏感范围（openid/email/profile），发布一般免审核；Testing 状态下仅测试用户可登录，发布动作须用户本人在 Google Cloud Console 完成。
+- 账户主页文案同步：邮箱账户/免密/匿名/Google/GitHub 已开通。
+- 验证：tsc + vite build 通过；自动化 npm test ALL PASS（含 Google 按钮启用断言）。真人 Google 登录回调待用户实测。
+
 ### PIKERTY 自有邮箱账户系统（预览 /preview/，正式站未动）
 - 新增邮箱+用户名+密码注册、邮箱密码登录、验证邮件重发（60 秒冷却）、找回/重置密码；密码由 Supabase Auth 安全哈希，前端不存明文，验证/重置令牌由 Supabase 限时一次性处理。
 - 登录页以自有账户为优先，Google/GitHub/Meta/匿名/免密/游客保留；未验证邮箱不能密码登录受保护功能。
