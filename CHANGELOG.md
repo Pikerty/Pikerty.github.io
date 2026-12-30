@@ -4,6 +4,11 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-30
 
+### X帖8库复核 + dnd kit收藏拖拽排序（预览 /preview/，正式站未动）
+- X帖 @123456qwerty666 2137858310007366114 的8个UI动效库与此前两帖相同：Motion/NumberFlow/Bézier已装应用、液态玻璃已有更强WebGL2版、Animate UI/React Bits已收录参照、Magic UI不混搭；本批补装唯一未落地项 dnd kit（@dnd-kit/core 6.3.1 + sortable 10.0.0，MIT，--ignore-scripts）。
+- 账户主页收藏卡新增拖拽手柄（44px、键盘可达），拖动排序即时保存本机并走既有云同步；相邻卡片自然让位。
+- 验证：tsc + vite build 通过；自动化 npm test ALL PASS。真机拖拽手感未测。
+
 ### 全站 UI 重构验收：响应式/兼容性修复（预览 /preview/，正式站未动）
 - 审计 8 视口（375/390/402/430/768/1024/1440/1920）× 12 路由：无横向溢出；手机固定底部液态玻璃导航（safe-area、等宽居中、内容底部留白防遮挡），电脑只留顶部导航（Logo 左、主导航居中收窄、账户右），按视口宽度切换不用 UA 判断。
 - 修复：资源卡收藏星/详情/官网链接与页脚链接触摸目标由约 20px 提升到 ≥44px；补内联 SVG favicon 消除 404 控制台错误；玻璃加内侧高光、无 backdrop-filter 浏览器降级不透明底；图片 max-width 防溢出。
