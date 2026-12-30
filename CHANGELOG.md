@@ -4,6 +4,12 @@ PIKERTY 公益数字资源库 https://Pikerty.github.io 的修改记录，按时
 
 ## 2026-12-30
 
+### 液态玻璃 v3：仿苹果镜面高光与边缘折射（预览 /preview/，正式站未动）
+- 玻璃材质升级：顶部镜面高光线、左上光源漫射、右下冷色折射晕、上下内侧 rim 光与柔和外投影分层；blur 20px + saturate 195% + brightness 微提，顶栏 26px 更透，手机四角控件与底栏同步；保持无边框、黑白灰+蓝强调、深浅两套。
+- 无 backdrop-filter 与减少透明度时降级不透明底；减少动态效果不受影响。
+- 验证：tsc + vite build 通过；自动化 npm test ALL PASS（含 glass-borderless）；Chromium 390/1440 截图 shots/glassv3-home-*.png 目检镜面边缘正常、无溢出零错误。真机 Safari/Android 未测；真登录仍待注册 Supabase（免费）后开通。
+- 登录说明：免费渠道（Google/Meta/GitHub/邮箱/匿名）框架与 CSP 已就绪，未开通是因为尚未注册 Supabase 项目并配置各 OAuth 应用，这一步须用户本人注册后回传 Project URL + anon key（公开值），之后自动启用；后端代码无故障。
+
 ### X帖8库复核 + dnd kit收藏拖拽排序（预览 /preview/，正式站未动）
 - X帖 @123456qwerty666 2137858310007366114 的8个UI动效库与此前两帖相同：Motion/NumberFlow/Bézier已装应用、液态玻璃已有更强WebGL2版、Animate UI/React Bits已收录参照、Magic UI不混搭；本批补装唯一未落地项 dnd kit（@dnd-kit/core 6.3.1 + sortable 10.0.0，MIT，--ignore-scripts）。
 - 账户主页收藏卡新增拖拽手柄（44px、键盘可达），拖动排序即时保存本机并走既有云同步；相邻卡片自然让位。
